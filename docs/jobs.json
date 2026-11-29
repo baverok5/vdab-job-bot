@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 19:01 UTC",
+ "updated": "2026-11-29 22:06 UTC",
  "jobs": [
   {
    "id": "75148095",
@@ -1821,28 +1821,6 @@
     "en": "b1",
     "nl": "b2"
    },
-   "closed_check": "2026-11-29 18:28",
-   "closed_check_v": 2
-  },
-  {
-   "id": "74832900",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/74832900/social-media-manager-bij-beautystop",
-   "title": "Social Media Manager",
-   "company": "Beautystop",
-   "location": "Antwerpen",
-   "match_score": 58,
-   "reason": "Accessible social media/content role with no study or experience requirements, only good Dutch and English — no French.",
-   "apply_email": "info@beautystop.be",
-   "found_at": "2026-10-14 18:43",
-   "status": "new",
-   "details": "Social Media Manager for K-Beauty webshop and stores (Beautystop, Antwerp)\nCreate Reels, TikToks, stories and photos; daily Instagram/TikTok management; campaigns and launches end-to-end; monthly content calendar; community management; influencer collaborations; analyse reach, followers, webshop visits and sales\nTemporary job with option to permanent, part-time 20h/week over 3 days, day work\nLanguages: Dutch (good) and English (good)\nNo specific study requirements; experience not important\nPay: fair compensation based on experience and talent, plus monthly Korean skincare supply",
-   "why_good": "Asks for creating and managing Instagram/TikTok content and campaigns -> candidate does content creation, social media integration and Canva visuals in his web/SEO work\nWants content calendar, community management and influencer coordination -> candidate manages CMS content, blog publishing and client site content day-to-day\nNeeds analysis of reach, webshop visits and sales -> candidate works with Google Analytics, Search Console, Semrush and Ahrefs, and runs Shopify webshops\nRequires good Dutch and English -> candidate has fluent English and B1 Dutch writing / A2+ speaking, which fits 'goed' rather than fluent\nOpen to helping with light tasks in the physical store -> candidate is flexible and used to hands-on client work",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
    "closed_check": "2026-11-29 18:28",
    "closed_check_v": 2
   },
@@ -13362,31 +13340,6 @@
    "closed_check_v": 2
   },
   {
-   "id": "976138933",
-   "url": "https://europa.eu/eures/portal/jv-se/jv-details/NDAyNmRkYTktYzQ4ZC00MzdhLWIyM2UtNzJmYzkwMDFmYTA3IDM",
-   "title": "Performance Marketing Specialist",
-   "company": "Hook'D",
-   "location": "Unknown",
-   "match_score": 38,
-   "reason": "Performance marketing role matching his SEO/GEO/SEA/GA4/HubSpot-adjacent skillset; 4-year ask is a stretch but the posting says practical experience is decisive and French is only a plus.",
-   "apply_email": "",
-   "found_at": "2026-10-14 18:44",
-   "status": "new",
-   "details": "- Role: Performance Marketing Specialist in a growing organisation's marketing team, working with sales and external partners\n- Tasks: SEO/GEO/SEA strategy, campaign management and A/B testing, AI tools and automation, funnel conversion optimisation, reporting dashboards, website management, UX/UI follow-up, content publishing, GA4, HubSpot email/workflows/lead nurturing\n- Contract: full-time, permanent (not stated explicitly)\n- Schedule: not stated\n- Language: Dutch B2 required, fluent English, French a plus\n- Pay: not stated",
-   "why_good": "- Asks for SEO-, GEO- en SEA-strategieën -> he does on-page SEO, keyword research and GEO/AEO work daily at Episto and on mirook.com\n- Wants AI-tools and automation in marketing processes -> he uses LLMs, prompt engineering, MCP integrations and Python automation\n- Needs website management, content publishing and GA4 -> he runs WordPress/Elementor client sites and tracks with Google Analytics and Search Console\n- HubSpot and marketing automation -> he holds a HubSpot Content Marketing certification, though hands-on HubSpot workflow experience is the real gap\n- Asks 4 years' experience and Dutch B2 -> he has ~4 months and Dutch A2+/B1, so this is a genuine stretch, but the posting says practical experience is decisive and French is only a plus, so it is worth applying",
-   "why_bad": "",
-   "dutch_stretch": true,
-   "exp_stretch": true,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "lang_req": {
-    "nl": "b2"
-   },
-   "closed_check": "2026-11-29 18:28",
-   "closed_check_v": 2
-  },
-  {
    "id": "4477812680",
    "url": "https://www.linkedin.com/jobs/view/4477812680",
    "title": "SEO-specialist",
@@ -19078,6 +19031,53 @@
   }
  ],
  "rejected": [
+  {
+   "id": "976138933",
+   "url": "https://europa.eu/eures/portal/jv-se/jv-details/NDAyNmRkYTktYzQ4ZC00MzdhLWIyM2UtNzJmYzkwMDFmYTA3IDM",
+   "title": "Performance Marketing Specialist",
+   "company": "Hook'D",
+   "location": "Unknown",
+   "match_score": 38,
+   "reason": "First seen about 46 days ago — a vacancy open this long has almost always been filled.",
+   "apply_email": "",
+   "found_at": "2026-10-14 18:44",
+   "status": "new",
+   "details": "- Role: Performance Marketing Specialist in a growing organisation's marketing team, working with sales and external partners\n- Tasks: SEO/GEO/SEA strategy, campaign management and A/B testing, AI tools and automation, funnel conversion optimisation, reporting dashboards, website management, UX/UI follow-up, content publishing, GA4, HubSpot email/workflows/lead nurturing\n- Contract: full-time, permanent (not stated explicitly)\n- Schedule: not stated\n- Language: Dutch B2 required, fluent English, French a plus\n- Pay: not stated",
+   "why_good": "- Asks for SEO-, GEO- en SEA-strategieën -> he does on-page SEO, keyword research and GEO/AEO work daily at Episto and on mirook.com\n- Wants AI-tools and automation in marketing processes -> he uses LLMs, prompt engineering, MCP integrations and Python automation\n- Needs website management, content publishing and GA4 -> he runs WordPress/Elementor client sites and tracks with Google Analytics and Search Console\n- HubSpot and marketing automation -> he holds a HubSpot Content Marketing certification, though hands-on HubSpot workflow experience is the real gap\n- Asks 4 years' experience and Dutch B2 -> he has ~4 months and Dutch A2+/B1, so this is a genuine stretch, but the posting says practical experience is decisive and French is only a plus, so it is worth applying",
+   "why_bad": "First seen about 46 days ago — a vacancy open this long has almost always been filled.",
+   "dutch_stretch": true,
+   "exp_stretch": true,
+   "internship": false,
+   "lang": "nl",
+   "cv_fit_v": 19,
+   "lang_req": {
+    "nl": "b2"
+   },
+   "closed_check": "2026-11-29 18:28",
+   "closed_check_v": 2
+  },
+  {
+   "id": "74832900",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/74832900/social-media-manager-bij-beautystop",
+   "title": "Social Media Manager",
+   "company": "Beautystop",
+   "location": "Antwerpen",
+   "match_score": 58,
+   "reason": "First seen about 46 days ago — a vacancy open this long has almost always been filled.",
+   "apply_email": "info@beautystop.be",
+   "found_at": "2026-10-14 18:43",
+   "status": "new",
+   "details": "Social Media Manager for K-Beauty webshop and stores (Beautystop, Antwerp)\nCreate Reels, TikToks, stories and photos; daily Instagram/TikTok management; campaigns and launches end-to-end; monthly content calendar; community management; influencer collaborations; analyse reach, followers, webshop visits and sales\nTemporary job with option to permanent, part-time 20h/week over 3 days, day work\nLanguages: Dutch (good) and English (good)\nNo specific study requirements; experience not important\nPay: fair compensation based on experience and talent, plus monthly Korean skincare supply",
+   "why_good": "Asks for creating and managing Instagram/TikTok content and campaigns -> candidate does content creation, social media integration and Canva visuals in his web/SEO work\nWants content calendar, community management and influencer coordination -> candidate manages CMS content, blog publishing and client site content day-to-day\nNeeds analysis of reach, webshop visits and sales -> candidate works with Google Analytics, Search Console, Semrush and Ahrefs, and runs Shopify webshops\nRequires good Dutch and English -> candidate has fluent English and B1 Dutch writing / A2+ speaking, which fits 'goed' rather than fluent\nOpen to helping with light tasks in the physical store -> candidate is flexible and used to hands-on client work",
+   "why_bad": "First seen about 46 days ago — a vacancy open this long has almost always been filled.",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "internship": false,
+   "lang": "nl",
+   "cv_fit_v": 19,
+   "closed_check": "2026-11-29 18:28",
+   "closed_check_v": 2
+  },
   {
    "id": "75147591",
    "url": "https://www.vdab.be/vindeenjob/vacatures/75147591/warehouse-associate",
