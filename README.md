@@ -2,7 +2,7 @@
 
 ## The CV
 
-The CV is **structured data** (new design with photo, two A4 pages), and every
+The CV is **structured data** (new design with photo, one A4 page), and every
 Ready job gets its **own copy, tailored to the posting**.
 
 | file | what it is |
@@ -26,7 +26,7 @@ keep and in what order (lightly reworded to the posting's vocabulary), which
 projects to show and the skills order. `cv_render.merge_tailored` then drops
 anything that is not true: unknown ids, any number or web address not in the real
 CV, skills that are not in the CV. The three main jobs (Episto, freelance, KXP)
-always stay, and a tailored CV is at most two pages. The language follows the
+always stay, and a tailored CV is one page (like the general one). The CV follows the job's field: SEO jobs lead with the rankings and SEO tools, Google Ads jobs with the 4.57% CTR test, AI jobs with the agent and video projects, and graphic/brand/logo jobs add the hidden "Design" skills line (logo design, Figma, Canva) plus one clause in the summary. The language follows the
 posting (Dutch posting -> Dutch CV). Each run tailors up to `CV_TAILOR_BUDGET`
 (120) Ready jobs that do not have one yet, best fits first, new matches get theirs
 with the letter, and PDFs of jobs that left Ready are deleted.

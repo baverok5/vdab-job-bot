@@ -65,10 +65,14 @@ def to_markdown(d):
     for e in d["experience"]:
         L += ["", "### " + e["title"]] + ["- " + b["t"] for b in e["bullets"]]
     L += ["", "## " + h["projects"]]
-    for p in d["projects"]:
-        L += ["", "### " + p["title"]] + ["- " + b["t"] for b in p["bullets"]]
+    if d.get("projects_flat"):                      # one line per project
+        L += ["- " + b["t"] for p in d["projects"] for b in p["bullets"]]
+    else:
+        for p in d["projects"]:
+            L += ["", "### " + p["title"]] + ["- " + b["t"] for b in p["bullets"]]
     L += ["", "## " + h["skills"]]
-    L += ["- **%s:** %s" % (s["label"], ", ".join(s["items"])) for s in d["skills"]]
+    L += ["- **%s:** %s" % (s["label"], ", ".join(s["items"]))
+          for s in d["skills"] if not s.get("optional")]
     L += ["", "## " + h["education"]] + ["- " + x for x in d["education"]]
     L += ["", "## " + h["certifications"]] + ["- " + x for x in d["certifications"]]
     return "\n".join(L) + "\n"
@@ -76,28 +80,28 @@ def to_markdown(d):
 
 # ---- HTML / PDF -----------------------------------------------------------
 CSS = """
-@page { size: A4; margin: 14mm 20mm 13mm 20mm; }
+@page { size: A4; margin: 12mm 16mm 9mm 19mm; }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
-       font-size: 9.5pt; line-height: 1.33; color: #1b1b1b; }
+       font-size: 9.3pt; line-height: 1.27; color: #1b1b1b; }
 a { color: %(teal)s; text-decoration: none; }
-header { display: flex; align-items: center; gap: 7mm; padding-bottom: 3.6mm;
+header { display: flex; align-items: center; gap: 7mm; padding-bottom: 2.6mm;
          border-bottom: 0.5mm solid %(teal)s; }
-header img { width: 26mm; height: 26mm; border-radius: 50%%; border: 0.5mm solid %(teal)s;
+header img { width: 24mm; height: 24mm; border-radius: 50%%; border: 0.5mm solid %(teal)s;
              object-fit: cover; flex: none; }
-h1 { margin: 0; font-size: 25pt; line-height: 1.05; font-weight: 700; }
+h1 { margin: 0; font-size: 24pt; line-height: 1.05; font-weight: 700; }
 .headline { margin: 1mm 0 1.4mm; color: %(teal)s; font-weight: 700; font-size: 11pt; }
 .contact { color: #555; font-size: 9.5pt; line-height: 1.4; }
 .contact a { color: #555; }
 .contact .sep { color: #9bb; }
-h2 { margin: 4.2mm 0 1.4mm; padding-bottom: 0.5mm; color: %(teal)s; font-size: 12pt;
+h2 { margin: 3.2mm 0 1.1mm; padding-bottom: 0.4mm; color: %(teal)s; font-size: 11.5pt;
      font-weight: 700; border-bottom: 0.25mm solid #c9dcdc; break-after: avoid; }
 p { margin: 0; }
-h3 { margin: 2.1mm 0 0.6mm; font-size: 10pt; font-weight: 700; break-after: avoid; }
+h3 { margin: 1.7mm 0 0.4mm; font-size: 10pt; font-weight: 700; break-after: avoid; }
 ul { margin: 0; padding: 0; list-style: none; }
-li { position: relative; padding-left: 4.2mm; margin: 0.35mm 0; break-inside: avoid; }
+li { position: relative; padding-left: 4.2mm; margin: 0.2mm 0; break-inside: avoid; }
 li::before { content: "\\2022"; position: absolute; left: 0.6mm; }
-.edu { font-weight: 700; font-size: 10pt; margin: 1.4mm 0; }
+.edu { margin: 0.5mm 0; }
 .block { break-inside: avoid; }
 """ % {"teal": TEAL}
 
@@ -116,11 +120,11 @@ def _contact_html(lines):
                        for x in lines)
 
 
-def to_html(d):
+def to_html(d, zoom=1.0):
     h = d["headings"]
     parts = ['<!doctype html><html lang="%s"><head><meta charset="utf-8">'
-             "<title>%s - CV</title><style>%s</style></head><body>"
-             % (d.get("lang", "en"), html.escape(d["name"]), CSS)]
+             "<title>%s - CV</title><style>%s body{zoom:%s}</style></head><body>"
+             % (d.get("lang", "en"), html.escape(d["name"]), CSS, zoom)]
     parts.append("<header>%s<div><h1>%s</h1><div class=\"headline\">%s</div>"
                  '<div class="contact">%s</div></div></header>'
                  % (_photo_tag(), html.escape(d["name"]), inline_html(d["headline"]),
@@ -135,15 +139,19 @@ def to_html(d):
 
     parts.append("<h2>%s</h2>" % h["experience"] + "".join(blocks(d["experience"])))
     if d["projects"]:
-        parts.append("<h2>%s</h2>" % h["projects"] + "".join(blocks(d["projects"])))
+        if d.get("projects_flat"):
+            parts.append("<h2>%s</h2><ul>%s</ul>" % (h["projects"], "".join(
+                "<li>%s</li>" % inline_html(b["t"]) for p in d["projects"] for b in p["bullets"])))
+        else:
+            parts.append("<h2>%s</h2>" % h["projects"] + "".join(blocks(d["projects"])))
     parts.append("<h2>%s</h2><ul>%s</ul>" % (h["skills"], "".join(
         "<li><b>%s:</b> %s</li>" % (html.escape(s["label"]),
                                      html.escape(", ".join(s["items"])))
-        for s in d["skills"])))
+        for s in d["skills"] if not s.get("optional"))))
     parts.append("<h2>%s</h2>%s" % (h["education"], "".join(
         '<div class="edu">%s</div>' % inline_html(x) for x in d["education"])))
-    parts.append("<h2>%s</h2><ul>%s</ul>" % (h["certifications"], "".join(
-        "<li>%s</li>" % inline_html(x) for x in d["certifications"])))
+    parts.append("<h2>%s</h2>%s" % (h["certifications"], "".join(
+        '<div class="edu">%s</div>' % inline_html(x) for x in d["certifications"])))
     parts.append("</body></html>")
     return "".join(parts)
 
@@ -156,8 +164,13 @@ def render_pdf(browser, d, out_path=None):
     """Print the CV to PDF. Returns (bytes, page_count); writes out_path if given."""
     page = browser.new_page()
     try:
-        page.set_content(to_html(d), wait_until="load")
-        data = page.pdf(format="A4", print_background=True, prefer_css_page_size=True)
+        # One page is the target: a longer text (Dutch runs ~8% longer) is shrunk a
+        # few percent at a time instead of spilling onto a second page.
+        for zoom in (1.0, 0.97, 0.94, 0.91, 0.88):
+            page.set_content(to_html(d, zoom), wait_until="load")
+            data = page.pdf(format="A4", print_background=True, prefer_css_page_size=True)
+            if pdf_pages(data) <= 1:
+                break
     finally:
         page.close()
     if out_path:
@@ -255,8 +268,8 @@ def merge_tailored(master, t, lang="en"):
     exp = pick("experience", t.get("experience"), always=("episto", "freelance", "kxp"))
     exp.sort(key=lambda e: order.index(e["id"]))      # still newest first
     out["experience"] = exp
-    out["projects"] = pick("projects", t.get("projects"), max_items=3) or \
-        copy.deepcopy(master["projects"][:2])
+    out["projects"] = pick("projects", t.get("projects"), max_items=4) or \
+        copy.deepcopy(master["projects"][:3])
 
     skills = []
     by_label = {s["label"].lower(): s for s in master["skills"]}
@@ -273,8 +286,13 @@ def merge_tailored(master, t, lang="en"):
         if items:
             skills.append({"label": base["label"], "items": items})
     for s in master["skills"]:                         # never lose a whole line
-        if not any(x["label"] == s["label"] for x in skills):
+        if not s.get("optional") and not any(x["label"] == s["label"] for x in skills):
             skills.append(copy.deepcopy(s))
+    # An optional line (Design) is hidden on the general CV; it appears only when
+    # the model chose it for this job, and then it is a normal line.
+    for s in skills:
+        if by_label[s["label"].lower()].get("optional"):
+            s["optional"] = False
     out["skills"] = skills
     return out
 

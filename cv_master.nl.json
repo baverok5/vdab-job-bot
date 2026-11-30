@@ -15,7 +15,8 @@
     "education": "OPLEIDING",
     "certifications": "CERTIFICATEN"
   },
-  "summary": "Digitale marketeer met een salesmentaliteit, die een website beoordeelt op de klanten die ze oplevert. Bij Episto help ik klanten scoren op de zoekopdrachten van hun kopers, van zoekwoordenonderzoek en technische SEO tot lokale SEO en linkbuilding, en als freelancer haal ik zelf klanten binnen en stel ik hun voorstellen op. Jarenlang tangoleraar in Turkije leerde me elke dag met mensen te werken, vertrouwen op te bouwen en de verantwoordelijkheid te dragen voor een hele studio, van de eerste les van de dag tot sluitingstijd. Dankzij mijn start in front-end development bouw ik zelf een landingspagina, zet ik een Google Ads-campagne op en lees ik de data zonder op iemand te moeten wachten. Naast klantenwerk bouw ik met AI mijn eigen producten, van een hondenzorg-app op Google Play tot fitness- en voedingstrackers, waardoor ik dicht blijf bij hoe echte gebruikers een product vinden, uitproberen en blijven gebruiken. Ik ben analytisch, volg updates van zoekmachine-algoritmes op de voet en leer graag bij. Ik zoek een commercieel team waar dat eigenaarschap zich vertaalt in meer klanten.",
+  "projects_flat": true,
+  "summary": "Ik hou van het moment waarop een vreemde online een bedrijf vindt en **klant** wordt. Daarom stapte ik van programmeren over naar **digital marketing**, en daarom beoordeel ik elke website op de klanten die ze oplevert. Bij **Episto** help ik klanten scoren op de zoekopdrachten van hun kopers, en als **freelancer** vind, win en scope ik mijn eigen klanten. Jaren als tangoleraar leerden me vertrouwen op te bouwen met mensen en dag na dag een hele zaak te dragen. Ik bouw zelf een landingspagina, zet een **Google Ads**-campagne op en lees de data zonder op iemand te wachten, en ik zoek een commercieel team waar die drive klanten binnenhaalt.",
   "experience": [
     {
       "id": "episto",
@@ -23,29 +24,33 @@
       "bullets": [
         {"id": "epi-1", "t": "**#4 op pagina 1** van Google Turkije voor \"PDKS\" (toegangscontrolesoftware), als deel van het agentschapsteam"},
         {"id": "epi-2", "t": "**~600 ledenprofielpagina's** gebouwd en gelanceerd op één consistente lay-out voor een apothekersvereniging"},
-        {"id": "epi-3", "t": "Voer zoekwoordenonderzoek, lokale en mobiele SEO en linkbuilding uit voor klanten in consultancy, auto en e-commerce"},
-        {"id": "epi-4", "t": "Ondersteun een WooCommerce-webshop ([proteinbox.com.tr](https://proteinbox.com.tr)) met catalogus, productcontent en conversiepagina's"},
-        {"id": "epi-5", "t": "Volg KPI's (rankings, verkeer, CTR) op in Semrush, Ahrefs, GA4 en Search Console en rapporteer over de resultaten"}
+        {"id": "epi-3", "t": "Zoekwoordenonderzoek, lokale SEO, linkbuilding en WooCommerce-content ([proteinbox.com.tr](https://proteinbox.com.tr)) voor klantensites"},
+        {"id": "epi-4", "t": "Volg ranking, verkeer en CTR op in Semrush, Ahrefs, GA4 en Search Console en rapporteer over de resultaten"}
       ]
     },
     {
       "id": "freelance",
       "title": "Freelance Digital Marketer – [baverok.com](https://baverok.com), 09/2026 – heden",
       "bullets": [
-        {"id": "fr-1", "t": "**4,57% CTR en 53 klikken** uit een zelf gefinancierde Google Ads-test in België en Nederland voor een kinderfietsenmerk: twee Nederlandstalige landingspagina's gebouwd, zoekwoorden met koopintentie gekozen en de resultaten voorgesteld aan hun team"},
-        {"id": "fr-2", "t": "Verkoop diensten rond AI-zoekzichtbaarheid, SEO, websites en marketingautomatisering, met een gratis sitecheck als eerste stap in elk verkoopgesprek"},
-        {"id": "fr-3", "t": "Haalde een bouwbedrijf binnen via een doorverwijzing, leidde het kennismakingsgesprek en stelde een volledig groeivoorstel op voor website, Google Bedrijfsprofiel, regionale Google Ads en sociale media"}
+        {"id": "fr-1", "t": "**4,57% CTR en 53 klikken** uit mijn zelf gefinancierde Google Ads-test voor [chillafish.com](https://www.chillafish.com), gepresenteerd aan hun team"},
+        {"id": "fr-2", "t": "**#3 op Google** voor \"Belgian chess prodigy\" met [mirook.com](https://mirook.com) dankzij technische SEO, schema en GEO"},
+        {"id": "fr-3", "t": "Haalde een bouwklant binnen via een doorverwijzing, leidde het kennismakingsgesprek en pitchte een volledig groeiplan; een gratis sitecheck opent elke verkoop"}
+      ]
+    },
+    {
+      "id": "katoen",
+      "title": "Verpakkingsoperator – Katoen Natie, 04/2025 – 11/2025",
+      "bullets": [
+        {"id": "kn-1", "t": "Haalde dagelijks de targets in een snel logistiek team en leerde hoe samenwerking een hele operatie draaiende houdt"}
       ]
     },
     {
       "id": "kxp",
-      "title": "Web & SEO Specialist – Knowledge Experts ([KXP](https://kxp.be)), 01/2024 – 02/2026",
+      "title": "Web & SEO Specialist – Knowledge Experts ([KXP](https://kxp.be)), 2023 – 2025",
       "bullets": [
-        {"id": "kxp-1", "t": "**#3 op Google** voor \"Belgian chess prodigy\" met [mirook.com](https://mirook.com), de persoonlijke merksite van een jong schaaktalent, dankzij technische SEO-audits en schema markup"},
-        {"id": "kxp-2", "t": "Bouwde [kxp.be](https://kxp.be) in mijn eentje: WordPress, on-page SEO, GEO voor AI-zoekmachines, in het Engels, Nederlands en Frans"},
-        {"id": "kxp-3", "t": "Leverde klantwebsites van A tot Z op, van sitestructuur en content tot integratie met sociale media"},
-        {"id": "kxp-4", "t": "Ondersteunde het team achter de digitale werkplekplatformen voor ŞOK Market (4.000+ winkels) en Aras Kargo (12.000 medewerkers)"},
-        {"id": "kxp-5", "t": "Analyseerde SEO-prestaties en rapporteerde de resultaten aan klanten met Search Console en Google Analytics"}
+        {"id": "kxp-1", "t": "Bouwde [kxp.be](https://kxp.be) in mijn eentje in het Engels, Nederlands en Frans, met on-page SEO en GEO"},
+        {"id": "kxp-2", "t": "Leverde klantwebsites van A tot Z op en rapporteerde SEO-resultaten met Search Console en Google Analytics"},
+        {"id": "kxp-3", "t": "Ondersteunde het team achter de werkplekplatformen voor ŞOK Market (4.000+ winkels) en Aras Kargo (12.000 medewerkers)"}
       ]
     },
     {
@@ -59,54 +64,35 @@
       "id": "tango",
       "title": "Tangoleraar – Turkije, 2015 – 2018",
       "bullets": [
-        {"id": "tango-1", "t": "Gaf tangolessen en leidde de dagelijkse werking van de studio, van de eerste les van de dag tot sluitingstijd"},
-        {"id": "tango-2", "t": "Nam naast het lesgeven elke taak op zich die de studio nodig had, groot of klein"}
+        {"id": "tango-1", "t": "Gaf les en leidde de studio van opening tot sluiting, en nam elke taak op zich, groot of klein"}
       ]
     }
   ],
   "projects": [
-    {
-      "id": "pupsmart",
-      "title": "PupSmart – AI-hondenzorgapp op [Google Play](https://play.google.com/store/apps/details?id=com.momoco.pupsmart)",
-      "bullets": [
-        {"id": "pup-1", "t": "Ontwierp, bouwde en lanceerde een Android-app met een plasvoorspeller, een scanner voor giftig voedsel en AI-gezondheidsinzichten op basis van het activiteitenlogboek van de voorbije 7 dagen van elke hond"},
-        {"id": "pup-2", "t": "Publiceerde ze onder mijn eigen label, MomoCo: gratis met advertenties, met premium AI-functies voor abonnees"}
-      ]
-    },
-    {
-      "id": "rebound",
-      "title": "Rebound – persoonlijke fitnessapp",
-      "bullets": [
-        {"id": "reb-1", "t": "Bouwde een fitnessapp die elke training registreert en gegevens van een smartwatch en slimme weegschaal synchroniseert, en stappen, calorieën en lichaamsgegevens omzet in duidelijke voortgangsgrafieken"},
-        {"id": "reb-2", "t": "Ontwikkelde en lanceerde ze alleen met AI-codeertools (Claude Code), en leverde functies op zodra ze nodig waren"}
-      ]
-    },
-    {
-      "id": "tabagim",
-      "title": "Tabağım – calorie- en gezondheidstracker",
-      "bullets": [
-        {"id": "tab-1", "t": "Bouwde een calorie- en gezondheidsapp waarmee gebruikers hun maaltijden loggen en hun dagelijkse inname op doel houden"}
-      ]
-    },
-    {
-      "id": "jobbot",
-      "title": "AI-assistent voor het zoeken naar werk",
-      "bullets": [
-        {"id": "job-1", "t": "Bouwde een AI-tool die vacatures van VDAB, LinkedIn en EURES verzamelt, elke vacature op geschiktheid scoort en een CV en motivatiebrief op maat opstelt, als werkend voorbeeld van marketingautomatisering"}
-      ]
-    }
+    {"id": "agentpanel", "title": "AI-agentpaneel", "bullets": [
+      {"id": "ap-1", "t": "**AI-agentpaneel:** AI-agenten controleren dagelijks mijn sites en Search Console, **verhelpen problemen** en rapporteren aan een manager-agent"}]},
+    {"id": "videopipeline", "title": "AI-videopijplijn", "bullets": [
+      {"id": "vp-1", "t": "**AI-videopijplijn:** ik bouw automatische Reels/TikTok-video's met een **AI-presentator**, door mij goedgekeurd voor publicatie"}]},
+    {"id": "pupsmart", "title": "PupSmart", "bullets": [
+      {"id": "pup-1", "t": "**PupSmart** ([Google Play](https://play.google.com/store/apps/details?id=com.momoco.pupsmart)): AI-hondenzorgapp met een plasvoorspeller, **scanner voor giftig voedsel** en premium AI-inzichten"}]},
+    {"id": "rebound", "title": "Rebound", "bullets": [
+      {"id": "reb-1", "t": "**Rebound:** fitnessapp die gegevens van smartwatch en slimme weegschaal omzet in voortgangsgrafieken, solo gebouwd met **Claude Code**"}]},
+    {"id": "tabagim", "title": "Tabağım", "bullets": [
+      {"id": "tab-1", "t": "**Tabağım:** calorie- en gezondheidstracker die de **dagelijkse inname** van gebruikers op doel houdt"}]},
+    {"id": "dino", "title": "Dino Jumble", "bullets": [
+      {"id": "dino-1", "t": "**Dino Jumble** ([dino.sanslico.com](https://dino.sanslico.com)): woordenpuzzelspel voor **kinderen** met thema's en vijf niveaus"}]}
   ],
   "skills": [
-    {"label": "Groei & sales", "items": ["leadgeneratie", "landingspagina's", "kennismakingsgesprekken met klanten", "offertes en voorstellen", "A/B-testen"]},
-    {"label": "SEO & marketing", "items": ["SEO-strategie", "zoekwoordenonderzoek", "on-page", "technische SEO", "lokale en mobiele SEO", "linkbuilding", "SEO-audits", "schema markup", "AI-zoekmachines (GEO/AEO)", "Google Ads Search", "contentmarketing", "WooCommerce"]},
-    {"label": "Data & tools", "items": ["GA4", "Google Search Console", "Semrush", "Ahrefs", "Microsoft Clarity", "WordPress/Elementor", "HTML/CSS", "Odoo", "Canva", "Claude/ChatGPT"]}
+    {"label": "Groei & sales", "items": ["leadgeneratie", "landingspagina's", "kennismakingsgesprekken", "voorstellen", "A/B-testen"]},
+    {"label": "SEO & marketing", "items": ["zoekwoordenonderzoek", "on-page", "technische en lokale SEO", "linkbuilding", "schema", "AI-zoekmachines (GEO/AEO)", "Google Ads Search", "contentmarketing"]},
+    {"label": "Tools", "items": ["GA4", "Search Console", "Semrush", "Ahrefs", "WordPress/Elementor", "WooCommerce", "Canva", "Claude", "AI-agenten"]},
+    {"label": "Design", "optional": true, "items": ["logo-ontwerp", "Figma", "Canva", "merk- en social-mediagraphics"]}
   ],
   "education": [
-    "Toegepaste Informatica (deelcursus) – Karel de Grote Hogeschool, Antwerpen, 2022 – 2025",
-    "Informatica (deelcursus) – Celal Bayar Universiteit, Turkije, 2012 – 2016"
+    "**Toegepaste Informatica, Multimedia & Creative Tech (deelcursus)** – KdG Hogeschool, Antwerpen, 2022 – 2025",
+    "**Informatica (deelcursus)** – Celal Bayar Universiteit, Turkije, 2012 – 2016"
   ],
   "certifications": [
-    "[Semrush Academy – SEO Fundamentals](https://static.semrush.com/academy/certificates/7b2509a083/baver-ok_25.pdf) (2026)",
-    "[Semrush Academy – SEO Toolkit](https://static.semrush.com/academy/certificates/35c1af233e/baver-ok_25.pdf) (2026)"
+    "Semrush Academy, 2026: [SEO Fundamentals](https://static.semrush.com/academy/certificates/7b2509a083/baver-ok_25.pdf) · [SEO Toolkit](https://static.semrush.com/academy/certificates/35c1af233e/baver-ok_25.pdf)"
   ]
 }
