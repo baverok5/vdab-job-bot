@@ -2356,23 +2356,38 @@ tool, employer and result must already be in the CV below.
 Reply ONLY with JSON:
 {{
   "headline": "one line, max 85 characters, 3-4 key phrases separated by ' · ', the candidate's real strengths that this job asks for first",
-  "summary": "the CV summary rewritten for THIS job, 80-110 words, first person, opening with what the job needs most; only facts from the CV summary and experience",
+  "summary": "the CV summary rewritten for THIS job, 70-100 words, first person, opening with what the job needs most; only facts from the CV; keep **bold** on the key words (customer, the job's main field, employer names)",
   "experience": [ {{"id": "episto", "bullets": [{{"id": "epi-1"}}, {{"id": "epi-3", "text": "optional light rewording"}}]}} ],
   "projects": [ {{"id": "pupsmart", "bullets": [{{"id": "pup-1"}}]}} ],
   "skills": [ {{"label": "SEO & marketing", "items": ["items from the CV", "most relevant first"]}} ]
 }}
 
 Rules:
-- experience: always include episto, freelance and kxp, each with the 2-5 bullets most relevant
-  to this posting, most relevant first. Include vividoctor only for web/front-end/technical jobs and
-  tango only for customer-facing, sales or people jobs. Do not reorder the jobs themselves.
+- experience: always include episto, freelance and kxp, each with the 2-4 bullets most relevant
+  to this posting, most relevant first. Include vividoctor only for web/front-end/technical jobs,
+  tango only for customer-facing, sales or people jobs, and katoen only for logistics, warehouse,
+  operations, shift or hands-on jobs. Do not reorder the jobs themselves.
+- Make the CV speak to the job's FIELD, the way a human would rewrite it for that employer:
+  * SEO / content / organic growth: lead with the SEO results (the #3 and #4 Google rankings,
+    keyword research, technical SEO, schema, GEO), the SEO tools, and the SEO projects.
+  * Google Ads / SEA / paid: lead with the 4.57% CTR test and the Google Ads Search skill.
+  * Graphic / visual / brand / logo / design / creative: show the optional "Design" skills line
+    first in skills, add ONE short clause to the summary that he also designs logos and brand
+    and social graphics in Figma and Canva (only this; invent no clients or projects), and pick the
+    bullets that show visual building (landing pages, site builds, the ~600-page layout).
+  * AI / automation: lead with the AI agent panel and AI video pipeline projects, Claude Code,
+    the AI skills; for web / WordPress / e-commerce: the site builds, WooCommerce and landing pages.
+  * Sales / account / lead generation: lead with the freelance wins, discovery meetings and proposals.
+  Skills the job does not ask for are shortened or dropped; the Design line stays hidden unless
+  the job asks for graphic or visual work.
 - A bullet may be reworded ("text") ONLY to use the posting's own vocabulary for something the
   candidate really did (e.g. Google Ads <-> SEA, webshop <-> e-commerce). Keep every number,
   name, tool and markdown link ([text](url)) and the **bold** marks exactly. When unsure, give only the id.
-- projects: 1-3 projects ordered by relevance to the job (AI roles: PupSmart, AI job-search
-  assistant, Rebound; web/e-commerce roles: whichever fits), using the project's own bullets.
-- skills: all three labels, items reordered with the job's keywords first; you may drop items that
-  are irrelevant for this job but never add one that is not in the CV.
+- projects: 2-4 projects ordered by relevance to the job (each project has one line; give its id
+  and bullet id). Pick the ones that prove what this job asks for.
+- skills: the three normal labels (plus "Design" when the job asks for graphic work), items
+  reordered with the job's keywords first; you may drop items that are irrelevant for this job but
+  never add one that is not in the CV. A label marked "optional": true is hidden by default.
 - The candidate speaks Dutch at B1/A2+; never claim more.
 
 THE JOB ({info.get('title', '')} at {info.get('company', '')}):
@@ -2399,12 +2414,14 @@ def make_tailored_cv(job_id, job_text, info, lang, browser):
         return None
     out = os.path.join(TAILORED_DIR, f"{job_id}.pdf")
     _, pages = cv_render.render_pdf(browser, data, out)
-    if pages > 2:                                  # trim the optional parts, once
+    if pages > 1:                                  # one page, like the master: trim once
         data["experience"] = [e for e in data["experience"]
                               if e["id"] in ("episto", "freelance", "kxp")]
-        data["projects"] = data["projects"][:1]
+        for e in data["experience"]:
+            e["bullets"] = e["bullets"][:3]
+        data["projects"] = data["projects"][:3]
         _, pages = cv_render.render_pdf(browser, data, out)
-    if pages > 2:
+    if pages > 1:
         try:
             os.remove(out)
         except OSError:
