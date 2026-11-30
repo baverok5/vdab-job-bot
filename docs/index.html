@@ -238,7 +238,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-const APP_VERSION = "v92";               // MUST match CACHE in sw.js — it is how you tell whether the phone got the deploy
+const APP_VERSION = "v93";              // MUST match CACHE in sw.js — it is how you tell whether the phone got the deploy
 const LS = "jobstatus";                    // { jobId: "applied" | "skipped" | "closed" }
 const LS_AT = "jobstatus_at";              // { jobId: epoch ms the status was set }
 const getStatus = () => JSON.parse(localStorage.getItem(LS) || "{}");
@@ -791,7 +791,8 @@ function renderPrepared(j, d, box) {
   // The CV the bot tailored to this job (d.cv_pdf / d.cv_text) when it made one:
   // same facts as the real CV, reordered and reworded for the posting. Otherwise
   // the general CV from cv.en.md / cv.nl.md.
-  const tailored = !!(d.cv_pdf && d.cv_text);
+  // cv_ver 2+ = made from the current CV; an older tailored copy is ignored until the bot remakes it.
+  const tailored = !!(d.cv_pdf && d.cv_text && (d.cv_ver || 0) >= 2);
   const cv = tailored ? d.cv_text : (CVTEXT[lang === "en" ? "en" : "nl"] || pickLang(d.tailored_cv, lang));
   const cvText = cv || pickLang(d.cv_highlights, lang);
   const cvTarget = tailored ? { url: d.cv_pdf, name: "Baver Ok - CV - " + safeName(j.title) + ".pdf" } : null;

@@ -25,6 +25,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 PHOTO = os.path.join(HERE, "cv_photo.jpg")
 TEAL = "#0f6e6e"
+CV_VERSION = 2          # bump when the CV content/design changes: tailored CVs are remade
 MASTER = {"en": os.path.join(HERE, "cv_master.en.json"),
           "nl": os.path.join(HERE, "cv_master.nl.json")}
 
