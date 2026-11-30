@@ -2427,7 +2427,14 @@ def make_tailored_cv(job_id, job_text, info, lang, browser):
         except OSError:
             pass
         return None
-    return {"cv_pdf": f"prepared/cv/{job_id}.pdf", "cv_text": cv_render.to_markdown(data)}
+    return {"cv_pdf": f"prepared/cv/{job_id}.pdf", "cv_text": cv_render.to_markdown(data),
+            "cv_ver": cv_render.CV_VERSION}
+
+
+def _cv_fails(d):
+    """Failed tailoring attempts for the CURRENT cv version (an older version's
+    failures do not count: the new CV is worth a fresh try)."""
+    return int(d.get("cv_fail", 0)) if d.get("cv_fail_ver") == cv_render.CV_VERSION else 0
 
 
 def has_tailored_cv(job_id):
@@ -2436,7 +2443,8 @@ def has_tailored_cv(job_id):
         d = json.load(open(p, encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
         return False
-    return bool(d.get("cv_pdf")) and os.path.exists(os.path.join(TAILORED_DIR, f"{job_id}.pdf"))
+    return (bool(d.get("cv_pdf")) and d.get("cv_ver") == cv_render.CV_VERSION
+            and os.path.exists(os.path.join(TAILORED_DIR, f"{job_id}.pdf")))
 
 
 def add_tailored_cv(job_id, job_text, info, lang, browser):
@@ -2458,8 +2466,10 @@ def add_tailored_cv(job_id, job_text, info, lang, browser):
     if res:
         d.update(res)
         d.pop("cv_fail", None)
+        d.pop("cv_fail_ver", None)
     else:
-        d["cv_fail"] = int(d.get("cv_fail", 0)) + 1
+        d["cv_fail"] = _cv_fails(d) + 1
+        d["cv_fail_ver"] = cv_render.CV_VERSION
     save_json(p, d)
     return bool(res)
 
@@ -2476,7 +2486,7 @@ def backfill_tailored_cvs(browser, jobs, budget=None):
             d = json.load(open(p, encoding="utf-8"))
         except (FileNotFoundError, json.JSONDecodeError):
             continue
-        if not d.get("cover_letter") or int(d.get("cv_fail", 0)) >= 2 or has_tailored_cv(jid):
+        if not d.get("cover_letter") or _cv_fails(d) >= 2 or has_tailored_cv(jid):
             continue
         todo.append(j)
     todo.sort(key=lambda j: (bool(j.get("dutch_stretch")), -int(j.get("match_score", 0) or 0)))
