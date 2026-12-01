@@ -2357,10 +2357,28 @@ Reply ONLY with JSON:
 {{
   "headline": "one line, max 85 characters, 3-4 key phrases separated by ' · ', the candidate's real strengths that this job asks for first",
   "summary": "the CV summary rewritten for THIS job, 70-100 words, first person, opening with what the job needs most; only facts from the CV; keep **bold** on the key words (customer, the job's main field, employer names)",
+  "focus": ["4-6 short phrases (max 3 words each): the posting's own key requirements this CV was tuned for, e.g. B2B software, AI search, Canva/Figma"],
   "experience": [ {{"id": "episto", "bullets": [{{"id": "epi-1"}}, {{"id": "epi-3", "text": "optional light rewording"}}]}} ],
   "projects": [ {{"id": "pupsmart", "bullets": [{{"id": "pup-1"}}]}} ],
   "skills": [ {{"label": "SEO & marketing", "items": ["items from the CV", "most relevant first"]}} ]
 }}
+
+FIRST read the posting and note its 6-10 key requirements and keywords: the field and audience
+(e.g. B2B SaaS, e-commerce, local businesses), the tasks (e.g. SEO/GEO articles, LinkedIn posts,
+carousels, ad campaigns), the tools (Canva, Figma, Semrush ...) and the traits it wants. The CV
+must VISIBLY answer every one of them the candidate truly covers, in the posting's own words:
+- the headline names the role's field and the 3 strongest matching skills;
+- the summary starts with what this employer needs and says how the candidate delivers it, naming
+  the employer's field and tasks (not a generic summary with a new first line);
+- the bullets that prove those requirements come first, and a bullet may be reworded freely (same
+  facts, same numbers) to use the posting's vocabulary. Two CVs for two different jobs must look
+  clearly different: different summary, different headline, different bullets first, different skills.
+Truthful bridges you MAY use: the "PDKS" ranking is SEO for a B2B software product (access-control
+software), so call it B2B software, never "SaaS"; the freelance construction client, the agency client
+sites and the ŞOK Market / Aras Kargo platforms are B2B client work; the Google Ads test is paid
+search; the free site check is lead generation; kxp.be was written in English, Dutch and French;
+Canva is a tool he uses. NEVER claim a tool or skill that is not in the CV (e.g. Webflow, Figma
+unless the Design line is shown, HubSpot, Photoshop): leave it out instead of pretending.
 
 Rules:
 - experience: always include episto, freelance and kxp, each with the 2-4 bullets most relevant
@@ -2403,7 +2421,12 @@ THE CV (JSON, ids to reference):
     except Exception as e:                       # a bad answer must not stop the run
         print(f"  tailor_cv: {type(e).__name__}: {e}")
         return None
-    return cv_render.merge_tailored(master, answer, lang)
+    data = cv_render.merge_tailored(master, answer, lang)
+    if data is not None:
+        raw = answer.get("focus") if isinstance(answer, dict) else None
+        data["focus"] = [re.sub(r"\s+", " ", str(x)).strip()[:32] for x in (raw or [])
+                         if str(x).strip()][:6]
+    return data
 
 
 def make_tailored_cv(job_id, job_text, info, lang, browser):
@@ -2428,7 +2451,7 @@ def make_tailored_cv(job_id, job_text, info, lang, browser):
             pass
         return None
     return {"cv_pdf": f"prepared/cv/{job_id}.pdf", "cv_text": cv_render.to_markdown(data),
-            "cv_ver": cv_render.CV_VERSION}
+            "cv_ver": cv_render.CV_VERSION, "cv_focus": data.get("focus", [])}
 
 
 def _cv_fails(d):
@@ -2463,6 +2486,7 @@ def add_tailored_cv(job_id, job_text, info, lang, browser):
     except Exception as e:
         print(f"  tailored CV failed: {type(e).__name__}: {e}")
         res = None
+    d["job_excerpt"] = job_text[:5000]     # lets a later CV remake skip re-reading the page
     if res:
         d.update(res)
         d.pop("cv_fail", None)
@@ -2474,10 +2498,12 @@ def add_tailored_cv(job_id, job_text, info, lang, browser):
     return bool(res)
 
 
-def backfill_tailored_cvs(browser, jobs, budget=None):
-    """Tailor a CV for Ready jobs that have a letter but no tailored CV yet, best
-    fits first. Re-reads the posting (same as the letter backfill). Budgeted per run."""
+def backfill_tailored_cvs(browser, jobs, budget=None, max_minutes=None):
+    """Tailor a CV for Ready jobs that have a letter but no up-to-date tailored CV,
+    best fits first. Uses the posting text saved with the letter (job_excerpt) when
+    there is one, otherwise re-reads the posting. Budgeted per run, and by time."""
     budget = CV_TAILOR_BUDGET if budget is None else budget
+    deadline = time.time() + max_minutes * 60 if max_minutes else None
     todo = []
     for j in jobs["jobs"]:
         jid = j.get("id")
@@ -2488,16 +2514,22 @@ def backfill_tailored_cvs(browser, jobs, budget=None):
             continue
         if not d.get("cover_letter") or _cv_fails(d) >= 2 or has_tailored_cv(jid):
             continue
-        todo.append(j)
-    todo.sort(key=lambda j: (bool(j.get("dutch_stretch")), -int(j.get("match_score", 0) or 0)))
+        todo.append((j, d.get("job_excerpt") or ""))
+    todo.sort(key=lambda t: (bool(t[0].get("dutch_stretch")), -int(t[0].get("match_score", 0) or 0)))
     todo = todo[:budget]
     if not todo:
         return 0
     print(f"\nTailoring CVs for {len(todo)} matched job(s)...")
     done = 0
-    for j in todo:
+    for j, excerpt in todo:
+        if deadline and time.time() > deadline:
+            print(f"  time cap reached after {done} CV(s); the rest go next run.")
+            break
         jid, url = j.get("id"), j.get("url")
-        job_text, _mail = fetch_job_detail(browser, url, jid, check_closed=True)
+        if excerpt:
+            job_text = excerpt
+        else:
+            job_text, _mail = fetch_job_detail(browser, url, jid, check_closed=True)
         if job_text == LI_CLOSED:
             _drop_closed(jobs, jid)
             print(f"  CLOSED — removed {j.get('title','')[:50]}")
@@ -3509,7 +3541,7 @@ def main():
             # over. Finding a job the candidate can apply to comes before having
             # its letter pre-written.
             backfill_letters(browser, jobs, cv_text, budget=120, checkpoint=checkpoint)
-            backfill_tailored_cvs(browser, jobs)
+            backfill_tailored_cvs(browser, jobs, max_minutes=60)
             _gone = prune_tailored_cvs(jobs)
             if _gone:
                 print(f"  removed {_gone} tailored CV(s) of jobs that left Ready")

@@ -238,7 +238,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-const APP_VERSION = "v93";              // MUST match CACHE in sw.js — it is how you tell whether the phone got the deploy
+const APP_VERSION = "v94";             // MUST match CACHE in sw.js — it is how you tell whether the phone got the deploy
 const LS = "jobstatus";                    // { jobId: "applied" | "skipped" | "closed" }
 const LS_AT = "jobstatus_at";              // { jobId: epoch ms the status was set }
 const getStatus = () => JSON.parse(localStorage.getItem(LS) || "{}");
@@ -818,6 +818,8 @@ function renderPrepared(j, d, box) {
       <div class="quote">${esc(letterP)}</div>
       <button class="copybtn" data-copy="letter">Copy cover letter</button></div>
     ${cv ? `<div class="sec"><div class="h">${tailored ? "CV tailored to this job" : "My CV"} ${lang === "en" ? "🇬🇧 English" : "🇳🇱 Nederlands"}</div>
+      ${tailored && (d.cv_focus || []).length ? `<div class="hint" style="text-align:left;margin:0 0 6px">✨ Tuned for: <b>${d.cv_focus.map(esc).join(" · ")}</b></div>` : ""}
+      ${!tailored && d.cv_pdf ? '<div class="hint" style="text-align:left;margin:0 0 6px">The CV made for this job used your old CV, so it is being rebuilt from the new one (the next bot run). Until then this is your general CV.</div>' : ""}
       <div class="quote" style="max-height:260px;overflow-y:auto">${esc(cvP)}</div>
       <button class="copybtn" data-copy="cv">Copy CV</button></div>`
       : (cvText ? `<div class="sec"><div class="h">CV highlights for this job</div>${bullets(cvText)}</div>` : "")}
