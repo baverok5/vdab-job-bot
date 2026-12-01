@@ -2525,6 +2525,10 @@ def backfill_tailored_cvs(browser, jobs, budget=None, max_minutes=None):
         if deadline and time.time() > deadline:
             print(f"  time cap reached after {done} CV(s); the rest go next run.")
             break
+        _why = ds_blocked() if DEEPSEEK_API_KEY else None
+        if _why:                       # no point reading postings we cannot tailor
+            print(f"  stopping after {done} CV(s): {_why}; the rest go next run.")
+            break
         jid, url = j.get("id"), j.get("url")
         if excerpt:
             job_text = excerpt

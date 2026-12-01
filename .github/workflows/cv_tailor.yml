@@ -36,6 +36,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           RETAILOR_MINUTES: "150"
+          DS_RUN_BUDGET: "1.50"      # ~0.001 per CV: the default $0.25 cap stopped the first run at 277
         run: python -u retailor_cvs.py
 
       - name: Commit results
