@@ -2306,6 +2306,25 @@ commuting, hours, start date, mobility). Never invent others:
 END the letter with a confident, specific closing: what he would do in the first
 weeks, and a request to talk. No "I hope", no "I would be grateful".
 
+WRITE LIKE A PERSON, NOT LIKE AI (the reader may be hunting for AI text):
+- No em dashes and no en dashes anywhere; use a comma, a full stop or "and".
+- Never use: delve, testament, tapestry, pivotal, crucial, vibrant, landscape, underscore,
+  showcase, foster, passionate, thrilled, excited, eager, leverage, dynamic, fast-paced, seamless,
+  robust, cutting-edge, "exactly the kind of", "I am writing to", "I look forward to the opportunity".
+- No "not only ... but also", no "it is not just X, it is Y", no sentence ending in an "-ing"
+  phrase that adds fake depth ("..., highlighting my commitment"), no list of three abstract nouns,
+  no generic upbeat closing. Plain words: "is", "has", "did", "built".
+- Vary the rhythm: some short sentences, some longer ones. Contractions are fine (I'm, I've).
+  One concrete detail per paragraph (a number, a site, a client). Have a view about the job.
+- Answer exactly what the posting asks. If it asks for work examples, say which ones he would
+  send (the real results in the CV). If it gives a personal instruction (for example "no copy-pasted
+  AI text, convince me"), answer it like a person in one plain sentence.
+- If the posting's field matches one of his past roles, NAME that role in the email and the letter
+  with one concrete line from the CV; never leave a directly relevant job out. Healthcare, medtech or
+  clinical postings: the ViviDoctor front-end role on a healthcare web app (2018-2019). Logistics or
+  warehouse: Katoen Natie. Teaching, hospitality or people-facing: the tango studio. Web or front-end:
+  ViviDoctor and the sites he built.
+
 Reply ONLY with JSON:
 {{
 {fields}
@@ -2326,8 +2345,56 @@ Baver Ok
 +32 470 42 48 36
 baverok@gmail.com
 baverok.com | linkedin.com/in/baverok"""
-    return ask_llm(prompt, expect_json=True, provider=WRITE_PROVIDER,
+    docs = ask_llm(prompt, expect_json=True, provider=WRITE_PROVIDER,
                    gemini_model=GEMINI_WRITE_MODEL)
+    return _humanize(docs, lang) if isinstance(docs, dict) else docs
+
+
+# Words and marks that give machine-written letters away (from the humanizer guide
+# based on Wikipedia's "Signs of AI writing"). A letter that still has any of them
+# gets ONE rewrite pass that names exactly what to remove.
+_AI_TELLS = re.compile(
+    r"[—–]|\b(?:delve\w*|testament|tapestry|pivotal|crucial|vibrant|landscape|underscor\w+|"
+    r"showcas\w+|foster\w*|passionate|thrilled|excited|eager|leverag\w+|dynamic|fast-paced|"
+    r"seamless\w*|robust|cutting-edge|i am writing to|exactly the kind of|"
+    r"not only\b.{0,80}\bbut also|it(?:'s| is) not just|i look forward to the opportunity|"
+    r"i would welcome|i hope)\b", re.I)
+_LETTER_FIELDS = ("email_subject", "email_body", "cover_letter")
+
+
+def _ai_tells(docs):
+    found = []
+    for k in _LETTER_FIELDS:
+        found += [m.group(0) for m in _AI_TELLS.finditer(str(docs.get(k, "")))]
+    return found
+
+
+def _humanize(docs, lang):
+    """One targeted rewrite when the letter still reads like AI. Keeps the facts,
+    removes the flagged words and marks, and is only accepted if it has fewer tells."""
+    tells = _ai_tells(docs)
+    if not tells:
+        return docs
+    prompt = f"""Edit these application texts so they no longer read like AI wrote them. Keep every
+fact, number, name and the language ({'English' if lang == 'en' else 'Dutch'}). Remove or replace exactly
+these flagged words/marks wherever they occur: {sorted(set(t.lower() for t in tells))}.
+Rules: no em dashes or en dashes (use a comma, a full stop or "and"); plain words; vary sentence
+length; keep contractions; do not add new claims; do not lengthen the text; keep the signature
+block unchanged. Reply ONLY with JSON with the same keys: {list(_LETTER_FIELDS)}.
+
+{json.dumps({k: docs.get(k, '') for k in _LETTER_FIELDS}, ensure_ascii=False)}"""
+    try:
+        new = ask_llm(prompt, expect_json=True, provider=WRITE_PROVIDER,
+                      gemini_model=GEMINI_WRITE_MODEL)
+    except QuotaExhausted:
+        return docs
+    except Exception as e:
+        print(f"  humanize: {type(e).__name__}: {e}")
+        return docs
+    if isinstance(new, dict) and all(new.get(k) for k in _LETTER_FIELDS) \
+            and len(_ai_tells(new)) < len(tells):
+        return {**docs, **{k: new[k] for k in _LETTER_FIELDS}}
+    return docs
 
 
 def tailor_cv(job_text, info, lang):
@@ -2425,7 +2492,7 @@ THE CV (JSON, ids to reference):
     if data is not None:
         raw = answer.get("focus") if isinstance(answer, dict) else None
         data["focus"] = [re.sub(r"\s+", " ", str(x)).strip()[:32] for x in (raw or [])
-                         if str(x).strip()][:6]
+                         if str(x).strip() and not cv_render.unknown_tool(str(x), master)][:6]
     return data
 
 
@@ -2512,7 +2579,8 @@ def backfill_tailored_cvs(browser, jobs, budget=None, max_minutes=None):
             d = json.load(open(p, encoding="utf-8"))
         except (FileNotFoundError, json.JSONDecodeError):
             continue
-        if not d.get("cover_letter") or _cv_fails(d) >= 2 or has_tailored_cv(jid):
+        if (not d.get("cover_letter") or _cv_fails(d) >= 2 or has_tailored_cv(jid)
+                or d.get("hand_written")):
             continue
         todo.append((j, d.get("job_excerpt") or ""))
     todo.sort(key=lambda t: (bool(t[0].get("dutch_stretch")), -int(t[0].get("match_score", 0) or 0)))
@@ -2604,7 +2672,14 @@ def write_letter(job_id, url, job_text, apply_email, cv_text, info=None, browser
         return False
     if not docs:
         return False
+    try:                       # keep what is already saved next to the letter (CV, posting text)
+        prev = json.load(open(out, encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        prev = {}
+    keep = {k: prev[k] for k in ("cv_pdf", "cv_text", "cv_ver", "cv_focus", "cv_fail",
+                                 "cv_fail_ver", "job_excerpt") if k in prev}
     save_json(out, {
+        **keep,
         "id": job_id,
         "url": url,
         "status": "ready",
@@ -2614,9 +2689,9 @@ def write_letter(job_id, url, job_text, apply_email, cv_text, info=None, browser
         "email_body": docs.get("email_body", ""),
         "cover_letter": docs.get("cover_letter", ""),
         "cv_highlights": docs.get("cv_highlights", ""),
-        "fmt": 6,   # 6 = personal-voice letter (no apologies, car/Brussels note) + tailored CV when made
+        "fmt": 7,   # 7 = human-voice letter (no AI tells, relevant past role named) + tailored CV when made
     })
-    if browser is not None:
+    if browser is not None and not has_tailored_cv(job_id):
         add_tailored_cv(job_id, job_text, info, lang, browser)
     return True
 
@@ -2635,7 +2710,8 @@ def has_letter(job_id):
     p = os.path.join(PREPARED_DIR, f"{job_id}.json")
     try:
         d = json.load(open(p, encoding="utf-8"))
-        return bool(d.get("cover_letter")) and d.get("fmt", 0) >= 6
+        # hand_written: a letter written by hand for one job; never regenerated
+        return bool(d.get("cover_letter")) and (d.get("fmt", 0) >= 7 or bool(d.get("hand_written")))
     except (FileNotFoundError, json.JSONDecodeError):
         return False
 

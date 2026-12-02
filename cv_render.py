@@ -200,6 +200,27 @@ def _all_text(d):
     return " ".join(t)
 
 
+# Tools and languages a job posting may ask for that are NOT in the CV. A tailored
+# headline, summary or reworded bullet that names one of them is thrown away: the
+# model had put "WordPress/Webflow", Python, HubSpot and Salesforce on CVs.
+_TOOL_DENY = ("webflow", "hubspot", "photoshop", "illustrator", "indesign", "mailchimp",
+              "salesforce", "hootsuite", "marketo", "shopify", "magento", "wix",
+              "squarespace", "after effects", "final cut", "adobe", "zapier", "tableau",
+              "power bi", "looker", "hotjar", "klaviyo", "activecampaign", "jira", "asana",
+              "python", "javascript", "typescript", "angular", "php", "sql", "wordpress.com",
+              "linkedin ads", "meta ads", "tiktok ads", "pinterest ads", "bing ads")
+
+
+def unknown_tool(text, master):
+    """The first tool/skill named in `text` that the real CV does not contain, or None."""
+    low = (text or "").lower()
+    have = _all_text(master).lower()
+    for w in _TOOL_DENY:
+        if w not in have and re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", low):
+            return w
+    return None
+
+
 def merge_tailored(master, t, lang="en"):
     """Build a tailored CV from `master` and the model's answer `t`.
 
@@ -221,6 +242,8 @@ def merge_tailored(master, t, lang="en"):
         if not s or len(s) > maxlen:
             return None
         if _numbers(s) - allowed_nums:                 # an invented figure
+            return None
+        if unknown_tool(s, master):                    # a tool he does not have
             return None
         if re.search(r"https?://|www\.", s):
             if set(re.findall(r"\(([^)]+)\)", s)) - master_links or \
