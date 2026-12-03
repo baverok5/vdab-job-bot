@@ -2133,6 +2133,27 @@ def fetch_linkedin_detail(job_id, check_closed=False):
     return text[:15000], (clean[0] if clean else None)
 
 
+_TALENT_DESC_RX = re.compile(r"^(?:Functieomschrijving|Job description|Description du poste)\s*$", re.I | re.M)
+_TALENT_TAIL_RX = re.compile(r"^(?:Gerelateerde|Vergelijkbare|Soortgelijke|Meer vacatures|Related jobs|Similar jobs)\b.*",
+                             re.I | re.M)
+
+
+def strip_page_chrome(url, text):
+    """The site's own navigation text, without the posting. be.talent.com wraps every
+    job in Dutch menus and notices ("Zoek vacatures", "Vacaturetype", "Inloggen"), so
+    an English description counted as Dutch and got a Dutch letter and CV. Keep the
+    description only: what follows the "Functieomschrijving" heading."""
+    if "talent.com" in (url or ""):
+        m = _TALENT_DESC_RX.search(text or "")
+        if m:
+            body = text[m.end():]
+            t = _TALENT_TAIL_RX.search(body)
+            body = (body[:t.start()] if t else body).strip()
+            if len(body) > 80:
+                return body
+    return text
+
+
 def fetch_job_detail(browser, url, job_id, check_closed=False):
     """Render one job page in a headless browser and return its readable text
     + any apply email. VDAB is a JS app with a bot-protected API, so a real
@@ -2208,7 +2229,7 @@ def fetch_job_detail(browser, url, job_id, check_closed=False):
         clean.append(el)
     apply_email = ", ".join(clean[:2]) if clean else None
 
-    return text[:15000], apply_email
+    return strip_page_chrome(url, text)[:15000], apply_email
 
 
 # ---------------------------------------------------------------- AI steps
@@ -2582,14 +2603,14 @@ def backfill_tailored_cvs(browser, jobs, budget=None, max_minutes=None):
         if (not d.get("cover_letter") or _cv_fails(d) >= 2 or has_tailored_cv(jid)
                 or d.get("hand_written")):
             continue
-        todo.append((j, d.get("job_excerpt") or ""))
+        todo.append((j, d.get("job_excerpt") or "", d.get("lang") or j.get("lang") or ""))
     todo.sort(key=lambda t: (bool(t[0].get("dutch_stretch")), -int(t[0].get("match_score", 0) or 0)))
     todo = todo[:budget]
     if not todo:
         return 0
     print(f"\nTailoring CVs for {len(todo)} matched job(s)...")
     done = 0
-    for j, excerpt in todo:
+    for j, excerpt, saved_lang in todo:
         if deadline and time.time() > deadline:
             print(f"  time cap reached after {done} CV(s); the rest go next run.")
             break
@@ -2608,7 +2629,9 @@ def backfill_tailored_cvs(browser, jobs, budget=None, max_minutes=None):
             continue
         if not job_text:
             continue
-        lang = job_lang(j.get("title"), job_text)
+        # The CV follows the language of the LETTER (saved with it), never a second
+        # guess from the page text: that mismatch gave an English posting a Dutch CV.
+        lang = saved_lang if saved_lang in ("en", "nl") else job_lang(j.get("title"), job_text)
         if add_tailored_cv(jid, job_text, {"title": j.get("title", ""),
                                             "company": j.get("company", "")}, lang, browser):
             done += 1
