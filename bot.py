@@ -4050,6 +4050,11 @@ _TALENT_CLOSED_RX = re.compile(
     r"|vacature\s+is\s+niet\s+(?:meer|langer)\s+beschikbaar|job\s+is\s+no\s+longer\s+available", re.I)
 
 
+_TALENT_GONE_RX = re.compile(
+    r"deze\s+pagina\s+is\s+verplaatst\s+of\s+bestaat\s+niet\s+meer|this\s+page\s+(?:has\s+moved|no\s+longer\s+exists)"
+    r"|cette\s+page\s+(?:a\s+été\s+déplacée|n['’]existe\s+plus)", re.I)
+
+
 def _talent_open(browser, job):
     """Talent.com: render the posting like a visitor and look for the closed banner.
     Banner in the first screen of text = closed; a full description without it = open;
@@ -4073,6 +4078,9 @@ def _talent_open(browser, job):
         page.close()
     if _TALENT_CLOSED_RX.search(text[:3500]):
         return False, "Closed — Talent.com says applications are no longer accepted."
+    # The posting page is gone altogether: the site's own 404 page and no description.
+    if _TALENT_GONE_RX.search(text[:3000]) and "Functieomschrijving" not in text:
+        return False, "Closed — Talent.com no longer has this posting."
     if re.search(r"^(?:Functieomschrijving|Job description|Description du poste)\s*$", text, re.I | re.M) \
             and len(text) > 1200:
         return True, None
