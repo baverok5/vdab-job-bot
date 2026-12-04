@@ -2199,6 +2199,9 @@ def fetch_job_detail(browser, url, job_id, check_closed=False):
     if "talent.com" in url and _TALENT_CLOSED_RX.search(text[:3500]):
         print(f"  talent {job_id}: closed (applications no longer accepted)")
         return LI_CLOSED, None
+    if "talent.com" in url and (_talent_age_days(text) or 0) >= TALENT_MAX_AGE_DAYS:
+        print(f"  talent {job_id}: {_talent_age_days(text)}+ days old, treated as closed")
+        return LI_CLOSED, None
     if len(text) < 300 or "Toepassing laden" in text:
         print(f"  (page did not render real content for {job_id})")
         return None, None
@@ -4050,6 +4053,28 @@ _TALENT_CLOSED_RX = re.compile(
     r"|vacature\s+is\s+niet\s+(?:meer|langer)\s+beschikbaar|job\s+is\s+no\s+longer\s+available", re.I)
 
 
+# Talent.com keeps showing a listing long after the employer's own page is closed, and its
+# "applications no longer accepted" banner is decided in the visitor's browser (by country),
+# so a server never sees it. What a server does see is the posting's age ("21 dagen geleden",
+# "30+ dagen geleden"), and a posting that old is treated as closed.
+TALENT_MAX_AGE_DAYS = int(os.environ.get("TALENT_MAX_AGE_DAYS", "14"))
+_TALENT_AGE_RX = re.compile(r"(\d+)\+?\s*(dag(?:en)?|days?|maand(?:en)?|months?)\s+(?:geleden|ago)", re.I)
+
+
+def _talent_age_days(text):
+    """Age in days of a Talent.com posting from the text on its page, or None."""
+    m = _TALENT_AGE_RX.search((text or "")[:4000])
+    if not m:
+        return None
+    n = int(m.group(1))
+    return n * 30 if m.group(2).lower().startswith(("maand", "month")) else n
+
+
+_TALENT_GONE_RX = re.compile(
+    r"deze\s+pagina\s+is\s+verplaatst\s+of\s+bestaat\s+niet\s+meer|this\s+page\s+(?:has\s+moved|no\s+longer\s+exists)"
+    r"|cette\s+page\s+(?:a\s+été\s+déplacée|n['’]existe\s+plus)", re.I)
+
+
 def _talent_open(browser, job):
     """Talent.com: render the posting like a visitor and look for the closed banner.
     Banner in the first screen of text = closed; a full description without it = open;
@@ -4073,8 +4098,14 @@ def _talent_open(browser, job):
         page.close()
     if _TALENT_CLOSED_RX.search(text[:3500]):
         return False, "Closed — Talent.com says applications are no longer accepted."
+    # The posting page is gone altogether: the site's own 404 page and no description.
+    if _TALENT_GONE_RX.search(text[:3000]) and "Functieomschrijving" not in text:
+        return False, "Closed — Talent.com no longer has this posting."
     if re.search(r"^(?:Functieomschrijving|Job description|Description du poste)\s*$", text, re.I | re.M) \
             and len(text) > 1200:
+        age = _talent_age_days(text)
+        if age is not None and age >= TALENT_MAX_AGE_DAYS:
+            return False, f"Closed — this Talent.com posting is {age}+ days old; they close within about two weeks."
         return True, None
     return None, None
 
