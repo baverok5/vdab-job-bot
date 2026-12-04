@@ -1,0 +1,24 @@
+name: Talent probe
+
+# Read-only diagnostic: shows what be.talent.com postings look like to the bot and
+# whether the closed check recognises the closed ones. Changes nothing.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          pip install requests beautifulsoup4 playwright
+          python -m playwright install --with-deps chromium
+      - run: python -u talent_probe.py
