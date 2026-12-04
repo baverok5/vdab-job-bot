@@ -25,7 +25,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 PHOTO = os.path.join(HERE, "cv_photo.jpg")
 TEAL = "#0f6e6e"
-CV_VERSION = 2          # bump when the CV content/design changes: tailored CVs are remade
+CV_VERSION = 3          # bump when the CV content/design changes: tailored CVs are remade
+                        # (3: tailored CVs keep ALL the work and only reorder it)
 MASTER = {"en": os.path.join(HERE, "cv_master.en.json"),
           "nl": os.path.join(HERE, "cv_master.nl.json")}
 
@@ -260,13 +261,19 @@ def merge_tailored(master, t, lang="en"):
     if summary and 40 <= len(summary.split()) <= 150:
         out["summary"] = summary
 
-    def pick(section, given, always=(), max_items=None, min_bullets=1):
+    def pick(section, given):
+        """ORDER ONLY. Nothing the candidate has done is ever left out of a tailored
+        CV: the model's list says what comes first; every job, project and bullet it
+        did not mention follows, in the CV's own order."""
         by_id = {e["id"]: e for e in master[section]}
-        chosen = []
+        said = {}
         for g in (given if isinstance(given, list) else []):
             e = by_id.get(g.get("id")) if isinstance(g, dict) else None
-            if e is None or any(c["id"] == e["id"] for c in chosen):
-                continue
+            if e is not None and e["id"] not in said:
+                said[e["id"]] = g
+        res = []
+        for eid in list(said) + [i for i in by_id if i not in said]:
+            e, g = by_id[eid], said.get(eid) or {}
             bm = {b["id"]: b for b in e["bullets"]}
             bullets = []
             for gb in (g.get("bullets") or []):
@@ -281,19 +288,17 @@ def merge_tailored(master, t, lang="en"):
                     if new and 0.6 <= len(new) / max(len(text), 1) <= 1.5:
                         text = new
                 bullets.append({"id": bid, "t": text})
-            if len(bullets) >= min_bullets:
-                chosen.append({"id": e["id"], "title": e["title"], "bullets": bullets})
-        for aid in always:                      # the jobs that must never vanish
-            if not any(c["id"] == aid for c in chosen):
-                chosen.append(copy.deepcopy(by_id[aid]))
-        return chosen if max_items is None else chosen[:max(max_items, len(always))]
+            for b in e["bullets"]:             # whatever the model left out stays, after the rest
+                if not any(x["id"] == b["id"] for x in bullets):
+                    bullets.append(dict(b))
+            res.append({"id": eid, "title": e["title"], "bullets": bullets})
+        return res
 
     order = [e["id"] for e in master["experience"]]
-    exp = pick("experience", t.get("experience"), always=("episto", "freelance", "kxp"))
-    exp.sort(key=lambda e: order.index(e["id"]))      # still newest first
+    exp = pick("experience", t.get("experience"))
+    exp.sort(key=lambda e: order.index(e["id"]))      # the jobs stay newest first
     out["experience"] = exp
-    out["projects"] = pick("projects", t.get("projects"), max_items=4) or \
-        copy.deepcopy(master["projects"][:3])
+    out["projects"] = pick("projects", t.get("projects"))      # relevant ones first, none removed
 
     skills = []
     by_label = {s["label"].lower(): s for s in master["skills"]}
@@ -307,6 +312,7 @@ def merge_tailored(master, t, lang="en"):
             real = have.get(str(i).lower())
             if real and real not in items:
                 items.append(real)
+        items += [i for i in base["items"] if i not in items]      # none dropped, the rest follow
         if items:
             skills.append({"label": base["label"], "items": items})
     for s in master["skills"]:                         # never lose a whole line

@@ -2458,9 +2458,16 @@ must VISIBLY answer every one of them the candidate truly covers, in the posting
 - the headline names the role's field and the 3 strongest matching skills;
 - the summary starts with what this employer needs and says how the candidate delivers it, naming
   the employer's field and tasks (not a generic summary with a new first line);
-- the bullets that prove those requirements come first, and a bullet may be reworded freely (same
-  facts, same numbers) to use the posting's vocabulary. Two CVs for two different jobs must look
-  clearly different: different summary, different headline, different bullets first, different skills.
+- the bullets that prove those requirements come FIRST in their job, and a bullet may be reworded
+  freely (same facts, same numbers) to use the posting's vocabulary. Two CVs for two different jobs
+  must look clearly different: different summary, different headline, different bullets and projects
+  first, different skills first.
+
+THE MOST IMPORTANT RULE: NOTHING THE CANDIDATE HAS DONE IS EVER REMOVED. Every job, every bullet,
+every project and every skill stays on every CV (the code keeps whatever you leave out, after the
+ones you list). You only (1) rewrite the headline and the summary, (2) put the most relevant
+bullets, projects and skills first, and (3) lightly reword bullets. Listing fewer items does NOT
+delete the rest, it just puts them after the ones you listed.
 Truthful bridges you MAY use: the "PDKS" ranking is SEO for a B2B software product (access-control
 software), so call it B2B software, never "SaaS"; the freelance construction client, the agency client
 sites and the ŞOK Market / Aras Kargo platforms are B2B client work; the Google Ads test is paid
@@ -2469,10 +2476,10 @@ Canva is a tool he uses. NEVER claim a tool or skill that is not in the CV (e.g.
 unless the Design line is shown, HubSpot, Photoshop): leave it out instead of pretending.
 
 Rules:
-- experience: always include episto, freelance and kxp, each with the 2-4 bullets most relevant
-  to this posting, most relevant first. Include vividoctor only for web/front-end/technical jobs,
-  tango only for customer-facing, sales or people jobs, and katoen only for logistics, warehouse,
-  operations, shift or hands-on jobs. Do not reorder the jobs themselves.
+- experience: for each job (episto, freelance, katoen, kxp, vividoctor, tango) list its bullet ids
+  with the most relevant to this posting FIRST. Do not reorder the jobs themselves. For a posting
+  in a field that matches a past job (healthcare or web: vividoctor; logistics: katoen; people or
+  customer-facing: tango) give that job's bullet a rewording that states the link to the posting.
 - Make the CV speak to the job's FIELD, the way a human would rewrite it for that employer:
   * SEO / content / organic growth: lead with the SEO results (the #3 and #4 Google rankings,
     keyword research, technical SEO, schema, GEO), the SEO tools, and the SEO projects.
@@ -2484,16 +2491,16 @@ Rules:
   * AI / automation: lead with the AI agent panel and AI video pipeline projects, Claude Code,
     the AI skills; for web / WordPress / e-commerce: the site builds, WooCommerce and landing pages.
   * Sales / account / lead generation: lead with the freelance wins, discovery meetings and proposals.
-  Skills the job does not ask for are shortened or dropped; the Design line stays hidden unless
-  the job asks for graphic or visual work.
+  Skills the job does not ask for simply come later in their line (never removed); the Design line
+  stays hidden unless the job asks for graphic or visual work.
 - A bullet may be reworded ("text") ONLY to use the posting's own vocabulary for something the
   candidate really did (e.g. Google Ads <-> SEA, webshop <-> e-commerce). Keep every number,
   name, tool and markdown link ([text](url)) and the **bold** marks exactly. When unsure, give only the id.
-- projects: 2-4 projects ordered by relevance to the job (each project has one line; give its id
-  and bullet id). Pick the ones that prove what this job asks for.
+- projects: list ALL the projects ordered by relevance to the job, the ones that prove what this
+  job asks for first (each project has one line; give its id and bullet id).
 - skills: the three normal labels (plus "Design" when the job asks for graphic work), items
-  reordered with the job's keywords first; you may drop items that are irrelevant for this job but
-  never add one that is not in the CV. A label marked "optional": true is hidden by default.
+  reordered with the job's keywords first; never add an item that is not in the CV, never drop one.
+  A label marked "optional": true is hidden by default.
 - The candidate speaks Dutch at B1/A2+; never claim more.
 
 THE JOB ({info.get('title', '')} at {info.get('company', '')}):
@@ -2525,14 +2532,9 @@ def make_tailored_cv(job_id, job_text, info, lang, browser):
         return None
     out = os.path.join(TAILORED_DIR, f"{job_id}.pdf")
     _, pages = cv_render.render_pdf(browser, data, out)
-    if pages > 1:                                  # one page, like the master: trim once
-        data["experience"] = [e for e in data["experience"]
-                              if e["id"] in ("episto", "freelance", "kxp")]
-        for e in data["experience"]:
-            e["bullets"] = e["bullets"][:3]
-        data["projects"] = data["projects"][:3]
-        _, pages = cv_render.render_pdf(browser, data, out)
-    if pages > 1:
+    # Never shorten the CV by deleting the candidate's work: render_pdf already shrinks
+    # the type a little to fit one page; if that is not enough, two pages are fine.
+    if pages > 2:
         try:
             os.remove(out)
         except OSError:
