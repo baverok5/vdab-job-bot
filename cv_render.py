@@ -228,14 +228,18 @@ def summary_too_close(master_summary, new_summary):
     return bool(gb) and len(ga & gb) / len(gb) > 0.25
 
 
-def unknown_tool(text, master):
-    """The first tool/skill named in `text` that the real CV does not contain, or None."""
+def unknown_tools(text, master):
+    """Every tool/skill named in `text` that the real CV does not contain."""
     low = (text or "").lower()
     have = _all_text(master).lower()
-    for w in _TOOL_DENY:
-        if w not in have and re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", low):
-            return w
-    return None
+    return [w for w in _TOOL_DENY
+            if w not in have and re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", low)]
+
+
+def unknown_tool(text, master):
+    """The first tool/skill named in `text` that the real CV does not contain, or None."""
+    found = unknown_tools(text, master)
+    return found[0] if found else None
 
 
 def merge_tailored(master, t, lang="en"):
