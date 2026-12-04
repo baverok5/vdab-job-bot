@@ -4195,9 +4195,13 @@ def sweep_closed(browser, jobs, max_minutes=None, checkpoint=None):
 
     def apply_batch():
         nonlocal moved
-        closed_n = sum(1 for _, st, _ in batch if st is False)
-        if len(batch) >= 20 and closed_n / len(batch) >= 0.9:
-            print(f"  ⚠️  {closed_n} of the last {len(batch)} came back closed — that "
+        # Talent.com is left out of this brake: its verdicts rest on evidence in the page (its
+        # own 404, the posting's age), and a batch of mostly old postings really is mostly closed.
+        guarded = [b for b in batch if _source_of(b[0]) != "Talent"]
+        batch_len = len(guarded)
+        closed_n = sum(1 for _, st, _ in guarded if st is False)
+        if batch_len >= 20 and closed_n / batch_len >= 0.9:
+            print(f"  ⚠️  {closed_n} of the last {batch_len} came back closed — that "
                   f"looks like a site blocking us, not {closed_n} vacancies closing at "
                   f"once. Changing nothing and stopping the sweep.")
             batch.clear()
