@@ -2460,7 +2460,13 @@ carousels, ad campaigns), the tools (Canva, Figma, Semrush ...) and the traits i
 must VISIBLY answer every one of them the candidate truly covers, in the posting's own words:
 - the headline names the role's field and the 3 strongest matching skills;
 - the summary starts with what this employer needs and says how the candidate delivers it, naming
-  the employer's field and tasks (not a generic summary with a new first line);
+  the employer's field and tasks (not a generic summary with a new first line). Write it FRESH: do
+  not copy sentences from the CV's own summary. NEVER open with the origin story ("I love the moment
+  a stranger finds a business", "I moved from writing code into digital marketing"). For web,
+  WordPress, webmaster, front-end or technical roles lead with the building skills (WordPress and
+  Elementor sites, the front-end background at ViviDoctor, landing pages, the sites built
+  single-handedly, GA4 and Search Console tracking) and never suggest he left coding behind: there
+  it is a strength. For marketing roles lead with the results;
 - the bullets that prove those requirements come FIRST in their job, and a bullet may be reworded
   freely (same facts, same numbers) to use the posting's vocabulary. Two CVs for two different jobs
   must look clearly different: different summary, different headline, different bullets and projects
@@ -2511,19 +2517,31 @@ THE JOB ({info.get('title', '')} at {info.get('company', '')}):
 
 THE CV (JSON, ids to reference):
 {json.dumps(compact, ensure_ascii=False)}"""
-    try:
-        answer = ask_llm(prompt, expect_json=True, provider=WRITE_PROVIDER,
-                         gemini_model=GEMINI_WRITE_MODEL)
-    except QuotaExhausted:
-        raise
-    except Exception as e:                       # a bad answer must not stop the run
-        print(f"  tailor_cv: {type(e).__name__}: {e}")
-        return None
-    data = cv_render.merge_tailored(master, answer, lang)
-    if data is not None:
-        raw = answer.get("focus") if isinstance(answer, dict) else None
-        data["focus"] = [re.sub(r"\s+", " ", str(x)).strip()[:32] for x in (raw or [])
-                         if str(x).strip() and not cv_render.unknown_tool(str(x), master)][:6]
+    def attempt(extra=""):
+        try:
+            answer = ask_llm(prompt + extra, expect_json=True, provider=WRITE_PROVIDER,
+                             gemini_model=GEMINI_WRITE_MODEL)
+        except QuotaExhausted:
+            raise
+        except Exception as e:                   # a bad answer must not stop the run
+            print(f"  tailor_cv: {type(e).__name__}: {e}")
+            return None
+        data = cv_render.merge_tailored(master, answer, lang)
+        if data is not None:
+            raw = answer.get("focus") if isinstance(answer, dict) else None
+            data["focus"] = [re.sub(r"\s+", " ", str(x)).strip()[:32] for x in (raw or [])
+                             if str(x).strip() and not cv_render.unknown_tool(str(x), master)][:6]
+        return data
+
+    data = attempt()
+    # A "tailored" summary that is really the general one (same opening, copied
+    # sentences) is not tailored: ask once more for a completely new one.
+    if data is not None and cv_render.summary_too_close(master["summary"], data["summary"]):
+        again = attempt("\n\nYOUR LAST SUMMARY REUSED THE CV'S OWN SUMMARY. Write a completely NEW "
+                        "summary: a different first sentence about what THIS employer needs, a "
+                        "different structure, no sentence copied from the CV summary.")
+        if again is not None:
+            data = again
     return data
 
 

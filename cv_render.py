@@ -212,6 +212,22 @@ _TOOL_DENY = ("webflow", "hubspot", "photoshop", "illustrator", "indesign", "mai
               "linkedin ads", "meta ads", "tiktok ads", "pinterest ads", "bing ads")
 
 
+def summary_too_close(master_summary, new_summary):
+    """True when a 'tailored' summary is really the general one: same first words, or a
+    large share of its 4-word runs copied. A webmaster job must not open with the story
+    of moving from code into marketing."""
+    def words(s):
+        return re.findall(r"[\w']+", plain(s or "").lower())
+    a, b = words(master_summary), words(new_summary)
+    if not b:
+        return True
+    if a[:6] == b[:6]:
+        return True
+    grams = lambda w: {tuple(w[i:i + 4]) for i in range(len(w) - 3)}
+    ga, gb = grams(a), grams(b)
+    return bool(gb) and len(ga & gb) / len(gb) > 0.25
+
+
 def unknown_tool(text, master):
     """The first tool/skill named in `text` that the real CV does not contain, or None."""
     low = (text or "").lower()
