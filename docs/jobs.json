@@ -14482,28 +14482,6 @@
    "closed_check_v": 2
   },
   {
-   "id": "4486848515",
-   "url": "https://www.linkedin.com/jobs/view/4486848515",
-   "title": "Sales Support Officer Benelux",
-   "company": "Edgard & Cooper",
-   "location": "Unknown",
-   "match_score": 32,
-   "reason": "Accessible sales-support/coordination role with English plus Dutch-or-French language option and only a 2-4 year ask, so it's a stretch but open.",
-   "apply_email": "",
-   "found_at": "2026-11-11 13:00",
-   "status": "new",
-   "details": "Sales support role for the Benelux Sales & Field Sales teams\nField sales reporting/KPIs, retailer requests, promotional coordination, sales admin in CRM/GS1, e-commerce project support\nFull-time, hybrid (WFH option + one month work-from-anywhere)\nLanguage: fluent English and either Dutch OR French — English suffices\nPay: €3.000–€4.100 gross/month + bonus, meal/eco vouchers, 32 holidays",
-   "why_good": "Asks for sales data/KPI reporting and Excel -> candidate does GA/Search Console/Semrush reporting and data work daily\nWants process automation and smarter workflows -> candidate writes Python automation and uses AI tools for repetitive tasks\nSupports e-commerce projects and shared tools -> candidate has Shopify/WooCommerce store and catalogue experience\nNeeds a clear communicator across departments -> candidate works across client teams and CMS/content coordination\nGap: it asks 2-4 years in sales support/FMCG coordination, more than the candidate has, and it's a different kind of work (commercial admin, not SEO/web) — still worth a shot given the English option",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": true,
-   "internship": false,
-   "lang": "en",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-04 05:26",
-   "closed_check_v": 2
-  },
-  {
    "id": "4489462072",
    "url": "https://www.linkedin.com/jobs/view/4489462072",
    "title": "Marketing Specialist",
@@ -57633,6 +57611,23 @@
  "new_cv_exp_requeue_v1": true,
  "closed": [
   {
+   "id": "4486848515",
+   "url": "https://www.linkedin.com/jobs/view/4486848515",
+   "title": "Sales Support Officer Benelux",
+   "company": "Edgard & Cooper",
+   "location": "Unknown",
+   "found_at": "2026-11-11 13:00",
+   "match_score": 32,
+   "reason": "Accessible sales-support/coordination role with English plus Dutch-or-French language option and only a 2-4 year ask, so it's a stretch but open.",
+   "lang": "en",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": true,
+   "closed_at": "2026-12-04 11:01",
+   "closed_why": "Closed — the posting no longer accepts applications."
+  },
+  {
    "id": "75000649",
    "url": "https://www.vdab.be/vindeenjob/vacatures/75000649/customer-support-officer-tijdelijk",
    "title": "Customer Support Officer (Tijdelijk)",
@@ -66274,23 +66269,6 @@
    },
    "closed_at": "2026-11-11 10:29",
    "closed_why": "Closed — EURES has withdrawn this vacancy."
-  },
-  {
-   "id": "74793715",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/74793715/digital-marketeer-content-creator",
-   "title": "Digital Marketeer & Content Creator",
-   "company": "VOSSCHEMIE BENELUX",
-   "location": "Lier",
-   "found_at": "2026-10-08 19:59",
-   "match_score": 35,
-   "reason": "Digital marketing/content role in the goal field with a degree route via experience, but it asks for fluent Dutch and 2 years' experience.",
-   "lang": "nl",
-   "internship": false,
-   "apply_email": "vacature@v-sure.eu",
-   "dutch_stretch": true,
-   "exp_stretch": true,
-   "closed_at": "2026-11-11 10:29",
-   "closed_why": "Closed — VDAB has taken this vacancy offline."
   }
  ],
  "ai_requeue_v1": true
