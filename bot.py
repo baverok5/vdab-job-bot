@@ -2196,6 +2196,9 @@ def fetch_job_detail(browser, url, job_id, check_closed=False):
 
     text = re.sub(r"\n{3,}", "\n\n", body_text).strip()
     print(f"  rendered {job_id}: {len(text)} chars of text")
+    if "talent.com" in url and _TALENT_CLOSED_RX.search(text[:3500]):
+        print(f"  talent {job_id}: closed (applications no longer accepted)")
+        return LI_CLOSED, None
     if len(text) < 300 or "Toepassing laden" in text:
         print(f"  (page did not render real content for {job_id})")
         return None, None
@@ -3890,6 +3893,8 @@ def _source_of(job):
         return "EURES"
     if "stepstone" in u:
         return "StepStone"
+    if "talent.com" in u:
+        return "Talent"
     return "other"
 
 
@@ -4004,8 +4009,46 @@ def _stepstone_open(browser, job):
     return None, None
 
 
+# be.talent.com shows a red banner at the top of a closed posting: "Sollicitaties worden
+# niet langer geaccepteerd". The page is built by JavaScript, so it is read in the browser.
+_TALENT_CLOSED_RX = re.compile(
+    r"sollicitaties\s+worden\s+niet\s+langer\s+geaccepteerd|niet\s+langer\s+geaccepteerd"
+    r"|no\s+longer\s+accepting\s+applications|applications\s+are\s+no\s+longer\s+accepted"
+    r"|n['’]accepte\s+plus\s+de\s+candidatures|candidatures\s+ne\s+sont\s+plus\s+accept"
+    r"|vacature\s+is\s+niet\s+(?:meer|langer)\s+beschikbaar|job\s+is\s+no\s+longer\s+available", re.I)
+
+
+def _talent_open(browser, job):
+    """Talent.com: render the posting like a visitor and look for the closed banner.
+    Banner in the first screen of text = closed; a full description without it = open;
+    anything else (page did not render, blocked) = could not tell."""
+    url = job.get("url") or ""
+    if not url.startswith("http"):
+        return None, None
+    page = browser.new_page(user_agent=HEADERS["User-Agent"], locale="nl-BE",
+                            extra_http_headers={"Accept-Language": HEADERS["Accept-Language"]})
+    try:
+        page.goto(url, wait_until="domcontentloaded", timeout=30000)
+        try:
+            page.wait_for_function("document.body && document.body.innerText.length > 800", timeout=12000)
+        except Exception:
+            pass
+        page.wait_for_timeout(800)
+        text = page.inner_text("body")
+    except Exception:
+        return None, None
+    finally:
+        page.close()
+    if _TALENT_CLOSED_RX.search(text[:3500]):
+        return False, "Closed — Talent.com says applications are no longer accepted."
+    if re.search(r"^(?:Functieomschrijving|Job description|Description du poste)\s*$", text, re.I | re.M) \
+            and len(text) > 1200:
+        return True, None
+    return None, None
+
+
 _CLOSED_PHRASES = re.compile(
-    r"no longer (?:available|accepting|open)"
+    r"niet\s+langer\s+geaccepteerd|no longer (?:available|accepting|open)"
     r"|(?:job|position|vacancy|listing|posting)[^.<>]{0,30}(?:has been filled|is filled|has expired|is expired|is closed|has closed|was removed)"
     r"|vacature[^.<>]{0,40}(?:niet meer|verlopen|gesloten|vervuld|offline)"
     r"|(?:offre|poste)[^.<>]{0,40}(?:n'est plus|expir|pourvu)", re.I)
@@ -4043,7 +4086,7 @@ def _board_open(browser, job):
 # live vacancy out of the feed. "Could not tell" keeps the job where it is.
 _OPEN_CHECKERS = {"LinkedIn": _linkedin_open, "VDAB": _vdab_open,
                   "EURES": _eures_open, "StepStone": _stepstone_open,
-                  "other": _board_open}
+                  "Talent": _talent_open, "other": _board_open}
 
 
 def check_still_open(browser, job):

@@ -18,7 +18,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
 
@@ -33,7 +33,7 @@ jobs:
 
       - name: Check every Ready job
         env:
-          CLOSED_SWEEP_MINUTES: "100"
+          CLOSED_SWEEP_MINUTES: "150"
         run: python -u closed_check.py
 
       - name: Commit results
