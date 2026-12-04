@@ -208,7 +208,8 @@ _TOOL_DENY = ("webflow", "hubspot", "photoshop", "illustrator", "indesign", "mai
               "salesforce", "hootsuite", "marketo", "shopify", "magento", "wix",
               "squarespace", "after effects", "final cut", "adobe", "zapier", "tableau",
               "power bi", "looker", "hotjar", "klaviyo", "activecampaign", "jira", "asana",
-              "python", "javascript", "typescript", "angular", "php", "sql", "wordpress.com",
+              "python", "javascript", "typescript", "angular", "php", "sql", "html", "css",
+              "html/css", "gsap", "react", "wpml", "gtm", "tag manager", "wordpress.com",
               "linkedin ads", "meta ads", "tiktok ads", "pinterest ads", "bing ads")
 
 
