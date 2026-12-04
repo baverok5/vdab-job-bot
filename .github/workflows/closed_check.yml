@@ -47,7 +47,7 @@ jobs:
             git push origin HEAD:main && { echo "pushed"; exit 0; }
             echo "push rejected — syncing with remote (attempt $i)"
             git fetch origin main
-            git merge -X ours --no-edit origin/main || { git merge --abort || true; }
+            bash sync_main.sh || true
             sleep $((RANDOM % 6 + 3))
           done
           echo "push still failing after retries" >&2
