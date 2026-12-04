@@ -322,7 +322,7 @@ CLOSED_CHECK_VERSION = 2
 # Ready and filing it under Closed then happens in ONE file. The mid-run
 # checkpoint commits jobs.json but not listing.json, so a run that died partway
 # would otherwise have taken jobs out of Ready without listing them anywhere.
-CLOSED_CAP = int(os.environ.get("CLOSED_CAP", "500"))
+CLOSED_CAP = int(os.environ.get("CLOSED_CAP", "2000"))   # also feeds your Applied/Skipped history, so keep it roomy
 # Every Ready job is re-checked on every run, oldest-checked first. This caps how
 # long that may take, so a slow site cannot stretch the run past the 01:00 UTC
 # DeepSeek peak; whatever is left over is simply first in line next run.
