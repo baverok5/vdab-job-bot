@@ -2196,6 +2196,9 @@ def fetch_job_detail(browser, url, job_id, check_closed=False):
 
     text = re.sub(r"\n{3,}", "\n\n", body_text).strip()
     print(f"  rendered {job_id}: {len(text)} chars of text")
+    if "talent.com" in url and _TALENT_CLOSED_RX.search(text[:3500]):
+        print(f"  talent {job_id}: closed (applications no longer accepted)")
+        return LI_CLOSED, None
     if len(text) < 300 or "Toepassing laden" in text:
         print(f"  (page did not render real content for {job_id})")
         return None, None
@@ -2390,10 +2393,21 @@ def _ai_tells(docs):
     return found
 
 
+def _claimed_tools(docs, lang):
+    """Tools or skills a letter names that the real CV does not have (the model wrote
+    "PHP", "Google Tag Manager", "HubSpot" into a webmaster letter)."""
+    master = cv_render.load_master(lang)
+    found = []
+    for k in _LETTER_FIELDS:
+        found += cv_render.unknown_tools(str(docs.get(k, "")), master)
+    return found
+
+
 def _humanize(docs, lang):
-    """One targeted rewrite when the letter still reads like AI. Keeps the facts,
-    removes the flagged words and marks, and is only accepted if it has fewer tells."""
-    tells = _ai_tells(docs)
+    """One targeted rewrite when the letter still reads like AI or claims a tool the
+    candidate does not have. Keeps the facts, removes the flagged words, marks and
+    claims, and is only accepted if it has fewer problems."""
+    tells = _ai_tells(docs) + _claimed_tools(docs, lang)
     if not tells:
         return docs
     prompt = f"""Edit these application texts so they no longer read like AI wrote them. Keep every
@@ -2401,7 +2415,10 @@ fact, number, name and the language ({'English' if lang == 'en' else 'Dutch'}). 
 these flagged words/marks wherever they occur: {sorted(set(t.lower() for t in tells))}.
 Rules: no em dashes or en dashes (use a comma, a full stop or "and"); plain words; vary sentence
 length; keep contractions; do not add new claims; do not lengthen the text; keep the signature
-block unchanged. Reply ONLY with JSON with the same keys: {list(_LETTER_FIELDS)}.
+block unchanged. Any flagged word that is a TOOL or SKILL (for example PHP, HubSpot, Python) is
+something the candidate does NOT have: delete the sentence or clause that claims it, and write
+nothing about the gap (no "I'm learning", no "although"). Reply ONLY with JSON with the same
+keys: {list(_LETTER_FIELDS)}.
 
 {json.dumps({k: docs.get(k, '') for k in _LETTER_FIELDS}, ensure_ascii=False)}"""
     try:
@@ -2413,7 +2430,7 @@ block unchanged. Reply ONLY with JSON with the same keys: {list(_LETTER_FIELDS)}
         print(f"  humanize: {type(e).__name__}: {e}")
         return docs
     if isinstance(new, dict) and all(new.get(k) for k in _LETTER_FIELDS) \
-            and len(_ai_tells(new)) < len(tells):
+            and len(_ai_tells(new)) + len(_claimed_tools(new, lang)) < len(tells):
         return {**docs, **{k: new[k] for k in _LETTER_FIELDS}}
     return docs
 
@@ -2457,7 +2474,13 @@ carousels, ad campaigns), the tools (Canva, Figma, Semrush ...) and the traits i
 must VISIBLY answer every one of them the candidate truly covers, in the posting's own words:
 - the headline names the role's field and the 3 strongest matching skills;
 - the summary starts with what this employer needs and says how the candidate delivers it, naming
-  the employer's field and tasks (not a generic summary with a new first line);
+  the employer's field and tasks (not a generic summary with a new first line). Write it FRESH: do
+  not copy sentences from the CV's own summary. NEVER open with the origin story ("I love the moment
+  a stranger finds a business", "I moved from writing code into digital marketing"). For web,
+  WordPress, webmaster, front-end or technical roles lead with the building skills (WordPress and
+  Elementor sites, the front-end background at ViviDoctor, landing pages, the sites built
+  single-handedly, GA4 and Search Console tracking) and never suggest he left coding behind: there
+  it is a strength. For marketing roles lead with the results;
 - the bullets that prove those requirements come FIRST in their job, and a bullet may be reworded
   freely (same facts, same numbers) to use the posting's vocabulary. Two CVs for two different jobs
   must look clearly different: different summary, different headline, different bullets and projects
@@ -2508,19 +2531,31 @@ THE JOB ({info.get('title', '')} at {info.get('company', '')}):
 
 THE CV (JSON, ids to reference):
 {json.dumps(compact, ensure_ascii=False)}"""
-    try:
-        answer = ask_llm(prompt, expect_json=True, provider=WRITE_PROVIDER,
-                         gemini_model=GEMINI_WRITE_MODEL)
-    except QuotaExhausted:
-        raise
-    except Exception as e:                       # a bad answer must not stop the run
-        print(f"  tailor_cv: {type(e).__name__}: {e}")
-        return None
-    data = cv_render.merge_tailored(master, answer, lang)
-    if data is not None:
-        raw = answer.get("focus") if isinstance(answer, dict) else None
-        data["focus"] = [re.sub(r"\s+", " ", str(x)).strip()[:32] for x in (raw or [])
-                         if str(x).strip() and not cv_render.unknown_tool(str(x), master)][:6]
+    def attempt(extra=""):
+        try:
+            answer = ask_llm(prompt + extra, expect_json=True, provider=WRITE_PROVIDER,
+                             gemini_model=GEMINI_WRITE_MODEL)
+        except QuotaExhausted:
+            raise
+        except Exception as e:                   # a bad answer must not stop the run
+            print(f"  tailor_cv: {type(e).__name__}: {e}")
+            return None
+        data = cv_render.merge_tailored(master, answer, lang)
+        if data is not None:
+            raw = answer.get("focus") if isinstance(answer, dict) else None
+            data["focus"] = [re.sub(r"\s+", " ", str(x)).strip()[:32] for x in (raw or [])
+                             if str(x).strip() and not cv_render.unknown_tool(str(x), master)][:6]
+        return data
+
+    data = attempt()
+    # A "tailored" summary that is really the general one (same opening, copied
+    # sentences) is not tailored: ask once more for a completely new one.
+    if data is not None and cv_render.summary_too_close(master["summary"], data["summary"]):
+        again = attempt("\n\nYOUR LAST SUMMARY REUSED THE CV'S OWN SUMMARY. Write a completely NEW "
+                        "summary: a different first sentence about what THIS employer needs, a "
+                        "different structure, no sentence copied from the CV summary.")
+        if again is not None:
+            data = again
     return data
 
 
@@ -3890,6 +3925,8 @@ def _source_of(job):
         return "EURES"
     if "stepstone" in u:
         return "StepStone"
+    if "talent.com" in u:
+        return "Talent"
     return "other"
 
 
@@ -4004,8 +4041,46 @@ def _stepstone_open(browser, job):
     return None, None
 
 
+# be.talent.com shows a red banner at the top of a closed posting: "Sollicitaties worden
+# niet langer geaccepteerd". The page is built by JavaScript, so it is read in the browser.
+_TALENT_CLOSED_RX = re.compile(
+    r"sollicitaties\s+worden\s+niet\s+langer\s+geaccepteerd|niet\s+langer\s+geaccepteerd"
+    r"|no\s+longer\s+accepting\s+applications|applications\s+are\s+no\s+longer\s+accepted"
+    r"|n['’]accepte\s+plus\s+de\s+candidatures|candidatures\s+ne\s+sont\s+plus\s+accept"
+    r"|vacature\s+is\s+niet\s+(?:meer|langer)\s+beschikbaar|job\s+is\s+no\s+longer\s+available", re.I)
+
+
+def _talent_open(browser, job):
+    """Talent.com: render the posting like a visitor and look for the closed banner.
+    Banner in the first screen of text = closed; a full description without it = open;
+    anything else (page did not render, blocked) = could not tell."""
+    url = job.get("url") or ""
+    if not url.startswith("http"):
+        return None, None
+    page = browser.new_page(user_agent=HEADERS["User-Agent"], locale="nl-BE",
+                            extra_http_headers={"Accept-Language": HEADERS["Accept-Language"]})
+    try:
+        page.goto(url, wait_until="domcontentloaded", timeout=30000)
+        try:
+            page.wait_for_function("document.body && document.body.innerText.length > 800", timeout=12000)
+        except Exception:
+            pass
+        page.wait_for_timeout(800)
+        text = page.inner_text("body")
+    except Exception:
+        return None, None
+    finally:
+        page.close()
+    if _TALENT_CLOSED_RX.search(text[:3500]):
+        return False, "Closed — Talent.com says applications are no longer accepted."
+    if re.search(r"^(?:Functieomschrijving|Job description|Description du poste)\s*$", text, re.I | re.M) \
+            and len(text) > 1200:
+        return True, None
+    return None, None
+
+
 _CLOSED_PHRASES = re.compile(
-    r"no longer (?:available|accepting|open)"
+    r"niet\s+langer\s+geaccepteerd|no longer (?:available|accepting|open)"
     r"|(?:job|position|vacancy|listing|posting)[^.<>]{0,30}(?:has been filled|is filled|has expired|is expired|is closed|has closed|was removed)"
     r"|vacature[^.<>]{0,40}(?:niet meer|verlopen|gesloten|vervuld|offline)"
     r"|(?:offre|poste)[^.<>]{0,40}(?:n'est plus|expir|pourvu)", re.I)
@@ -4043,7 +4118,7 @@ def _board_open(browser, job):
 # live vacancy out of the feed. "Could not tell" keeps the job where it is.
 _OPEN_CHECKERS = {"LinkedIn": _linkedin_open, "VDAB": _vdab_open,
                   "EURES": _eures_open, "StepStone": _stepstone_open,
-                  "other": _board_open}
+                  "Talent": _talent_open, "other": _board_open}
 
 
 def check_still_open(browser, job):
