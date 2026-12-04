@@ -2393,10 +2393,21 @@ def _ai_tells(docs):
     return found
 
 
+def _claimed_tools(docs, lang):
+    """Tools or skills a letter names that the real CV does not have (the model wrote
+    "PHP", "Google Tag Manager", "HubSpot" into a webmaster letter)."""
+    master = cv_render.load_master(lang)
+    found = []
+    for k in _LETTER_FIELDS:
+        found += cv_render.unknown_tools(str(docs.get(k, "")), master)
+    return found
+
+
 def _humanize(docs, lang):
-    """One targeted rewrite when the letter still reads like AI. Keeps the facts,
-    removes the flagged words and marks, and is only accepted if it has fewer tells."""
-    tells = _ai_tells(docs)
+    """One targeted rewrite when the letter still reads like AI or claims a tool the
+    candidate does not have. Keeps the facts, removes the flagged words, marks and
+    claims, and is only accepted if it has fewer problems."""
+    tells = _ai_tells(docs) + _claimed_tools(docs, lang)
     if not tells:
         return docs
     prompt = f"""Edit these application texts so they no longer read like AI wrote them. Keep every
@@ -2404,7 +2415,10 @@ fact, number, name and the language ({'English' if lang == 'en' else 'Dutch'}). 
 these flagged words/marks wherever they occur: {sorted(set(t.lower() for t in tells))}.
 Rules: no em dashes or en dashes (use a comma, a full stop or "and"); plain words; vary sentence
 length; keep contractions; do not add new claims; do not lengthen the text; keep the signature
-block unchanged. Reply ONLY with JSON with the same keys: {list(_LETTER_FIELDS)}.
+block unchanged. Any flagged word that is a TOOL or SKILL (for example PHP, HubSpot, Python) is
+something the candidate does NOT have: delete the sentence or clause that claims it, and write
+nothing about the gap (no "I'm learning", no "although"). Reply ONLY with JSON with the same
+keys: {list(_LETTER_FIELDS)}.
 
 {json.dumps({k: docs.get(k, '') for k in _LETTER_FIELDS}, ensure_ascii=False)}"""
     try:
@@ -2416,7 +2430,7 @@ block unchanged. Reply ONLY with JSON with the same keys: {list(_LETTER_FIELDS)}
         print(f"  humanize: {type(e).__name__}: {e}")
         return docs
     if isinstance(new, dict) and all(new.get(k) for k in _LETTER_FIELDS) \
-            and len(_ai_tells(new)) < len(tells):
+            and len(_ai_tells(new)) + len(_claimed_tools(new, lang)) < len(tells):
         return {**docs, **{k: new[k] for k in _LETTER_FIELDS}}
     return docs
 
