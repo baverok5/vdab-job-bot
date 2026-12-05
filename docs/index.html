@@ -249,7 +249,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-const APP_VERSION = "v97";           // MUST match CACHE in sw.js — it is how you tell whether the phone got the deploy
+const APP_VERSION = "v98";           // MUST match CACHE in sw.js — it is how you tell whether the phone got the deploy
 const LS = "jobstatus";                    // { jobId: "applied" | "skipped" | "closed" }
 const LS_AT = "jobstatus_at";              // { jobId: epoch ms the status was set }
 const getStatus = () => JSON.parse(localStorage.getItem(LS) || "{}");
@@ -1489,7 +1489,12 @@ function render() {
        tap ✕ to go back to ${esc(tabName)}.</div>`);
     const where = new Map(hits.map((h) => [h.job.id, h.where]));
     appendPaged(list, hits.map((h) => h.job), (j) => {
-      const w = where.get(j.id);
+      // A Ready job you tapped Applied / Skip / Closed on is not in the Ready tab
+      // any more — say which tab it is in, or it looks like the app lost it.
+      const MINE = { applied: "Applied tab (you marked it applied)",
+                     skipped: "Skipped tab (you skipped it)",
+                     closed: "Closed tab (you marked it closed)" };
+      const w = (st[j.id] && MINE[st[j.id]]) || where.get(j.id);
       // A browse-listing entry has no summary to show, so it needs the listing
       // card; Ready / Not a fit entries have the full one.
       const el = w === "All jobs" ? listingCard(j) : card(j, st[j.id] || null);
@@ -1696,6 +1701,15 @@ function render() {
       list.insertAdjacentHTML("beforeend",
         `<div class="hint" style="margin:6px 4px 10px;text-align:left">${high} ask for B2 or higher — they’re in “Asks for B2+ Dutch” at the bottom of each source.
           ${unk ? `${unk} Dutch postings don’t say what level they need — they’re in “Dutch level not stated”.` : ""}</div>`);
+    }
+    {
+      const n = { applied: 0, skipped: 0, closed: 0 };
+      (DATA.jobs || []).forEach((j) => { if (n[st[j.id]] !== undefined) n[st[j.id]]++; });
+      const parts = [["applied", "Applied"], ["skipped", "Skipped"], ["closed", "Closed"]]
+        .filter(([k]) => n[k]).map(([k, t]) => `${n[k]} in ${t}`);
+      if (parts.length) list.insertAdjacentHTML("beforeend",
+        `<div class="hint" style="margin:0 4px 10px;text-align:left">Not shown here because you tapped them: ${parts.join(", ")}.
+          To bring one back: “Mark not applied”, “Un-skip” or “↩︎ Back to Ready” on its card in that tab.</div>`);
     }
     document.getElementById("mktonly").addEventListener("change", (e) => {
       MKT_ONLY = e.target.checked;
