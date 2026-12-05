@@ -1,57 +1,42 @@
-"""Read-only probe: does VDAB say anything about a posting being closed that our
-checker misses? Opens the oldest Ready VDAB jobs, prints the vacancy API's status
-and date fields plus what the visible page says. Changes nothing.
+"""Read-only probe: what do VDAB's 'gesloten' and 'jobPosting' fields say for every
+Ready VDAB job? Our checker only reads status/gepubliceerd. Changes nothing.
 """
+import collections
 import json
-import re
 
 from playwright.sync_api import sync_playwright
 
 import bot
 
-N = 40
-DATEISH = re.compile(r"datum|date|einde|verval|sluit|publ|status|actief|gepubliceerd|aantal|open", re.I)
-TEXT_RX = re.compile(r"[^.\n]{0,60}(niet meer|verlopen|gesloten|ingevuld|afgesloten|offline|"
-                     r"niet langer|solliciteren kan|solliciteer)[^.\n]{0,60}", re.I)
-
-
-def flat(d, pre=""):
-    out = {}
-    if isinstance(d, dict):
-        for k, v in d.items():
-            out.update(flat(v, f"{pre}{k}."))
-    elif isinstance(d, list):
-        if d and not isinstance(d[0], (dict, list)):
-            out[pre[:-1]] = d[:3]
-    else:
-        out[pre[:-1]] = d
-    return out
-
-
 jobs = json.load(open("docs/jobs.json"))["jobs"]
 vd = sorted((j for j in jobs if "vdab.be" in (j.get("url") or "")), key=lambda j: j.get("found_at") or "")
-sample = vd[:N]
-print(f"{len(vd)} VDAB jobs in Ready; probing the {len(sample)} oldest")
+print(f"{len(vd)} VDAB jobs in Ready")
+tally = collections.Counter()
+closed = []
 with sync_playwright() as pw:
     br = pw.chromium.launch()
-    full = br.new_page(locale="nl-BE")
-    for i, j in enumerate(sample):
-        print("\n==", j.get("found_at"), "|", j.get("title"), "|", j.get("company"), "|", j["url"])
+    for i, j in enumerate(vd):
         try:
             http, d = bot._vdab_api_response(br, j["url"])
         except Exception as e:
-            print("   api error", type(e).__name__, str(e)[:120])
+            tally["error " + type(e).__name__] += 1
+            bot._VDAB_PAGE.pop("page", None)
             continue
-        print("   api http", http)
-        f = flat(d) if isinstance(d, dict) else {}
-        if i == 0:
-            print("   ALL KEYS:", sorted(f)[:200])
-        print("   fields:", {k: v for k, v in f.items() if DATEISH.search(k)})
-        try:
-            full.goto(j["url"], wait_until="networkidle", timeout=45000)
-            txt = full.inner_text("body")
-            hits = sorted({m.group(0).strip() for m in TEXT_RX.finditer(txt)})[:6]
-            print("   page:", len(txt), "chars;", hits)
-        except Exception as e:
-            print("   page error", type(e).__name__)
+        if not isinstance(d, dict):
+            tally[f"http {http} no json"] += 1
+            continue
+        key = (http, d.get("status"), d.get("gepubliceerd"), repr(d.get("gesloten")))
+        tally[key] += 1
+        if i < 3 or d.get("gesloten"):
+            print(j.get("found_at"), "|", j.get("title"), "|", j["url"])
+            print("   status", d.get("status"), "gepubliceerd", d.get("gepubliceerd"), "gesloten", repr(d.get("gesloten")),
+                  "aantalJobs", d.get("aantalJobs"), "wijziging", d.get("laatsteWijzigingDatum"))
+            print("   jobPosting:", json.dumps(d.get("jobPosting"), ensure_ascii=False)[:400])
+        if d.get("gesloten"):
+            closed.append(j)
     br.close()
+print("\nTALLY (http, status, gepubliceerd, gesloten):")
+for k, n in tally.most_common():
+    print(f"  {n:4d}  {k}")
+print(f"\ngesloten truthy: {len(closed)} of {len(vd)}")
+print("by month found:", collections.Counter((j.get('found_at') or '')[:7] for j in closed))
