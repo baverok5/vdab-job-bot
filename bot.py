@@ -810,7 +810,10 @@ LI_PRIORITY_KEYWORDS = [
     "online marketing", "online marketeer", "marketing", "marketing specialist",
     "marketing executive", "marketing coordinator", "marketing officer",
     "google ads", "performance marketing", "growth marketing", "growth marketer",
-    "content marketing", "content manager", "content specialist", "content creator",
+    "content marketing", "content marketeer", "content manager", "content specialist", "content creator",
+    "performance marketeer", "growth marketeer", "brand marketeer",
+    "marketing communications", "marketing & communicatie", "social media marketeer",
+    "graphic designer", "grafisch vormgever", "visual designer",
     "copywriter", "email marketing", "crm specialist", "marketing automation",
     "conversion optimization", "digital specialist", "communications",
     "communication officer", "communication specialist",
@@ -878,7 +881,7 @@ def _li_job_id(card):
     return None
 
 
-def collect_linkedin(keywords=None, pages_per_kw=6, budget_s=7200):
+def collect_linkedin(keywords=None, pages_per_kw=6, budget_s=7200, known=None, state=None):
     """Scrape LinkedIn's public guest job search for Belgium. Returns
     {id: {id,url,title,company,location,src}}. Swallows all errors.
 
@@ -894,6 +897,16 @@ def collect_linkedin(keywords=None, pages_per_kw=6, budget_s=7200):
     term to the end of the queue, cool down for five minutes if several terms in
     a row stay blocked, and only give up after three such cool-downs."""
     keywords = list(keywords or (LI_PRIORITY_KEYWORDS + LI_ROTATING_KEYWORDS))
+    # The 2-hour budget used to run out after ~55 of ~140 terms, always at the same
+    # place, so "marketing", "content marketing", "social media"... were never
+    # searched at all. Two fixes: terms cut off last run go FIRST this run, and a
+    # term stops paging once two pages bring nothing we have not already got from
+    # an earlier run (results are newest first, so older pages are known too).
+    known = set(known or ())
+    if state is not None:
+        tail = [k for k in state.get("li_kw_tail", []) if k in keywords]
+        keywords = tail + [k for k in keywords if k not in tail]
+        state["li_kw_tail"] = []
     found, t0 = {}, time.time()
     st = {"stuck": 0, "cool": 0}
 
@@ -941,11 +954,12 @@ def collect_linkedin(keywords=None, pages_per_kw=6, budget_s=7200):
                 return True
             st["stuck"] = 0
             soup = BeautifulSoup(r.text, "html.parser")
-            added = 0
+            added = fresh = 0
             for c in soup.select("li"):
                 jid = _li_job_id(c)
                 if not jid or jid in found:
                     continue
+                fresh += jid not in known
                 te = c.select_one(".base-search-card__title, h3")
                 title = te.get_text(strip=True) if te else ""
                 if not title:
@@ -961,24 +975,27 @@ def collect_linkedin(keywords=None, pages_per_kw=6, budget_s=7200):
                     "src": "linkedin",
                 }
                 added += 1
-            print(f"  linkedin '{kw}' p{pg}: +{added} (total {len(found)})")
-            # A page of pure duplicates usually means this keyword overlaps one we
-            # already ran, not that its results are exhausted — so give it one
-            # more page before moving on. Two dry pages in a row does mean done.
-            dry = dry + 1 if added == 0 else 0
+            print(f"  linkedin '{kw}' p{pg}: +{added}, {fresh} never seen before (total {len(found)})")
+            # A page with nothing new (to this run or to any earlier run) usually
+            # means the rest of this term is ground already covered — give it one
+            # more page before moving on. Two such pages in a row does mean done.
+            dry = dry + 1 if fresh == 0 else 0
             if dry >= 2:
                 return True
             time.sleep(4.0)   # slow on purpose: a run a day, time is free, and bursts draw a 429
         return True
 
-    deferred = []
+    deferred, pos = [], 0
     try:
-        for kw in keywords:
+        for pos, kw in enumerate(keywords):
             if time.time() - t0 > budget_s:
-                print(f"  linkedin: budget spent, {kw!r} onwards skipped this run")
+                print(f"  linkedin: budget spent, {kw!r} onwards skipped this run "
+                      f"({len(keywords) - pos} terms go first next run)")
                 break
             if not scrape(kw):
                 deferred.append(kw)
+        else:
+            pos = len(keywords)
         for kw in deferred:                      # one more try at the blocked terms
             if time.time() - t0 > budget_s:
                 break
@@ -986,6 +1003,8 @@ def collect_linkedin(keywords=None, pages_per_kw=6, budget_s=7200):
             scrape(kw)
     except StopIteration:
         print("  linkedin: still blocked after three cool-downs — stopping for this run")
+    if state is not None:
+        state["li_kw_tail"] = keywords[pos:] + [k for k in deferred if k not in keywords[pos:]]
     print(f"  linkedin: collected {len(found)} jobs in {int(time.time() - t0)}s")
     return found
 
@@ -3364,13 +3383,29 @@ def main():
             seen -= again
             print(f"  ai-roles: putting {len(again)} AI-titled job(s) back through the read")
         jobs["ai_requeue_v1"] = sorted(again)
+    # LinkedIn jobs retired as "could not be read twice running" were mostly rate-
+    # limit casualties (39 marketing titles in two weeks). Put the ones young
+    # enough to still be open back through the read.
+    if not jobs.get("li_unread_requeue_v1"):
+        _verd = jobs.get("verdicts") or {}
+        _newest = newest_linkedin_id(jobs)
+        again = {x["id"] for x in jobs.get("listing", [])
+                 if x.get("src") == "linkedin" and (_verd.get(x["id"]) or ["?"])[0] == VERDICT_UNREAD
+                 and li_age_days(x["id"], _newest) <= LI_MAX_AGE_DAYS}
+        for _i in again:
+            _verd.pop(_i, None)
+            (jobs.get("dropped") or {}).pop(_i, None)
+        seen -= again
+        if again:
+            print(f"  linkedin: putting {len(again)} unread posting(s) back through the read")
+        jobs["li_unread_requeue_v1"] = sorted(again)
     screen = load_json(SCREEN_FILE, {"title_no": [], "shortlist": []})
     title_no = set(screen.get("title_no", []))     # dropped at the cheap title stage
     shortlist = set(screen.get("shortlist", []))   # passed title stage, await full eval
     # The CRM re-queue above cleared these from `seen`; they also have to go back
     # into the shortlist, because that is what the full-read queue is drawn from.
     for _flag in ("crm_requeue_v1", "ready_cap_recover_v1",
-                  "new_cv_exp_requeue_v1", "ai_requeue_v1"):
+                  "new_cv_exp_requeue_v1", "ai_requeue_v1", "li_unread_requeue_v1"):
         _again = jobs.get(_flag)
         if isinstance(_again, list) and _again:
             shortlist |= set(_again)
@@ -3513,7 +3548,9 @@ def main():
             li_rot = [LI_ROTATING_KEYWORDS[(li_cur + k) % li_n]
                       for k in range(min(LI_ROTATE_PER_RUN, li_n))]
             jobs["li_cursor"] = (li_cur + len(li_rot)) % li_n
-            li_meta = collect_linkedin(LI_PRIORITY_KEYWORDS + li_rot)
+            li_meta = collect_linkedin(
+                LI_PRIORITY_KEYWORDS + li_rot, state=jobs,
+                known={x["id"] for x in jobs.get("listing", []) if x.get("src") == "linkedin"})
             for _m in li_meta.values():
                 all_links.add((_m["url"], _m["id"]))
 
@@ -4431,7 +4468,10 @@ def _process_jobs(browser, new_links, seen, jobs, cv_text, checkpoint=None):
             fails = jobs.setdefault("read_fails", {})
             hopeless = bool(REDIRECT_URL_RX.search(url))
             n = fails.get(job_id, 0) + 1
-            if hopeless or n >= 2:
+            # LinkedIn's "unreadable" is nearly always a rate-limit block, not a
+            # dead posting: two strikes retired "Growth Marketeer" (itsme),
+            # "Copywriter", "Junior Brand Marketeer"... unread. Give it four.
+            if hopeless or n >= (4 if "linkedin.com" in url else 2):
                 fails.pop(job_id, None)
                 seen.add(job_id)          # retire it; stop paying for it every run
                 # Record WHY. A retired job vanishes from the feed with no trace,

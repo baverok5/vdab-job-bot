@@ -249,7 +249,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-const APP_VERSION = "v96";           // MUST match CACHE in sw.js — it is how you tell whether the phone got the deploy
+const APP_VERSION = "v97";           // MUST match CACHE in sw.js — it is how you tell whether the phone got the deploy
 const LS = "jobstatus";                    // { jobId: "applied" | "skipped" | "closed" }
 const LS_AT = "jobstatus_at";              // { jobId: epoch ms the status was set }
 const getStatus = () => JSON.parse(localStorage.getItem(LS) || "{}");
@@ -1530,7 +1530,9 @@ function render() {
   const listing = DATA.listing || [];
   const rejected = DATA.rejected || [];
 
-  document.getElementById("c-new").textContent = buckets.new.length || "";
+  // Count what the list shows: the same job posted twice is one card.
+  document.getElementById("c-new").textContent = new Set(buckets.new.map((j) =>
+    (j.title || "").trim().toLowerCase() + "|" + (j.company || "").trim().toLowerCase())).size || "";
   document.getElementById("c-all").textContent = listing.length || "";
   document.getElementById("c-rejected").textContent = rejected.length || "";
   document.getElementById("c-applied").textContent = buckets.applied.length || "";
@@ -1682,7 +1684,7 @@ function render() {
       `<label class="mkt${MKT_ONLY ? " on" : ""}"><input type="checkbox" id="mktonly" ${MKT_ONLY ? "checked" : ""}>
         <span>🎯 Marketing / SEO / web only</span>${mktCount ? `<span class="cnt">${mktCount}</span>` : ""}</label>
        <label class="mkt${HIDE_DUTCH ? " on" : ""}"><input type="checkbox" id="hidedutch" ${HIDE_DUTCH ? "checked" : ""}>
-        <span>🇳🇱 Hide jobs asking B2+ Dutch</span>${dutchCount ? `<span class="cnt">${dutchCount}</span>` : ""}</label>`);
+        <span>🇳🇱 Put jobs asking B2+ Dutch at the bottom</span>${dutchCount ? `<span class="cnt">${dutchCount}</span>` : ""}</label>`);
     // Say plainly what the Dutch filter is hiding. It once looked like the bot had
     // stopped finding jobs: 45 new marketing jobs in six days, 3 of them let
     // through, the rest hidden without a word. "high" = the posting itself asks for
@@ -1692,8 +1694,8 @@ function render() {
       const high = pool.filter((j) => dutchState(j) === "high").length;
       const unk = pool.filter((j) => dutchState(j) === "unknown").length;
       list.insertAdjacentHTML("beforeend",
-        `<div class="hint" style="margin:6px 4px 10px;text-align:left">Hiding ${high} that ask for B2 or higher.
-          ${unk ? `${unk} Dutch postings don’t say what level they need — they’re in “Dutch level not stated” at the bottom.` : ""}</div>`);
+        `<div class="hint" style="margin:6px 4px 10px;text-align:left">${high} ask for B2 or higher — they’re in “Asks for B2+ Dutch” at the bottom of each source.
+          ${unk ? `${unk} Dutch postings don’t say what level they need — they’re in “Dutch level not stated”.` : ""}</div>`);
     }
     document.getElementById("mktonly").addEventListener("change", (e) => {
       MKT_ONLY = e.target.checked;
@@ -1714,13 +1716,18 @@ function render() {
     // list at ~16 and looked like a dead bot. They now get their own section below.
     const visible = HIDE_DUTCH ? uniq.filter((j) => dutchState(j) === "ok") : uniq;
     const unknownNl = HIDE_DUTCH ? uniq.filter((j) => dutchState(j) === "unknown") : [];
+    // Nothing is hidden any more: B2+ Dutch jobs go to the bottom, not away.
+    const highNl = HIDE_DUTCH ? uniq.filter((j) => dutchState(j) === "high") : [];
     const interns = visible.filter(isIntern);
     const regular = visible.filter((j) => !isIntern(j));
     // Each category is a collapsible section — closed by default, tap the
     // header (chevron on the right) to expand. Accordion: opening one section
     // closes any other that is open. The single open section is remembered for
     // the session so acting on a job doesn't re-collapse it.
-    const OPEN = (window.__openCats ||= new Set());
+    // Every section starts OPEN with every job in it: folded sections and a
+    // "Load more" button hid real, open jobs (Atlas Copco "Content Marketeer" sat
+    // folded away in LinkedIn). A section folds only when you tap its header.
+    const FOLDED = (window.__foldedCats ||= new Set());
     const addSection = (key, headClass, headInner, jobsArr, bodyPrefix) => {
       const head = document.createElement("div");
       head.className = "cathead tog" + (headClass ? " " + headClass : "");
@@ -1729,24 +1736,13 @@ function render() {
       body.className = "catbody";
       // Build the cards only the first time the section is opened, in batches —
       // collapsed categories cost nothing, so the Ready tab opens instantly.
-      let built = false;
-      const build = () => {
-        if (built) return;
-        built = true;
-        if (bodyPrefix) body.insertAdjacentHTML("beforeend", bodyPrefix);
-        appendPaged(body, jobsArr, (j) => card(j, null), 15);
-      };
-      if (OPEN.has(key)) { head.classList.add("open"); body.classList.add("open"); build(); }
+      if (bodyPrefix) body.insertAdjacentHTML("beforeend", bodyPrefix);
+      appendPaged(body, jobsArr, (j) => card(j, null), Math.max(1, jobsArr.length));
+      if (!FOLDED.has(key)) { head.classList.add("open"); body.classList.add("open"); }
       head.addEventListener("click", () => {
-        if (head.classList.contains("open")) {
-          head.classList.remove("open"); body.classList.remove("open"); OPEN.delete(key);
-        } else {
-          // accordion — collapse whatever else is open first
-          OPEN.clear();
-          list.querySelectorAll(".cathead.tog.open").forEach((h) => h.classList.remove("open"));
-          list.querySelectorAll(".catbody.open").forEach((b) => b.classList.remove("open"));
-          head.classList.add("open"); body.classList.add("open"); OPEN.add(key); build();
-        }
+        const open = head.classList.toggle("open");
+        body.classList.toggle("open", open);
+        if (open) FOLDED.delete(key); else FOLDED.add(key);
       });
       list.appendChild(head);
       list.appendChild(body);
@@ -1776,7 +1772,7 @@ function render() {
     // categories, internships and "Dutch level not stated" sections.
     const SRC_FIRST = ["LinkedIn", "VDAB", "EURES", "StepStone"];
     const srcRank = (s) => { const i = SRC_FIRST.indexOf(s); return i >= 0 ? i : (s === "Talent.com" ? 99 : 50); };
-    const everyShown = inView([...regular, ...interns, ...unknownNl]);
+    const everyShown = inView([...regular, ...interns, ...unknownNl, ...highNl]);
     const srcCount = {};
     everyShown.forEach((j) => { const s = srcOf(j); srcCount[s] = (srcCount[s] || 0) + 1; });
     const sources = Object.keys(srcCount).sort((a, b) => srcRank(a) - srcRank(b) || a.localeCompare(b));
@@ -1792,7 +1788,8 @@ function render() {
     sources.forEach((src) => {
       if (SRC_FILTER !== "All" && SRC_FILTER !== src) return;
       const of = (arr) => arr.filter((j) => srcOf(j) === src);
-      const reg = of(regular), ints = inView(of(interns)), unk = inView(of(unknownNl));
+      const reg = of(regular), ints = inView(of(interns)), unk = inView(of(unknownNl)),
+            hi = inView(of(highNl));
       const n = srcCount[src] || 0;
       if (!n) return;
       list.insertAdjacentHTML("beforeend",
@@ -1809,6 +1806,12 @@ function render() {
           `🇳🇱 Dutch level not stated <span class="cnt">${unk.length}</span>`,
           unk.slice().sort(bySeoThenNewest),
           `<div class="hint" style="text-align:left;margin:0 4px 8px">Written in Dutch and they don’t say what level they need. Many expect working Dutch, some are fine with B1 — check the posting before applying.</div>`);
+      }
+      if (hi.length) {
+        addSection("nlhigh:" + src, "",
+          `🇳🇱 Asks for B2+ Dutch <span class="cnt">${hi.length}</span>`,
+          hi.slice().sort(bySeoThenNewest),
+          `<div class="hint" style="text-align:left;margin:0 4px 8px">The posting asks for Dutch above B1. Still open — apply if you feel up to it.</div>`);
       }
     });
     if (!regular.length && !interns.length) {
