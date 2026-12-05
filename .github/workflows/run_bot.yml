@@ -58,6 +58,9 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # $0.25 stopped screening at 483 of 700 queued jobs and left ~950
+          # shortlisted postings (LinkedIn ones among them) unread for days.
+          DS_RUN_BUDGET: "1.00"
         run: python -u bot.py
 
       - name: Commit results
