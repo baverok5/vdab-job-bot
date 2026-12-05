@@ -853,6 +853,7 @@ LI_PUBLIC_JOB = "https://www.linkedin.com/jobs/view/"
 LI_CLOSED_MARKERS = (
     "no longer accepting applications",
     "aanvaardt geen sollicitaties meer",
+    "not currently accepting applications",
     "no longer available",
     "closed-job",
 )
@@ -2109,6 +2110,9 @@ def fetch_linkedin_detail(job_id, check_closed=False):
     page_l = r.text.lower()
     if any(m in page_l for m in LI_CLOSED_MARKERS):
         print(f"  linkedin detail {jid}: closed (marker in description)")
+        return LI_CLOSED, None
+    if _li_no_apply(r.text):
+        print(f"  linkedin detail {jid}: closed (no Apply button in the posting)")
         return LI_CLOSED, None
     if check_closed and linkedin_is_closed(jid) is True:
         return LI_CLOSED, None
@@ -3933,11 +3937,51 @@ def _source_of(job):
     return "other"
 
 
+_LI_GUEST = {"fails": 0}
+
+
+def _li_guest_fetch(jid):
+    """LinkedIn's guest job fragment, with a pause-and-retry on a 429 (rate limit).
+    After a run of failures it stops waiting: one request per job, so a blocked
+    sweep does not stall."""
+    for wait in (0, 30, 90):
+        if wait:
+            time.sleep(wait)
+        try:
+            r = requests.get(LI_GUEST_JOB + str(jid), headers=LI_HEADERS, timeout=25)
+        except Exception:
+            return None, ""
+        if r.status_code != 429:
+            _LI_GUEST["fails"] = 0
+            return r.status_code, r.text
+        _LI_GUEST["fails"] += 1
+        if _LI_GUEST["fails"] >= 6:
+            break
+    return 429, ""
+
+
+def _li_no_apply(text):
+    """A closed LinkedIn posting loses its Apply button in the public fragment: it has
+    no "apply-button" and a single top-card call-to-action instead of five. Seen on every
+    posting carrying a "no longer accepting" marker and on a posting that a signed-in
+    visitor sees as "Not currently accepting applications"; every open one has the button."""
+    low = (text or "").lower()
+    return len(low) > 5000 and "apply-button" not in low and low.count("top-card-layout__cta") <= 1
+
+
 def _linkedin_open(browser, job):
-    s = linkedin_is_closed(job.get("id"), browser=browser)
-    if s is True:
-        return False, "Closed — LinkedIn says it is no longer accepting applications."
-    return (True, None) if s is False else (None, None)
+    """Closed = a closed marker in the guest fragment, or the missing Apply button.
+    Open = the fragment has the Apply button. A 429 / login wall = could not tell."""
+    st, text = _li_guest_fetch(job.get("id"))
+    if st == 200 and len(text) > 5000:
+        low = text.lower()
+        if any(m in low for m in LI_CLOSED_MARKERS):
+            return False, "Closed — LinkedIn says it is no longer accepting applications."
+        if _li_no_apply(text):
+            return False, "Closed — LinkedIn no longer shows an Apply button for this posting."
+        if "apply-button" in low:
+            return True, None
+    return None, None
 
 
 VDAB_VACANCY_API = "https://www.vdab.be/rest/vindeenjob/v4/vacatures/"
@@ -4239,7 +4283,7 @@ def sweep_closed(browser, jobs, max_minutes=None, checkpoint=None):
                 break
             if checkpoint and checked % 100 == 0:
                 checkpoint()
-        time.sleep(1 if src == "LinkedIn" else 0.4)   # LinkedIn rate-limits
+        time.sleep(3 if src == "LinkedIn" else 0.4)   # LinkedIn rate-limits (429 at 1 s)
     if healthy and other:
         # The generic board checker has no per-site proof like VDAB's API, so a
         # blocking site could look like "everything closed". If half of them or
