@@ -4057,7 +4057,7 @@ _TALENT_CLOSED_RX = re.compile(
 # "applications no longer accepted" banner is decided in the visitor's browser (by country),
 # so a server never sees it. What a server does see is the posting's age ("21 dagen geleden",
 # "30+ dagen geleden"), and a posting that old is treated as closed.
-TALENT_MAX_AGE_DAYS = int(os.environ.get("TALENT_MAX_AGE_DAYS", "14"))
+TALENT_MAX_AGE_DAYS = int(os.environ.get("TALENT_MAX_AGE_DAYS", "7"))   # a closed one was 11 days old
 _TALENT_AGE_RX = re.compile(r"(\d+)\+?\s*(dag(?:en)?|days?|maand(?:en)?|months?)\s+(?:geleden|ago)", re.I)
 
 
