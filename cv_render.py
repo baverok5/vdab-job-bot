@@ -348,6 +348,79 @@ def merge_tailored(master, t, lang="en"):
     return out
 
 
+def from_markdown(md, lang):
+    """Rebuild the CV data from the markdown that to_markdown wrote (as stored in a
+    tailored CV's cv_text), so a design or photo change can re-print every tailored CV
+    without writing them again. Name, contact, headings and education come from the
+    master; headline, summary, jobs, projects and skills from the text."""
+    m = load_master(lang)
+    h = m["headings"]
+    lines = md.splitlines()
+    d = copy.deepcopy(m)
+    d["headline"] = lines[1].strip() if len(lines) > 1 else m["headline"]
+    sec, cur = None, None
+    summary, exp, proj, skills = [], [], [], []
+    for ln in lines[2:]:
+        if ln.startswith("## "):
+            title = ln[3:].strip()
+            sec = next((k for k, v in h.items() if v == title), None)
+            cur = None
+            continue
+        if not ln.strip():
+            continue
+        if sec == "summary":
+            summary.append(ln.strip())
+        elif sec in ("experience", "projects"):
+            target = exp if sec == "experience" else proj
+            if ln.startswith("### "):
+                cur = {"id": f"{sec}{len(target)}", "title": ln[4:].strip(), "bullets": []}
+                target.append(cur)
+            elif ln.startswith("- "):
+                if cur is None:                      # flat projects: one line each
+                    target.append({"id": f"{sec}{len(target)}", "title": "",
+                                   "bullets": [{"id": f"b{len(target)}", "t": ln[2:].strip()}]})
+                else:
+                    cur["bullets"].append({"id": f"b{len(cur['bullets'])}", "t": ln[2:].strip()})
+        elif sec == "skills":
+            mm = re.match(r"- \*\*(.+?):\*\* (.*)", ln.strip())
+            if mm:
+                skills.append({"label": mm.group(1), "items": [i.strip() for i in mm.group(2).split(", ") if i.strip()]})
+    if summary:
+        d["summary"] = " ".join(summary)
+    if exp:
+        d["experience"] = exp
+    if proj:
+        d["projects"] = proj
+    if skills:
+        d["skills"] = skills
+    return d
+
+
+def rerender_tailored(prepared_dir="docs/prepared"):
+    """Re-print every tailored CV PDF from its stored text (after a photo/design change)."""
+    import glob
+    from playwright.sync_api import sync_playwright
+    n = 0
+    with sync_playwright() as pw:
+        browser = _launch(pw)
+        try:
+            for f in sorted(glob.glob(os.path.join(prepared_dir, "*.json"))):
+                try:
+                    dj = json.load(open(f, encoding="utf-8"))
+                except (OSError, ValueError):
+                    continue
+                pdf = os.path.join(prepared_dir, "cv", f"{dj.get('id')}.pdf")
+                if (not dj.get("cv_pdf") or not dj.get("cv_text") or not os.path.exists(pdf)
+                        or dj.get("cv_ver") != CV_VERSION):
+                    continue
+                data = from_markdown(dj["cv_text"], "nl" if dj.get("lang") == "nl" else "en")
+                render_pdf(browser, data, pdf)
+                n += 1
+        finally:
+            browser.close()
+    print(f"re-printed {n} tailored CV(s)")
+
+
 # ---- command line: rebuild the master CV files ----------------------------
 def _launch(pw):
     try:
@@ -378,3 +451,5 @@ def build_masters():
 
 if __name__ == "__main__":
     build_masters()
+    if "--tailored" in sys.argv:          # python3 cv_render.py --tailored
+        rerender_tailored()
