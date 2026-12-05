@@ -1,0 +1,21 @@
+name: LinkedIn closed probe
+
+# Read-only diagnostic: what do LinkedIn's guest endpoint and public page return for a
+# posting that is closed? Changes nothing.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4 playwright
+      - run: python -u li_closed_probe.py
