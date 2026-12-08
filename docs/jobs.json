@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 04:13 UTC",
+ "updated": "2026-12-08 22:48 UTC",
  "jobs": [
   {
    "id": "4494452175",
@@ -20,7 +20,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -46,7 +46,7 @@
     "en": "b1",
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -71,7 +71,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -93,7 +93,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -118,7 +118,7 @@
    "lang_req": {
     "en": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -140,7 +140,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -166,7 +166,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -191,7 +191,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -213,7 +213,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -235,7 +235,7 @@
    "internship": true,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -257,7 +257,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -279,7 +279,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -301,7 +301,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -323,7 +323,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -349,33 +349,7 @@
     "en": "b1",
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
-   "closed_check_v": 2
-  },
-  {
-   "id": "985187242",
-   "url": "https://europa.eu/eures/portal/jv-se/jv-details/NWM2MDMwNzYtYzdkMC00YmVjLTk3ODgtMzllYzU0MWNhMzUzIDM",
-   "title": "Junior Marketing & Communications Specialist",
-   "company": "Move Jobs (on behalf of client)",
-   "location": "Kortrijk",
-   "match_score": 62,
-   "reason": "Junior marketing/content role that explicitly says you need not meet all requirements, with SEO/CMS/AI as pluses and Dutch B2 only.",
-   "apply_email": "",
-   "found_at": "2026-12-02 11:13",
-   "status": "new",
-   "details": "Junior marketing & communications role for an international client, building a new multilingual website\nTasks: writing/optimising website texts, product content, customer stories, coordinating multilingual content, supporting digital campaigns and lead generation, brochures/product sheets, webinars and events, intranet, exploring AI tools\nLanguages: Dutch B2 and English B1 required\nPosting explicitly says you don't need to meet every requirement; enthusiasm and curiosity valued\nSEO, social media, graphic software and CMS are a plus, not required",
-   "why_good": "Asks for writing and optimising website texts -> does SEO content and CMS content management at Episto\nWants multilingual content coordination and translation updates -> built kxp.be in English, Dutch and French and manages client sites\nSEO/CMS listed as a plus -> real Semrush/Ahrefs/WordPress/Elementor experience\nCuriosity about AI tools and digital communication -> runs AI agents, AI video pipeline and prompt-based automation\nSupports digital campaigns and lead generation -> Google Ads, landing pages and lead-gen work at Episto and freelance",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "lang_req": {
-    "en": "b1",
-    "nl": "b2"
-   },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -397,7 +371,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -419,7 +393,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2,
    "lang_req": {
     "nl": "b1"
@@ -444,7 +418,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -466,7 +440,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -488,7 +462,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -510,7 +484,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -532,7 +506,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -557,7 +531,7 @@
    "lang_req": {
     "nl": "a1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -579,7 +553,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -601,7 +575,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -626,7 +600,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -651,7 +625,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -673,7 +647,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -695,7 +669,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -717,7 +691,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -739,7 +713,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -761,7 +735,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -783,7 +757,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -808,7 +782,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -830,7 +804,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -856,7 +830,7 @@
     "en": "b1",
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -878,7 +852,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -900,7 +874,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -925,7 +899,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -947,7 +921,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -969,7 +943,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -991,7 +965,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1013,7 +987,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1035,7 +1009,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1057,7 +1031,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1079,7 +1053,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1105,7 +1079,7 @@
     "en": "b1",
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1127,7 +1101,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1149,7 +1123,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1171,7 +1145,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1193,7 +1167,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1215,7 +1189,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1240,7 +1214,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1265,7 +1239,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1290,7 +1264,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1315,7 +1289,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1337,7 +1311,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1359,7 +1333,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1381,7 +1355,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1403,7 +1377,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1425,7 +1399,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1447,7 +1421,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1469,7 +1443,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1491,7 +1465,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1513,7 +1487,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1535,7 +1509,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1557,7 +1531,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1579,7 +1553,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1601,7 +1575,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1623,7 +1597,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1645,7 +1619,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1667,7 +1641,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1689,7 +1663,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1714,7 +1688,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1736,7 +1710,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1758,7 +1732,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1780,7 +1754,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1802,7 +1776,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1824,7 +1798,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1846,7 +1820,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1868,7 +1842,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1890,7 +1864,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1912,7 +1886,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1934,7 +1908,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1956,7 +1930,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -1978,7 +1952,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2000,7 +1974,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2022,7 +1996,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2044,7 +2018,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2066,7 +2040,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2088,7 +2062,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2110,7 +2084,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2135,7 +2109,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2157,7 +2131,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2179,7 +2153,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2201,7 +2175,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2223,7 +2197,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2245,7 +2219,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2267,7 +2241,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2289,7 +2263,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2311,7 +2285,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2333,7 +2307,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2355,7 +2329,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2377,7 +2351,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2399,7 +2373,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2421,7 +2395,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2443,7 +2417,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2465,7 +2439,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2487,7 +2461,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2509,7 +2483,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2531,7 +2505,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2553,7 +2527,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2575,7 +2549,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2597,7 +2571,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2619,7 +2593,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2641,7 +2615,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2663,7 +2637,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2685,7 +2659,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2707,7 +2681,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2729,7 +2703,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2751,7 +2725,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2773,7 +2747,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2795,7 +2769,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2817,7 +2791,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2839,7 +2813,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2861,7 +2835,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2883,7 +2857,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2905,7 +2879,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2927,7 +2901,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2949,7 +2923,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2974,7 +2948,7 @@
    "lang_req": {
     "en": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -2996,7 +2970,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3022,7 +2996,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3048,7 +3022,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3070,7 +3044,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3092,7 +3066,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3114,7 +3088,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3136,7 +3110,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3158,7 +3132,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3180,7 +3154,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3202,7 +3176,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3224,7 +3198,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3250,7 +3224,7 @@
     "en": "b1",
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3272,7 +3246,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3294,7 +3268,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3316,7 +3290,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3341,7 +3315,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3366,7 +3340,7 @@
    "lang_req": {
     "nl": "a2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3391,7 +3365,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3413,7 +3387,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3435,7 +3409,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3457,7 +3431,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3479,7 +3453,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3501,7 +3475,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3526,7 +3500,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3548,7 +3522,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3570,7 +3544,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3592,7 +3566,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3614,7 +3588,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3636,7 +3610,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3658,7 +3632,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3680,7 +3654,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3702,7 +3676,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3727,7 +3701,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3749,7 +3723,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3774,7 +3748,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3796,7 +3770,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3818,7 +3792,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3840,7 +3814,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3862,7 +3836,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3884,7 +3858,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3906,7 +3880,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3928,7 +3902,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3950,7 +3924,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3972,7 +3946,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -3994,7 +3968,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4016,7 +3990,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4038,7 +4012,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4061,7 +4035,7 @@
    "lang": "nl",
    "cv_fit_v": 19,
    "lang_req": {},
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4083,7 +4057,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4105,7 +4079,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4127,7 +4101,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4149,7 +4123,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4171,7 +4145,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4193,7 +4167,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4215,7 +4189,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4237,7 +4211,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4259,7 +4233,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4281,7 +4255,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4303,7 +4277,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4325,7 +4299,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4347,7 +4321,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4369,7 +4343,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4391,7 +4365,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4413,7 +4387,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4435,7 +4409,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4457,7 +4431,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4479,7 +4453,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4501,7 +4475,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4523,7 +4497,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4545,7 +4519,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4567,7 +4541,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4589,7 +4563,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4611,7 +4585,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4633,7 +4607,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4658,7 +4632,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4680,7 +4654,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4705,7 +4679,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4727,7 +4701,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4749,7 +4723,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4771,7 +4745,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4796,7 +4770,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4818,7 +4792,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4840,7 +4814,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4862,7 +4836,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4884,7 +4858,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4906,7 +4880,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4928,7 +4902,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4950,7 +4924,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4972,7 +4946,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -4994,7 +4968,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5016,7 +4990,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5038,7 +5012,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5060,7 +5034,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5082,7 +5056,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5104,7 +5078,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5126,7 +5100,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5148,7 +5122,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5170,7 +5144,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5192,7 +5166,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5214,7 +5188,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5236,7 +5210,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5258,7 +5232,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5280,7 +5254,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5302,7 +5276,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5324,7 +5298,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5349,7 +5323,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5371,7 +5345,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5393,7 +5367,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5415,7 +5389,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5437,7 +5411,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5459,7 +5433,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5481,7 +5455,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5503,7 +5477,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5528,7 +5502,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5550,7 +5524,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5572,7 +5546,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5597,7 +5571,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5619,7 +5593,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5641,7 +5615,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5666,29 +5640,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
-   "closed_check_v": 2
-  },
-  {
-   "id": "4487739325",
-   "url": "https://www.linkedin.com/jobs/view/4487739325",
-   "title": "CRM & Growth Marketing Specialist",
-   "company": "Bellerose",
-   "location": "Groot-Bijgaarden",
-   "match_score": 38,
-   "reason": "Accessible CRM/growth marketing role with no degree, language, or seniority wall; experience ask is a stretch the junior can attempt.",
-   "apply_email": "job.be@bellerose.com",
-   "found_at": "2026-11-17 21:24",
-   "status": "new",
-   "details": "Temporary 5-6 month replacement role in the Marketing team\nManage email campaigns, automations and customer journeys\nAnalyze CRM performance, segmentation, retention and A/B testing\nSupport loyalty program rollout; collaborate with Paid Media, Content, E-commerce\n36h/week, Groot-Bijgaarden with remote working; pay not stated",
-   "why_good": "Asks for CRM/customer/growth marketing experience -> candidate has digital marketing and e-commerce (Shopify) background to lean on\nWants data-driven analysis and insight-to-action -> uses Google Analytics, Search Console, Semrush/Ahrefs for reporting\nEmail campaigns, segmentation and A/B testing -> transferable from SEO/content and CMS work, though email/CRM tooling is a gap\nCross-team collaboration with Content and E-commerce -> matches his CMS/content and Shopify store work\nFrankly: it asks for more CRM/growth experience than he has and email/CRM platforms aren't on his CV, but it's worth a shot",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": true,
-   "internship": false,
-   "lang": "en",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5710,7 +5662,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5732,7 +5684,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5754,7 +5706,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5776,7 +5728,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5798,7 +5750,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5820,7 +5772,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5842,7 +5794,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5864,7 +5816,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5886,7 +5838,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5908,7 +5860,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5930,7 +5882,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5952,7 +5904,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -5978,7 +5930,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6000,7 +5952,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6022,7 +5974,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6044,7 +5996,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6069,7 +6021,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6091,7 +6043,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6113,7 +6065,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6138,7 +6090,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6165,7 +6117,7 @@
     "en": "a2",
     "nl": "b1"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6190,7 +6142,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6212,7 +6164,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6234,7 +6186,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6256,7 +6208,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6278,7 +6230,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6300,7 +6252,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6325,7 +6277,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6347,7 +6299,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6369,7 +6321,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6391,7 +6343,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6413,7 +6365,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6435,7 +6387,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6457,7 +6409,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6483,7 +6435,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6505,7 +6457,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6527,7 +6479,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6549,7 +6501,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6571,7 +6523,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6593,7 +6545,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6615,7 +6567,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6637,7 +6589,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6659,7 +6611,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6681,7 +6633,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6703,7 +6655,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6725,7 +6677,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6747,7 +6699,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6769,7 +6721,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6791,7 +6743,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6813,7 +6765,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6835,7 +6787,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6857,7 +6809,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6879,7 +6831,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6901,7 +6853,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6923,7 +6875,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6945,7 +6897,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6967,7 +6919,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -6989,7 +6941,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7011,7 +6963,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7033,7 +6985,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7055,7 +7007,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7077,7 +7029,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7099,7 +7051,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7121,7 +7073,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7143,7 +7095,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7168,7 +7120,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7190,7 +7142,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7212,7 +7164,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7234,7 +7186,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7256,7 +7208,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7278,7 +7230,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7300,7 +7252,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7322,7 +7274,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7344,7 +7296,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7366,7 +7318,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7388,7 +7340,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7410,7 +7362,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7432,7 +7384,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7454,7 +7406,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7476,7 +7428,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7498,7 +7450,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7520,7 +7472,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7542,7 +7494,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7564,7 +7516,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7586,7 +7538,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7608,7 +7560,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7630,7 +7582,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7652,7 +7604,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7678,7 +7630,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7700,7 +7652,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7722,7 +7674,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7744,7 +7696,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7766,7 +7718,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7788,7 +7740,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7810,7 +7762,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7832,7 +7784,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7854,7 +7806,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7876,7 +7828,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7898,7 +7850,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7920,7 +7872,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7942,7 +7894,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7964,7 +7916,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -7986,7 +7938,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8008,7 +7960,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8030,7 +7982,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8052,7 +8004,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8074,7 +8026,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8096,7 +8048,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8118,7 +8070,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8140,7 +8092,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8162,7 +8114,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8184,7 +8136,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8206,7 +8158,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8228,7 +8180,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8250,7 +8202,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8272,7 +8224,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8294,7 +8246,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8316,7 +8268,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8338,7 +8290,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8360,7 +8312,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8382,7 +8334,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8404,7 +8356,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8426,7 +8378,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8448,7 +8400,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8470,7 +8422,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8492,7 +8444,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8514,7 +8466,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8536,7 +8488,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8558,7 +8510,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8580,7 +8532,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8602,7 +8554,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8624,7 +8576,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8646,7 +8598,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8668,7 +8620,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8690,7 +8642,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8712,7 +8664,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8734,7 +8686,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8756,7 +8708,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8778,7 +8730,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8800,7 +8752,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8822,7 +8774,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8844,7 +8796,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8866,7 +8818,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8888,7 +8840,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8910,7 +8862,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8932,7 +8884,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8954,7 +8906,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8976,7 +8928,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -8998,7 +8950,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9020,7 +8972,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9042,7 +8994,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9064,7 +9016,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9086,7 +9038,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9108,7 +9060,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9130,7 +9082,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9152,7 +9104,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9174,7 +9126,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9196,7 +9148,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9218,7 +9170,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9240,7 +9192,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9262,7 +9214,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9284,7 +9236,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9306,7 +9258,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9328,7 +9280,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9350,7 +9302,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9372,7 +9324,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9394,7 +9346,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9416,7 +9368,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9438,7 +9390,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9460,7 +9412,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9482,7 +9434,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9504,7 +9456,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9526,7 +9478,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9548,7 +9500,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9570,7 +9522,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9592,7 +9544,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9614,7 +9566,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9636,7 +9588,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9658,7 +9610,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9680,7 +9632,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   },
   {
@@ -9702,7 +9654,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-08 16:07",
+   "closed_check": "2026-12-08 21:41",
    "closed_check_v": 2
   }
  ],
@@ -50543,6 +50495,44 @@
  "ready_cap_recover_v1": true,
  "new_cv_exp_requeue_v1": true,
  "closed": [
+  {
+   "id": "4487739325",
+   "url": "https://www.linkedin.com/jobs/view/4487739325",
+   "title": "CRM & Growth Marketing Specialist",
+   "company": "Bellerose",
+   "location": "Groot-Bijgaarden",
+   "found_at": "2026-11-17 21:24",
+   "match_score": 38,
+   "reason": "Accessible CRM/growth marketing role with no degree, language, or seniority wall; experience ask is a stretch the junior can attempt.",
+   "lang": "en",
+   "internship": false,
+   "apply_email": "job.be@bellerose.com",
+   "dutch_stretch": false,
+   "exp_stretch": true,
+   "closed_at": "2026-12-08 22:31",
+   "closed_why": "Closed — LinkedIn no longer shows an Apply button for this posting."
+  },
+  {
+   "id": "985187242",
+   "url": "https://europa.eu/eures/portal/jv-se/jv-details/NWM2MDMwNzYtYzdkMC00YmVjLTk3ODgtMzllYzU0MWNhMzUzIDM",
+   "title": "Junior Marketing & Communications Specialist",
+   "company": "Move Jobs (on behalf of client)",
+   "location": "Kortrijk",
+   "found_at": "2026-12-02 11:13",
+   "match_score": 62,
+   "reason": "Junior marketing/content role that explicitly says you need not meet all requirements, with SEO/CMS/AI as pluses and Dutch B2 only.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "lang_req": {
+    "en": "b1",
+    "nl": "b2"
+   },
+   "closed_at": "2026-12-08 21:52",
+   "closed_why": "Closed — EURES has withdrawn this vacancy."
+  },
   {
    "id": "75112715",
    "url": "https://www.vdab.be/vindeenjob/vacatures/75112715/customer-representative",
