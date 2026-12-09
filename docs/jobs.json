@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 02:04 UTC",
+ "updated": "2026-12-09 02:10 UTC",
  "jobs": [
   {
    "id": "4494452175",
@@ -49696,46 +49696,6 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19
-  },
-  {
-   "id": "75121674",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75121674/business-analyst",
-   "title": "Business Analyst",
-   "company": "Kingfisher Recruitment",
-   "location": "Gent",
-   "match_score": 0,
-   "reason": "Business analyst/Atlassian consultant role requiring 2-3 years analytical experience and fluent Dutch, outside the candidate's field.",
-   "apply_email": "roel@kingfisher-recruitment.be",
-   "found_at": "2026-11-29 22:38",
-   "status": "new",
-   "details": "",
-   "why_good": "",
-   "why_bad": "Requires ~2-3 years analytical/Atlassian consulting experience; not a marketing/web role.\nNeeds vlot Nederlands and Atlassian platform expertise the candidate lacks.",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19
-  },
-  {
-   "id": "75121676",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75121676/business-analyst",
-   "title": "Business Analyst",
-   "company": "Kingfisher Recruitment",
-   "location": "Dendermonde",
-   "match_score": 0,
-   "reason": "Business analyst role requiring Atlassian/Jira expertise and 2-3 years analytical experience, outside the candidate's field.",
-   "apply_email": "roel@kingfisher-recruitment.be",
-   "found_at": "2026-11-29 22:38",
-   "status": "new",
-   "details": "",
-   "why_good": "",
-   "why_bad": "Requires Atlassian/Jira configuration expertise and 2-3 years in an analytical BA role the candidate lacks.",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19
   }
  ],
  "search_cursor": 10,
@@ -49776,14 +49736,12 @@
   "4486379648": 2,
   "4487913503": 2,
   "4486750931": 2,
-  "4477812680": 1,
-  "4495929261": 1,
-  "4494683039": 1,
-  "4477573908": 1,
-  "4490598161": 1,
-  "4484435366": 1,
-  "4489462072": 1,
-  "4494630857": 1
+  "4477812680": 2,
+  "4484435366": 2,
+  "4489462072": 2,
+  "4494630857": 2,
+  "4481305828": 1,
+  "4489631198": 1
  },
  "read_fails": {
   "987785524": 1,
