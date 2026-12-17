@@ -20,7 +20,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -42,7 +42,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -68,7 +68,7 @@
     "en": "b1",
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -93,7 +93,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -115,7 +115,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -140,7 +140,7 @@
    "lang_req": {
     "en": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -162,7 +162,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -184,7 +184,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -206,7 +206,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -232,7 +232,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -253,7 +253,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "815020600",
@@ -273,7 +275,12 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "lang_req": {
+    "nl": "b1"
+   },
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "346853418",
@@ -294,7 +301,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -319,7 +326,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -341,7 +348,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -363,7 +370,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -385,7 +392,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -408,7 +415,7 @@
    "lang": "nl",
    "cv_fit_v": 19,
    "lang_req": {},
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -430,7 +437,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -452,7 +459,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -474,7 +481,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -496,7 +503,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -521,7 +528,7 @@
    "lang_req": {
     "en": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -543,7 +550,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -565,7 +572,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -587,7 +594,7 @@
    "internship": true,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -609,7 +616,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -631,29 +638,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "4498299908",
-   "url": "https://www.linkedin.com/jobs/view/4498299908",
-   "title": "Digital Marketeer met focus op Content & Performance",
-   "company": "Climapulse",
-   "location": "Unknown",
-   "match_score": 62,
-   "reason": "Content/performance digital marketing role in the candidate's goal field; French is only a plus, not required.",
-   "apply_email": "jobs@climapulse.com",
-   "found_at": "2026-12-04 22:00",
-   "status": "new",
-   "details": "Digital Marketeer (content & performance) for a SaaS platform for HVAC installers/facility managers\nManage LinkedIn/Facebook/Instagram organically and paid; create photo/video/Reels content\nSet up and optimise Google Ads, Meta Ads, LinkedIn Ads; run A/B tests on visuals, copy, forms\nCommunity management, brand consistency, write blogs/cases/website copy/newsletters in flawless Dutch\nOptimise content for SEO and GEO; analyse campaign performance\nPermanent contract, attractive salary + benefits, small team, modern workplace",
-   "why_good": "Asks for SEO & GEO content optimisation -> candidate does on-page/technical SEO, schema and GEO audits (mirook.com)\nWants Google Ads and paid campaign optimisation -> candidate runs Google Ads Search and A/B testing, with a self-funded Ads test at 4.57% CTR\nNeeds social/video content and Canva -> candidate produces visuals in Canva and is building an AI video pipeline for Reels/TikTok\nWants performance analysis and reporting -> candidate tracks traffic, CTR and rankings in GA4, Search Console, Semrush, Ahrefs\nGap to note: posting wants flawless Dutch writing and Adobe Creative Suite, and the candidate's Dutch is B1 writing / A2+ speaking, so this needs stronger Dutch than he currently has",
-   "why_bad": "",
-   "dutch_stretch": true,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -679,7 +664,7 @@
     "en": "b1",
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -701,7 +686,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -723,7 +708,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2,
    "lang_req": {
     "nl": "b1"
@@ -748,7 +733,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -770,7 +755,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -792,7 +777,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -814,7 +799,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -839,7 +824,7 @@
    "lang_req": {
     "nl": "a1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -861,7 +846,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -886,7 +871,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -911,7 +896,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -932,7 +917,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "324485499",
@@ -952,7 +939,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "620324709",
@@ -972,7 +961,13 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "lang_req": {
+    "en": "b1",
+    "nl": "b1"
+   },
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "964099398",
@@ -992,7 +987,12 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "lang_req": {
+    "nl": "b1"
+   },
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "268470796",
@@ -1013,7 +1013,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1035,7 +1035,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1057,7 +1057,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1079,7 +1079,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1101,7 +1101,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1123,7 +1123,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1149,7 +1149,7 @@
     "en": "b1",
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1171,29 +1171,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "780855631",
-   "url": "https://be.talent.com/view?id=649672014118464385",
-   "title": "Digital Commerce Specialist",
-   "company": "Unknown (via StepStone / international retail client)",
-   "location": "Antwerp",
-   "match_score": 55,
-   "reason": "E-commerce/digital commerce role focused on webshop optimization and KPI analysis, matching the candidate's Shopify/WooCommerce and analytics background.",
-   "apply_email": "",
-   "found_at": "2026-12-12 07:19",
-   "status": "new",
-   "details": "Role: Digital Commerce Specialist for an international retail client with webshops in BE/NL\nTasks: track e-commerce KPIs (revenue, margin, traffic, conversion, AOV, satisfaction), spot commercial opportunities, turn data into actions, optimize the online customer journey\nContract: full-time via recruiter/StepStone posting\nSchedule: not stated\nLanguage: Dutch posting; no French mentioned\nPay: not stated",
-   "why_good": "Optimizing webshop customer journey and conversion -> candidate runs Shopify/WooCommerce store design and product catalogue upkeep at Episto\nAnalyzing e-commerce KPIs (traffic, conversion, AOV) -> tracks traffic, CTR and rankings in GA4, Search Console, Semrush and Ahrefs\nTurning data into commercial improvement actions -> does keyword research, A/B testing and landing-page work\nProduct-category performance in webshops -> manages product catalogue and blog content for client webshops\nDutch posting with no French requirement -> candidate's B1 Dutch writing is workable, though speaking is A2+",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1215,7 +1193,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1237,7 +1215,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1259,7 +1237,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1281,7 +1259,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1306,7 +1284,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1328,7 +1306,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1350,7 +1328,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1372,7 +1350,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1394,7 +1372,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1416,7 +1394,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1438,7 +1416,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1460,7 +1438,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1486,28 +1464,8 @@
     "en": "b1",
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
-  },
-  {
-   "id": "4490428467",
-   "url": "https://www.linkedin.com/jobs/view/4490428467",
-   "title": "Junior PMO / Coordination Support Assistant",
-   "company": "ACENSI",
-   "location": "Brussels",
-   "match_score": 52,
-   "reason": "Junior PMO/coordination support role asking 1-3 years, English required, Dutch and/or French (Dutch suffices), with SharePoint and AI/automation interest matching his background.",
-   "apply_email": "",
-   "found_at": "2026-12-17 00:29",
-   "status": "new",
-   "details": "Junior PMO / Coordination Support Assistant for an energy-sector client in Brussels\nOrganizing governance meetings, agendas, minutes, action logs, tracking decisions and deadlines\nMaintaining reporting tools, documentation and collaboration platforms; supporting process improvements and automation with Microsoft 365 and AI tools\nFull-time, 2 days per week on-site in Brussels\nLanguages: Dutch and/or French, English required\nPay not stated",
-   "why_good": "Asks for 1-3 years in PMO/project coordination/office management -> candidate has ~2-3 years of web/SEO project delivery and client-facing coordination at Episto and Knowledge Experts\nRequires Microsoft 365 including SharePoint -> he supported SharePoint digital-workplace projects for ŞOK Market and Aras Kargo at Knowledge Experts\nWants interest in AI and automation -> he builds AI agent panels, AI video pipelines and Python automation, and uses Claude daily\nNeeds strong organizational and communication skills plus stakeholder coordination -> he ran his own tango studio, freelances and leads client discovery meetings and proposals\nNote: this is administrative/PMO work rather than digital marketing, so the overlap is his coordination, SharePoint and automation experience rather than SEO",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "en",
-   "cv_fit_v": 19
   },
   {
    "id": "4502261935",
@@ -1527,7 +1485,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75263054",
@@ -1548,7 +1508,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1570,7 +1530,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1592,29 +1552,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "75080506",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75080506/commercieel-marketing-specialist",
-   "title": "Commercieel Marketing Specialist",
-   "company": "Unique Waregem (client in Oostrozebeke)",
-   "location": "Oostrozebeke",
-   "match_score": 52,
-   "reason": "Commercial marketing/content role with Canva, AI tools and product content, only limited experience and secondary education required, Dutch medium.",
-   "apply_email": "",
-   "found_at": "2026-11-19 22:02",
-   "status": "new",
-   "details": "Full-time permanent commercial marketing role in Private Label & Licensing for a cookware distributor\nBuilds sales presentations, product showcases and commercial content; manages PIM system and product/SKU data\nUses AI tools for lifestyle images, product content and marketing material; guards visual/photo quality\nRequires Dutch (medium), Canva and graphic tools, interest in AI and content creation\nLimited experience (<2 years) and secondary education required; day work, 20 holidays + 15 ADV days\nAttractive salary plus benefits",
-   "why_good": "Asks for Canva and content creation -> candidate uses Canva and produces web/social content across WordPress and Shopify\nWants AI tools for images and product content -> candidate uses LLMs daily for content and automation\nNeeds structured product/SKU data upkeep -> candidate maintains product catalogues and ~600 profile pages in WordPress/Elementor\nCommercial content translating products into stories -> candidate writes SEO blog and product content for e-commerce clients\nDutch at medium level only -> matches candidate's B1 writing / A2+ speaking",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1636,7 +1574,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1658,7 +1596,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1683,7 +1621,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1704,7 +1642,10 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "lang_req": {},
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4500028971",
@@ -1725,7 +1666,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1747,7 +1688,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1772,7 +1713,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1797,7 +1738,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1822,7 +1763,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1843,7 +1784,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "434893610",
@@ -1863,7 +1806,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "en",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "740881885",
@@ -1883,7 +1828,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4500706615",
@@ -1903,7 +1850,9 @@
    "exp_stretch": false,
    "internship": true,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75263896",
@@ -1924,7 +1873,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1946,7 +1895,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1968,7 +1917,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -1990,7 +1939,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2012,7 +1961,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2034,7 +1983,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2056,7 +2005,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2078,7 +2027,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2100,7 +2049,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2122,7 +2071,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2144,7 +2093,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2166,7 +2115,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2188,7 +2137,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2210,7 +2159,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2232,7 +2181,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2254,7 +2203,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2275,7 +2224,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75278506",
@@ -2295,7 +2246,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75263971",
@@ -2316,7 +2269,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2338,7 +2291,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2360,7 +2313,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2382,7 +2335,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2404,7 +2357,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2426,7 +2379,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2448,7 +2401,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2470,29 +2423,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "474125748",
-   "url": "https://be.talent.com/view?id=549189838701532956",
-   "title": "Administratieve alleskunner / Customer servicemedewerker",
-   "company": "Unknown",
-   "location": "Antwerp",
-   "match_score": 42,
-   "reason": "Accessible administrative/customer-service role with no degree, French, or seniority wall.",
-   "apply_email": "",
-   "found_at": "2026-12-12 07:23",
-   "status": "new",
-   "details": "Administrative all-rounder / customer service role in Antwerp\nManage customer data, quotes, orders and invoices; handle emails and disputes\nRegister quotes and orders in ERP/CRM; flag delivery delays and align with Sales, Planning, Logistics\nFull-time office role, structured and accurate work with commercial feel\nDutch-language posting; no French mentioned\nPay not stated",
-   "why_good": "Asks for structured admin and data accuracy -> candidate handled client data, CMS content and reporting at Episto and KXP\nNeeds clear communication with customers and internal teams -> tango instructor and freelance client work built real people skills\nERP/CRM data entry and order follow-up -> transferable from his CMS/Shopify catalogue and content management work\nCommercial feeling valued -> he runs his own freelance sales, discovery meetings and proposals\nHonest note: this is admin/customer service, not digital marketing; the overlap is data handling, communication and commercial drive",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2514,7 +2445,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2539,7 +2470,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2561,7 +2492,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2583,7 +2514,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2605,51 +2536,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "4498677633",
-   "url": "https://www.linkedin.com/jobs/view/4498677633",
-   "title": "Communication and Change Specialist",
-   "company": "Unknown",
-   "location": "Unknown",
-   "match_score": 42,
-   "reason": "Internal communication/change role in English using Canva, SharePoint and content writing — accessible to the candidate's web/content background.",
-   "apply_email": "",
-   "found_at": "2026-12-10 04:39",
-   "status": "new",
-   "details": "Internal communication & change support for a telecom mobile-networks client\nTasks: newsletters, PowerPoint presentations, Canva visuals, SharePoint intranet updates, employee events, workshop facilitation\nContract: mission/contractor role (sector: telecommunications)\nLanguage: fluent English required\nPay: not stated",
-   "why_good": "Asks for Canva visuals and content across channels -> candidate uses Canva and produces web/social content regularly\nAsks for SharePoint intranet publishing -> candidate worked on SharePoint digital-workplace projects at Knowledge Experts\nAsks for clear writing and editing of accessible content -> candidate writes SEO/blog content and built multilingual sites\nAsks for helping colleagues adopt new tools/automation -> candidate builds AI automation and can explain tools practically\nNote: this is internal comms/change work, not SEO/marketing — the real overlap is content, Canva and SharePoint, and workshop facilitation is a genuine gap.",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "en",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "147742614",
-   "url": "https://be.talent.com/view?id=649676090102516813",
-   "title": "Paid Media Marketeer",
-   "company": "Unknown",
-   "location": "Antwerpen",
-   "match_score": 42,
-   "reason": "Paid media role open to recent graduates or up to ~5 years experience, in the candidate's digital marketing field.",
-   "apply_email": "",
-   "found_at": "2026-12-10 04:29",
-   "status": "new",
-   "details": "Internal owner of paid digital channels (SEA, paid social, display, affiliate) at an e-commerce company\nSteers the media agency, sets media objectives/KPIs, challenges channel mix and budget\nBuilds dashboards, monitors tracking/attribution, tests audiences, creatives, landing pages\nHybrid working, occasional work abroad by arrangement; company car with charging card, meal/eco cheques, year-end bonus, hospitalisation insurance, cafeteria plan\nDutch-language posting; pay based on experience (amount not stated)",
-   "why_good": "Asks for someone who reads campaign results beyond clicks into revenue/margin -> candidate tracks CTR, traffic and conversions in GA4, Search Console, Semrush and ran a self-funded Google Ads test (4.57% CTR)\nWants SEA/paid social/display basics and bidding/targeting/conversion understanding -> candidate has Google Ads Search experience and landing-page/A-B testing work\nNeeds dashboarding and spreadsheet comfort plus tracking/attribution awareness -> candidate reports on rankings, traffic and CTR and builds landing pages with analytics\nTests creatives and landing pages with the agency -> candidate does WordPress/Elementor landing pages and Canva visuals\nNote: posting asks up to ~5 years or a strong performance-marketing internship; candidate has ~4 months plus freelance Google Ads, so this is a reach but explicitly open to juniors",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": true,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2674,7 +2561,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2699,7 +2586,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2724,7 +2611,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2746,7 +2633,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2768,7 +2655,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2790,29 +2677,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "75178092",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75178092/digital-advisor-telenet",
-   "title": "Digital Advisor Telenet",
-   "company": "Start People / WEngage (Telenet)",
-   "location": "Hasselt",
-   "match_score": 42,
-   "reason": "Accessible customer-support role with no experience or degree requirements, only medium Dutch needed.",
-   "apply_email": "",
-   "found_at": "2026-12-06 04:35",
-   "status": "new",
-   "details": "Digital customer-support advisor for Telenet via Start People/WEngage\nHandle technical and administrative questions (internet issues, invoices, subscriptions) via digital channels\nInterim with option for permanent contract, full-time, day work, start ASAP\nDutch at medium level required; no specific study requirements, no experience needed\nPaid training, coaching, market-rate salary plus meal vouchers\nSchedule within 7:00-23:00, Mon-Sun and holidays, planning 3 weeks ahead",
-   "why_good": "Asks for strong interest in technology, internet and digital applications -> candidate builds WordPress sites, apps and AI automations daily\nWants analytical, solution-oriented problem solvers who switch between systems quickly -> candidate's web/SEO and front-end background fits\nNeeds accurate administrative follow-up and fast, error-free typing -> candidate's reporting and CMS work at Episto/KXP matches\nOnly medium Dutch required -> candidate's B1 writing / A2+ speaking is close, though speaking fluency will need to grow on the job\nNo degree or experience required -> candidate clears the bar easily",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2834,7 +2699,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2856,7 +2721,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2878,7 +2743,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2900,7 +2765,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2922,7 +2787,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2944,7 +2809,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2969,7 +2834,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -2991,7 +2856,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3013,7 +2878,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3035,7 +2900,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3057,7 +2922,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3079,7 +2944,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3101,7 +2966,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3123,51 +2988,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "75177962",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75177962/technische-klantendienstmedewerker-telenet",
-   "title": "Technische Klantendienstmedewerker Telenet",
-   "company": "Start People (WEngage / Telenet)",
-   "location": "Hasselt",
-   "match_score": 42,
-   "reason": "Accessible telecom customer-service role with no experience or degree requirements, only medium Dutch needed.",
-   "apply_email": "",
-   "found_at": "2026-12-03 16:18",
-   "status": "new",
-   "details": "Telecom customer-service advisor for Telenet via Start People/WEngage\nPhone support for private and business customers on internet, TV, mobile, telephony\nInterim with option for permanent contract, full-time (38h) or part-time (30h)\nFlexible shifts Mon-Fri 8-20h and weekends/holidays 9-20h, schedule 3 weeks ahead\nDutch required at medium level; no specific studies or experience needed\nPaid training, meal vouchers after 3 months, telework possible after KPIs",
-   "why_good": "No experience or degree required -> candidate meets the bar outright\nAsks for technical affinity with internet, smartphones and digital applications -> he builds websites, apps and runs his own tech projects\nNeeds strong communication and customer advice -> tango instructor and freelance client work show trust-building and advising\nDutch at medium level is enough -> his B1 writing / A2+ speaking fits the stated bar\nDifferent kind of work than his marketing/SEO background, but the real overlap is tech-savviness plus customer-facing communication",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "75178039",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75178039/customer-care-medewerker-telenet",
-   "title": "Customer Care Medewerker Telenet",
-   "company": "Start People / WEngage",
-   "location": "Hasselt",
-   "match_score": 42,
-   "reason": "Accessible customer-care role with no experience or degree requirements, only medium Dutch needed.",
-   "apply_email": "",
-   "found_at": "2026-12-03 16:17",
-   "status": "new",
-   "details": "Customer care for Telenet telecom clients (private & business) across Flanders\nPhone-based: answering questions, retention conversations, invoices, payments, subscription changes\nInterim contract with option for permanent; full-time or part-time\nFlexible schedule Mon-Fri 8-20h, Sat 9-18h, no Sundays/holidays\nDutch required (medium level); no experience or specific studies required\nMeal vouchers after 3 months, paid training provided",
-   "why_good": "Asks for commercial flair and advising customers -> candidate runs discovery meetings and pitches growth plans as a freelancer\nNeeds accurate administrative follow-up -> candidate manages client sites, catalogues and reporting with attention to detail\nRequires comfortable, clear phone communication -> candidate taught tango classes and built trust with clients face to face\nOpen to coaching and learning -> candidate is actively upskilling (Dutch classes, Semrush certifications)\nNo experience or degree required -> candidate's web/SEO background is a bonus, though this is customer service rather than marketing work",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3189,7 +3010,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3211,7 +3032,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3233,7 +3054,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3255,7 +3076,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3277,7 +3098,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3299,7 +3120,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3321,7 +3142,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3343,7 +3164,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3365,7 +3186,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3387,7 +3208,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3409,7 +3230,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3431,7 +3252,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3453,7 +3274,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3475,7 +3296,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3497,7 +3318,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3519,7 +3340,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3541,7 +3362,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3563,7 +3384,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3585,7 +3406,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3607,7 +3428,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3629,7 +3450,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3651,7 +3472,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3673,7 +3494,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3695,7 +3516,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3720,7 +3541,7 @@
    "lang_req": {
     "en": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3742,7 +3563,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3768,7 +3589,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3794,7 +3615,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3816,7 +3637,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3838,7 +3659,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3860,7 +3681,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3882,7 +3703,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3904,7 +3725,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3926,7 +3747,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3948,32 +3769,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "770153924",
-   "url": "https://europa.eu/eures/portal/jv-se/jv-details/ODIyYzNjYTgtMDk0MS00MjU3LWEwOGEtYWNjZDY2OTNlNzQ4IDM",
-   "title": "Commercieel & Marketing Verantwoordelijke",
-   "company": "M-bike",
-   "location": "Houthalen-Helchteren",
-   "match_score": 42,
-   "reason": "Accessible sales+marketing role with only a Dutch B2 ask and experience listed as a plus, no degree requirement.",
-   "apply_email": "",
-   "found_at": "2026-11-18 21:27",
-   "status": "new",
-   "details": "Versatile role combining in-store sales and marketing for a bike shop\nSales: advising customers, quotes, leasing follow-up, building private sales\nMarketing: social media, photos/video, promotions, test days, local events, keeping website current\nExperience in sales/retail/marketing is a plus, not required; bike-sector background nice-to-have\nDutch B2 required; on-site in Houthalen-Helchteren",
-   "why_good": "Asks for managing social media and keeping the website/online communication current -> runs WordPress/Elementor sites and Shopify store content at Episto\nWants someone comfortable with digital tools and online campaigns -> works daily with CMS, analytics and Google Ads\nCreative marketing interest with promos and events -> has SEO/content and campaign experience to lean on\nMain gap: role is sales-floor and Dutch-facing at B2, above the candidate's A2+ speaking Dutch, and it is a different kind of work (retail sales) than his SEO/web background",
-   "why_bad": "",
-   "dutch_stretch": true,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "lang_req": {
-    "nl": "b1"
-   },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -3998,7 +3794,7 @@
    "lang_req": {
     "nl": "a2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4023,7 +3819,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4045,7 +3841,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4070,7 +3866,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4092,7 +3888,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4114,7 +3910,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4136,7 +3932,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4158,7 +3954,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4180,7 +3976,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4205,7 +4001,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4227,7 +4023,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4252,7 +4048,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4274,7 +4070,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4296,7 +4092,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4318,7 +4114,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4340,7 +4136,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4362,7 +4158,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4384,7 +4180,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4406,7 +4202,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4427,7 +4223,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "175245899",
@@ -4448,7 +4246,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4470,7 +4268,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4492,7 +4290,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4514,7 +4312,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4536,7 +4334,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4558,7 +4356,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4583,7 +4381,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4605,7 +4403,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4627,7 +4425,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4649,7 +4447,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4671,7 +4469,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4693,7 +4491,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4715,7 +4513,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4737,7 +4535,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4758,7 +4556,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75277900",
@@ -4778,7 +4578,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "459587324",
@@ -4798,7 +4600,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "887024253",
@@ -4818,7 +4622,9 @@
    "exp_stretch": false,
    "internship": true,
    "lang": "en",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4502133890",
@@ -4838,7 +4644,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "en",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75272521",
@@ -4858,7 +4666,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4501927643",
@@ -4878,7 +4688,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4501466874",
@@ -4898,7 +4710,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75256181",
@@ -4919,7 +4733,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4941,7 +4755,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4963,7 +4777,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -4985,7 +4799,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5007,7 +4821,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5029,7 +4843,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5051,7 +4865,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5073,7 +4887,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5095,7 +4909,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5117,7 +4931,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5139,7 +4953,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5161,7 +4975,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5183,29 +4997,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "4499899639",
-   "url": "https://www.linkedin.com/jobs/view/4499899639",
-   "title": "Marketingverantwoordelijke",
-   "company": "NB CARE",
-   "location": "Unknown",
-   "match_score": 38,
-   "reason": "Hands-on D2C/e-commerce marketing role asking only ~1 year experience, no degree requirement, no French.",
-   "apply_email": "niels@nb-care.com",
-   "found_at": "2026-12-14 05:38",
-   "status": "new",
-   "details": "Hands-on all-round marketing owner for a growing D2C brand\nCampaign planning, Klaviyo email marketing, brand building online/offline, ambassador work, steering external ads/content partners, supporting sales points, tracking results\nHybrid working possible; competitive salary based on experience\nRequires ~1 year marketing experience (D2C/e-commerce preferred), Shopify/Klaviyo/Meta experience, affinity with cycling\nNeeds fluent Dutch and English",
-   "why_good": "Asks for Shopify and e-commerce marketing -> candidate runs Shopify webshops (store design, catalogue, blog) at Episto\nWants campaign execution and result tracking -> candidate does Google Ads, landing pages, GA4/Search Console reporting\nNeeds someone who executes independently -> candidate freelances, winning and scoping his own clients end to end\nEmail/ads/content partner steering overlaps with his content marketing and Google Ads work\nCaveat: needs stronger Dutch than his A2+ speaking (fluent Dutch required), and he has no Klaviyo/Meta or cycling-world background",
-   "why_bad": "",
-   "dutch_stretch": true,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5227,7 +5019,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5249,7 +5041,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5271,7 +5063,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5293,7 +5085,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5315,7 +5107,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5337,7 +5129,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5359,7 +5151,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5384,7 +5176,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5406,7 +5198,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5428,7 +5220,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5450,7 +5242,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5472,7 +5264,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5494,7 +5286,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5517,7 +5309,7 @@
    "lang": "nl",
    "cv_fit_v": 19,
    "lang_req": {},
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5540,7 +5332,7 @@
    "lang": "nl",
    "cv_fit_v": 19,
    "lang_req": {},
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5562,7 +5354,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5584,7 +5376,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5606,7 +5398,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5628,7 +5420,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5650,7 +5442,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5672,7 +5464,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5694,7 +5486,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5720,7 +5512,7 @@
     "en": "b1",
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5742,7 +5534,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5764,7 +5556,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5789,7 +5581,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5814,7 +5606,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5836,7 +5628,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5861,7 +5653,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5887,7 +5679,7 @@
     "en": "b1",
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5909,7 +5701,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5931,7 +5723,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5953,7 +5745,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5975,7 +5767,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -5997,7 +5789,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6019,7 +5811,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6041,7 +5833,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6063,7 +5855,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6085,7 +5877,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6107,7 +5899,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6129,7 +5921,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6154,7 +5946,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6179,7 +5971,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6201,7 +5993,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6223,7 +6015,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6245,7 +6037,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6270,7 +6062,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6292,7 +6084,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6314,7 +6106,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6336,7 +6128,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6358,7 +6150,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6380,7 +6172,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6402,7 +6194,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6424,7 +6216,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6446,7 +6238,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6468,7 +6260,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6490,7 +6282,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6512,7 +6304,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6534,7 +6326,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6556,7 +6348,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6578,7 +6370,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6600,7 +6392,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6622,7 +6414,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6644,7 +6436,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6669,7 +6461,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6691,7 +6483,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6713,7 +6505,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6735,7 +6527,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6760,7 +6552,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6782,7 +6574,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6804,29 +6596,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "4488822862",
-   "url": "https://www.linkedin.com/jobs/view/4488822862",
-   "title": "Brand & Performance Marketeer",
-   "company": "Aster energie (Energie.be)",
-   "location": "Brussels",
-   "match_score": 38,
-   "reason": "Digital marketing role in the candidate's goal field; the 3-year ask and Dutch writing requirement are stretches, not hard walls.",
-   "apply_email": "",
-   "found_at": "2026-11-15 19:06",
-   "status": "new",
-   "details": "Brand & performance marketer for new Flemish solar-energy brand\nTasks: social posts, ads, mails, infographics, brochures; briefing external agency; Google Ads/Meta/Programmatic campaigns; website pages in Figma; e-mail campaigns and A/B tests\nFull-time 38h, permanent contract, hybrid (Mon/Thu at The Hoxton, Brussels-Noord)\nRequires min. 3 years digital marketing/communication/graphic design experience incl. paid campaigns\nStrong Dutch writing required; Figma/UX-UI a plus\nPay: eco- and meal vouchers (€10/day), insurance, mobility budget, bonuses",
-   "why_good": "Asks for digital campaigns in Google Ads/Meta and reading CPM/CTR/CPA in Analytics -> candidate has Google Ads and GA4 certification plus analytics reporting experience\nWants website pages built from structure to design -> candidate builds WordPress/Elementor sites and landing pages (baverok.com, mirook.com)\nWants AI tools used smartly for efficiency -> candidate uses LLMs daily, prompt engineering and Python automation\nWants e-mail/automation and HTML as a plus -> candidate has HTML/CSS/JS background and automation skills\nHonest gaps: needs stronger Dutch than A2+ for writing warm Dutch copy, and asks ~3 years vs candidate's ~4 months — still worth a shot",
-   "why_bad": "",
-   "dutch_stretch": true,
-   "exp_stretch": true,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6848,7 +6618,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6870,7 +6640,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6892,7 +6662,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6914,7 +6684,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6936,7 +6706,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6958,7 +6728,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -6984,7 +6754,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7006,7 +6776,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7028,7 +6798,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7050,7 +6820,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7075,7 +6845,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7097,7 +6867,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7122,7 +6892,7 @@
    "lang_req": {
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7149,7 +6919,7 @@
     "en": "a2",
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7171,7 +6941,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7193,7 +6963,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7215,7 +6985,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7237,7 +7007,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7259,7 +7029,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7281,7 +7051,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7302,7 +7072,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75257036",
@@ -7323,7 +7095,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7345,7 +7117,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7367,7 +7139,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7389,7 +7161,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7411,7 +7183,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7433,7 +7205,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7455,7 +7227,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7477,7 +7249,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7499,7 +7271,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7521,7 +7293,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7542,7 +7314,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75247897",
@@ -7562,7 +7336,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75247935",
@@ -7582,7 +7358,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75273339",
@@ -7602,7 +7380,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75277086",
@@ -7622,7 +7402,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75277363",
@@ -7642,7 +7424,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75277755",
@@ -7662,27 +7446,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
-  },
-  {
-   "id": "75277946",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75277946/rental-representative-machinesverhuur",
-   "title": "Rental Representative - Machinesverhuur",
-   "company": "Rentalift (via Actief Interim Izegem)",
-   "location": "Izegem",
-   "match_score": 32,
-   "reason": "Accessible commercial rental-sales role with no French, degree only 'preferred or equivalent by experience', and Dutch at 'goed' level — a stretch on the 2-year experience ask but worth applying.",
-   "apply_email": "",
-   "found_at": "2026-12-17 00:51",
-   "status": "new",
-   "details": "Commercial rental representative for a machine-rental company (Rentalift), placed via Actief Interim Izegem.\nTasks: prospecting new customers, maintaining client relationships, advising on the right machines, following up quotes and commercial opportunities.\nContract: interim with option of permanent employment, full-time, day shift, start ASAP.\nLanguage: Dutch (good) — no French mentioned.\nProfile: bachelor 'preferably' or equivalent experience; affinity with machines/technical sector; commercial and communicative.\nPay: attractive salary package plus extralegal benefits (not specified).",
-   "why_good": "Asks for prospecting new customers and following up commercial opportunities -> he does lead generation, discovery meetings and proposals as a freelancer.\nWants someone who advises clients and translates needs into a solution -> he scoped and pitched a full growth plan for a construction client he won by referral.\nNeeds commercial flair plus a learnable technical product range -> he has a technical/coding background and built an Android app, so learning a machine range is realistic.\nDutch 'goed' is the only language requirement -> his Dutch is B1 writing / A2+ speaking, so he'd lean on English and improve on the job.\nGap: it asks for at least 2 years' experience and machine/automotive affinity, which he doesn't have — a reach, but the posting accepts equivalent experience and is worth a shot.",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": true,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75279203",
@@ -7702,7 +7468,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75279204",
@@ -7722,7 +7490,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75279241",
@@ -7742,7 +7512,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "252131318",
@@ -7762,7 +7534,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "821067355",
@@ -7782,7 +7556,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4502718828",
@@ -7802,7 +7578,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "en",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "844789801",
@@ -7822,7 +7600,9 @@
    "exp_stretch": false,
    "internship": true,
    "lang": "en",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "572361744",
@@ -7842,7 +7622,13 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "lang_req": {
+    "en": "b1",
+    "nl": "b2"
+   },
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4483135308",
@@ -7862,7 +7648,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "en",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75255727",
@@ -7883,7 +7671,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7905,7 +7693,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7927,7 +7715,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7949,7 +7737,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7971,7 +7759,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -7993,7 +7781,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8015,7 +7803,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8037,7 +7825,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8059,7 +7847,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8081,7 +7869,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8103,7 +7891,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8125,7 +7913,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8147,7 +7935,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8169,7 +7957,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8191,7 +7979,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8213,7 +8001,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8235,7 +8023,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8257,7 +8045,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8279,7 +8067,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8301,7 +8089,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8323,7 +8111,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8345,7 +8133,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8367,29 +8155,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
-   "closed_check_v": 2
-  },
-  {
-   "id": "4497968092",
-   "url": "https://www.linkedin.com/jobs/view/4497968092",
-   "title": "Social Media Manager",
-   "company": "BettingJobs (on behalf of gaming/skin-gaming brands)",
-   "location": "Remote",
-   "match_score": 32,
-   "reason": "Social media role in English, remote, with a ~2-year ask the junior candidate can stretch to; no degree or French requirement.",
-   "apply_email": "",
-   "found_at": "2026-12-13 05:41",
-   "status": "new",
-   "details": "Full-time, fully remote social media manager for a portfolio of gaming/skin-gaming brands\nOwn social output across X, Threads, Instagram, Facebook, TikTok, YouTube, Telegram, Reddit; plan weekly content calendar, write copy, brief in-house designer, publish\nLead community engagement and daily replies/DMs on X and Threads; cover CS2 Majors, IEM and skin-market news in real time\nCoordinate giveaways with Discord/streamer teams; monitor sentiment; report weekly on followers, impressions, engagement, clicks, sign-ups\nEnglish C1+ required; some evenings/weekends for peak community hours; pay not stated",
-   "why_good": "Asks for multi-platform brand social management and copywriting -> candidate does content marketing, SEO content and copy across WordPress/Shopify at Episto and freelance\nWants strong social analytics and weekly reporting on engagement/clicks -> candidate tracks traffic, CTR and conversions in GA4, Search Console, Semrush and Ahrefs\nNeeds short, witty English copy -> candidate writes fluent English content and runs his own marketing site and client pitches\nBonus mentions Canva -> candidate uses Canva for visuals\nFrank gap: posting wants 2+ years of brand social accounts plus iGaming/skin-gaming/CS2 culture knowledge, which the candidate does not have — this is a reach worth a shot only if he can show gaming-adjacent content and fast community writing",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": true,
-   "internship": false,
-   "lang": "en",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8411,7 +8177,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8433,7 +8199,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8455,7 +8221,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8477,7 +8243,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 19:44",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8499,7 +8265,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8521,7 +8287,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8543,7 +8309,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8565,7 +8331,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8587,7 +8353,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8609,7 +8375,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8631,7 +8397,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8653,29 +8419,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
-   "closed_check_v": 2
-  },
-  {
-   "id": "4494643604",
-   "url": "https://www.linkedin.com/jobs/view/4494643604",
-   "title": "Junior Performance Marketeer – Meta & Google Ads",
-   "company": "Redstone Advertising",
-   "location": "Remote (Belgium)",
-   "match_score": 32,
-   "reason": "Junior performance-marketing role with degree explicitly substitutable by other experience, but it requires native-level Dutch.",
-   "apply_email": "jobs@redstoneadvertising.be",
-   "found_at": "2026-12-10 04:22",
-   "status": "new",
-   "details": "Junior performance marketer in an advertising team\nSet up and manage Meta & Google campaigns, track results, analyse data, write ad copy, prepare reports\nDegree in marketing/communication/economy OR equivalent knowledge gained otherwise\n100% remote, compressed 4-day full-time week, hospitalization insurance, competitive pay\nRequires native-level Dutch (moedertaalniveau)\nFirst ad experience (internship, student job, own project) is a plus, not a must",
-   "why_good": "Junior role explicitly open to non-degree candidates with equivalent knowledge -> candidate's real SEO/Ads work fits the 'other way' route\nAsks for first experience with online advertising via own project or first job -> self-funded Google Ads test for chillafish.com (4.57% CTR) and Google Ads Search skills\nWants daily campaign tracking and data analysis -> tracks rankings, traffic and CTR in GA4, Search Console, Semrush and Ahrefs at Episto\nAd copy and creative briefs alongside content experts -> writes SEO content and blog copy, Canva visuals\nCaveat: posting requires native-level Dutch, well above the candidate's A2+/B1, so this is a real stretch",
-   "why_bad": "",
-   "dutch_stretch": true,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8697,7 +8441,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8719,7 +8463,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8741,7 +8485,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8763,7 +8507,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8785,7 +8529,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8807,7 +8551,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8829,7 +8573,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8851,7 +8595,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8873,7 +8617,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8895,7 +8639,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8917,7 +8661,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8939,7 +8683,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8961,7 +8705,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -8983,7 +8727,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9005,7 +8749,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9027,7 +8771,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9049,7 +8793,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9071,7 +8815,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9093,7 +8837,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9115,7 +8859,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9137,7 +8881,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9159,7 +8903,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9181,7 +8925,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9203,7 +8947,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9225,7 +8969,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9247,7 +8991,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9269,7 +9013,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9295,7 +9039,7 @@
     "en": "b2",
     "nl": "b2"
    },
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9317,7 +9061,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9339,7 +9083,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9361,7 +9105,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9383,7 +9127,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9405,7 +9149,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9427,7 +9171,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9449,7 +9193,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9471,7 +9215,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9493,7 +9237,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9515,7 +9259,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9537,7 +9281,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9559,7 +9303,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9581,7 +9325,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9603,7 +9347,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9624,7 +9368,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75277571",
@@ -9644,7 +9390,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75279205",
@@ -9664,7 +9412,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75279361",
@@ -9684,7 +9434,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75279364",
@@ -9704,7 +9456,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4495938069",
@@ -9724,7 +9478,9 @@
    "exp_stretch": true,
    "internship": false,
    "lang": "en",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4500302321",
@@ -9744,7 +9500,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4501259986",
@@ -9764,7 +9522,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "4502662500",
@@ -9784,7 +9544,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75255507",
@@ -9805,7 +9567,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9827,7 +9589,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9849,7 +9611,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9874,7 +9636,7 @@
    "lang_req": {
     "nl": "b1"
    },
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9896,7 +9658,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9918,7 +9680,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9940,7 +9702,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9962,7 +9724,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -9984,7 +9746,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10006,7 +9768,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10028,7 +9790,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10050,7 +9812,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10072,7 +9834,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10094,7 +9856,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10116,7 +9878,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10138,7 +9900,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10160,7 +9922,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10182,7 +9944,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10204,7 +9966,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10226,7 +9988,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10248,7 +10010,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10270,7 +10032,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10292,7 +10054,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10314,95 +10076,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
-   "closed_check_v": 2
-  },
-  {
-   "id": "75084592",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75084592/klantendienstmedewerker-kbc-berchem",
-   "title": "Klantendienstmedewerker KBC - Berchem",
-   "company": "Konvert Interim (voor KBC)",
-   "location": "Berchem",
-   "match_score": 30,
-   "reason": "Accessible customer-service role with no study or experience requirements, but it demands perfect Dutch, which is above the candidate's level.",
-   "apply_email": "antwerpen.contactcenter@konvert.be",
-   "found_at": "2026-11-21 21:15",
-   "status": "new",
-   "details": "Customer-service agent for KBC online banking products (phone, email, chat)\nAnswering questions and giving practical solutions on laptop/tablet/smartphone banking\nAdministrative follow-up and supporting other teams during quieter periods\nTemporary full-time contract with option to permanent; day work with 1 week late shift (13:30-22:00) and occasional Saturday\nRequires perfect Dutch; no specific study requirements, experience not important\n~€2,500 gross/month plus meal vouchers, bike/public-transport reimbursement and bonuses",
-   "why_good": "Asks for comfort with digital tools and online/mobile banking -> candidate's web, WordPress and app background makes him digitally fluent\nWants someone who helps people and handles questions/complaints -> client-facing CMS and website support work at Episto shows he can guide people patiently\nAdministrative follow-up and ticket handling -> his reporting and content-management work is organised and detail-driven\nNo degree or experience barrier -> he clears those easily\nFrankly: the role needs perfect Dutch (spoken and written), well above his A2+/B1, so this is a stretch and a different kind of work than his SEO/marketing background",
-   "why_bad": "",
-   "dutch_stretch": true,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
-   "closed_check_v": 2
-  },
-  {
-   "id": "75084593",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75084593/klantendienstmedewerker-kbc-berchem",
-   "title": "Klantendienstmedewerker KBC - Berchem",
-   "company": "Konvert Interim (for KBC)",
-   "location": "Ekeren / Berchem, Antwerp",
-   "match_score": 30,
-   "reason": "Accessible customer-service role with no study or experience requirements, but it demands perfect Dutch, which is above the candidate's level.",
-   "apply_email": "antwerpen.contactcenter@konvert.be",
-   "found_at": "2026-11-21 21:15",
-   "status": "new",
-   "details": "Customer-service agent for KBC online banking products via phone, email and chat\nAlso supports other teams with administrative follow-up and customer projects\nTemporary contract with option to permanent, full-time, day work plus 1 week late shift (13:30-22:00) and occasional Saturday\nRequires perfect Dutch; no specific study requirements, experience not important\nIntensive 3-month training; eventual home work possible\nGross €2,500/month plus meal vouchers, bike/public transport reimbursement and bonuses",
-   "why_good": "No degree or experience barrier -> candidate meets the formal entry requirements outright\nDigital tools and computers are central -> candidate's technical/web background and comfort with online platforms fit\nHelping customers and teamwork -> candidate's client-facing web/SEO work at Episto and KXP shows service-minded project support\nAdministrative follow-up and customer projects -> candidate has done reporting, CMS upkeep and client coordination\nCaveat: the role requires perfect Dutch, well above the candidate's A2+ speaking / B1 writing, so this is a real stretch",
-   "why_bad": "",
-   "dutch_stretch": true,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
-   "closed_check_v": 2
-  },
-  {
-   "id": "75084594",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75084594/klantendienstmedewerker-kbc-berchem",
-   "title": "Klantendienstmedewerker KBC - Berchem",
-   "company": "Konvert Interim (voor KBC)",
-   "location": "Mechelen",
-   "match_score": 30,
-   "reason": "Accessible customer-service role with no study or experience requirements, but it demands perfect Dutch, which is above the candidate's level.",
-   "apply_email": "antwerpen.contactcenter@konvert.be",
-   "found_at": "2026-11-21 21:15",
-   "status": "new",
-   "details": "Customer-service agent for KBC online banking products via phone, email and chat\nAlso supports other teams with administrative follow-up and customer projects\nTemporary contract with option to permanent, full-time, day work with one late-shift week and occasional Saturdays\nIntensive 3-month training; homeworking possible later\nRequires perfect Dutch; no specific study or experience requirements\nGross €2,500/month plus meal vouchers, bike/transport reimbursement and bonuses",
-   "why_good": "First point of contact via phone, email and chat -> candidate's fluent English and native Turkish plus B1 Dutch writing give a base for written support work\nDigital tools and computers are 'your friend' -> candidate works daily with web tools, CMS and analytics platforms\nHelping people and teamwork -> client-facing CMS and website work at Episto involved supporting client needs\nHonest gap: the posting requires perfect Dutch, well above the candidate's A2+ speaking, so this is only worth a shot if he is actively improving fast",
-   "why_bad": "",
-   "dutch_stretch": true,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
-   "closed_check_v": 2
-  },
-  {
-   "id": "75084595",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75084595/klantendienstmedewerker-kbc-berchem",
-   "title": "Klantendienstmedewerker KBC - Berchem",
-   "company": "Konvert Interim (voor KBC)",
-   "location": "Berchem / Lier",
-   "match_score": 30,
-   "reason": "Accessible customer-service role with no study or experience requirements, but it demands perfect Dutch, which is above the candidate's level.",
-   "apply_email": "antwerpen.contactcenter@konvert.be",
-   "found_at": "2026-11-21 21:15",
-   "status": "new",
-   "details": "Customer-service agent for KBC online banking products via phone, email and chat\nAlso supports other teams with administrative follow-up and customer projects\nTemporary contract with option to permanent, full-time, day work with some late shifts and occasional Saturdays\n3-month intensive training; Dutch required (very good), no study or experience requirements\nPay ~€2,500 gross/month plus meal vouchers, bike/transport reimbursement and bonuses",
-   "why_good": "First point of contact for online/mobile banking -> candidate is digitally fluent and comfortable with online tools and platforms\nRole values computer/digital-tool affinity -> matches his web, CMS and app background\nHelping customers and teamwork -> fits a service-minded, communicative profile\nNo study or experience requirements -> he clears the formal bar easily\nNote: the posting requires perfect/fluent Dutch, which is above his A2+ speaking / B1 writing level, so this is a stretch.",
-   "why_bad": "",
-   "dutch_stretch": true,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10424,29 +10098,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
-   "closed_check_v": 2
-  },
-  {
-   "id": "75087802",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75087802/baliemedewerker",
-   "title": "Baliemedewerker",
-   "company": "Synergie (voor een winkel in regio Aarschot)",
-   "location": "Geel",
-   "match_score": 30,
-   "reason": "Accessible counter/customer-service retail role with limited experience and only medium Dutch required, no French.",
-   "apply_email": "aarschot@synergiejobs.be",
-   "found_at": "2026-11-20 22:22",
-   "status": "new",
-   "details": "Retail counter/customer-service role in a shop near Aarschot\nTasks: greeting and helping customers, order processing, mailbox and internal communication, complaints, cash counts, admin support to store manager\nInterim contract with option for permanent, full-time, day work, immediate start\nDutch at medium level required; weekend work (Sat or Sun), Tuesday closed\nPay not stated; meal vouchers offered",
-   "why_good": "Asks for customer-friendly, communicative, hands-on people -> candidate's client-facing web/SEO work and freelance client handling show this\nNeeds administrative accuracy and structure -> candidate manages CMS content, catalogues and reporting carefully\nLimited experience (<2 years) accepted -> candidate fits easily\nMedium Dutch only -> candidate's B1/A2+ Dutch is workable here\nNote: this is retail counter work, not digital marketing; the real overlap is customer contact and admin, not SEO or web.",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10468,7 +10120,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10490,7 +10142,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10512,7 +10164,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10534,7 +10186,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10556,7 +10208,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10578,7 +10230,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10600,7 +10252,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10622,7 +10274,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10644,7 +10296,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10666,7 +10318,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10688,7 +10340,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10710,29 +10362,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
-   "closed_check_v": 2
-  },
-  {
-   "id": "4488378895",
-   "url": "https://www.linkedin.com/jobs/view/4488378895",
-   "title": "Account Manager",
-   "company": "Aikido Security",
-   "location": "Unknown",
-   "match_score": 30,
-   "reason": "Account management role in English at a tech company; accessible sales/customer-success work, though it's a medior/senior ask and outside his core field.",
-   "apply_email": "",
-   "found_at": "2026-11-11 12:55",
-   "status": "new",
-   "details": "Account Manager for a developer-security SaaS company\nManage and expand existing client relationships, upselling and retention\nMaintain CRM records, relay customer feedback to product\nMedior/Senior profile; tech-savvy, self-starter, fluent English\nFull-time, flexible hours, top-tier pay + equity",
-   "why_good": "Fluent English required -> candidate is fluent in English\nTech-savvy, developer-facing product -> candidate has a technical/front-end and web background and daily AI tooling use\nCRM and client-facing work -> candidate has client-site and reporting experience, though not sales/upselling\nHonest gap: this is a medior/senior account-management/sales role, not digital marketing/SEO; the candidate's real overlap is tech-savviness and English, and he'd be leaning on that",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": true,
-   "internship": false,
-   "lang": "en",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10754,7 +10384,7 @@
    "internship": false,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10776,7 +10406,7 @@
    "internship": true,
    "lang": "en",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10798,7 +10428,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10820,7 +10450,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10842,7 +10472,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10864,7 +10494,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10886,7 +10516,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10908,7 +10538,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   },
   {
@@ -10929,7 +10559,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75279350",
@@ -10949,7 +10581,9 @@
    "exp_stretch": false,
    "internship": false,
    "lang": "nl",
-   "cv_fit_v": 19
+   "cv_fit_v": 19,
+   "closed_check": "2026-12-17 11:09",
+   "closed_check_v": 2
   },
   {
    "id": "75261234",
@@ -10970,7 +10604,7 @@
    "internship": false,
    "lang": "nl",
    "cv_fit_v": 19,
-   "closed_check": "2026-12-16 15:32",
+   "closed_check": "2026-12-17 11:09",
    "closed_check_v": 2
   }
  ],
@@ -52113,6 +51747,383 @@
  "ready_cap_recover_v1": true,
  "new_cv_exp_requeue_v1": true,
  "closed": [
+  {
+   "id": "4497968092",
+   "url": "https://www.linkedin.com/jobs/view/4497968092",
+   "title": "Social Media Manager",
+   "company": "BettingJobs (on behalf of gaming/skin-gaming brands)",
+   "location": "Remote",
+   "found_at": "2026-12-13 05:41",
+   "match_score": 32,
+   "reason": "Social media role in English, remote, with a ~2-year ask the junior candidate can stretch to; no degree or French requirement.",
+   "lang": "en",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": true,
+   "closed_at": "2026-12-17 12:44",
+   "closed_why": "Closed — LinkedIn says it is no longer accepting applications."
+  },
+  {
+   "id": "4488822862",
+   "url": "https://www.linkedin.com/jobs/view/4488822862",
+   "title": "Brand & Performance Marketeer",
+   "company": "Aster energie (Energie.be)",
+   "location": "Brussels",
+   "found_at": "2026-11-15 19:06",
+   "match_score": 38,
+   "reason": "Digital marketing role in the candidate's goal field; the 3-year ask and Dutch writing requirement are stretches, not hard walls.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": true,
+   "exp_stretch": true,
+   "closed_at": "2026-12-17 12:41",
+   "closed_why": "Closed — LinkedIn says it is no longer accepting applications."
+  },
+  {
+   "id": "4499899639",
+   "url": "https://www.linkedin.com/jobs/view/4499899639",
+   "title": "Marketingverantwoordelijke",
+   "company": "NB CARE",
+   "location": "Unknown",
+   "found_at": "2026-12-14 05:38",
+   "match_score": 38,
+   "reason": "Hands-on D2C/e-commerce marketing role asking only ~1 year experience, no degree requirement, no French.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "niels@nb-care.com",
+   "dutch_stretch": true,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 12:12",
+   "closed_why": "Closed — LinkedIn says it is no longer accepting applications."
+  },
+  {
+   "id": "770153924",
+   "url": "https://europa.eu/eures/portal/jv-se/jv-details/ODIyYzNjYTgtMDk0MS00MjU3LWEwOGEtYWNjZDY2OTNlNzQ4IDM",
+   "title": "Commercieel & Marketing Verantwoordelijke",
+   "company": "M-bike",
+   "location": "Houthalen-Helchteren",
+   "found_at": "2026-11-18 21:27",
+   "match_score": 42,
+   "reason": "Accessible sales+marketing role with only a Dutch B2 ask and experience listed as a plus, no degree requirement.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": true,
+   "exp_stretch": false,
+   "lang_req": {
+    "nl": "b1"
+   },
+   "closed_at": "2026-12-17 12:12",
+   "closed_why": "Closed — EURES has withdrawn this vacancy."
+  },
+  {
+   "id": "75178039",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75178039/customer-care-medewerker-telenet",
+   "title": "Customer Care Medewerker Telenet",
+   "company": "Start People / WEngage",
+   "location": "Hasselt",
+   "found_at": "2026-12-03 16:17",
+   "match_score": 42,
+   "reason": "Accessible customer-care role with no experience or degree requirements, only medium Dutch needed.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 12:04",
+   "closed_why": "Closed — VDAB has taken this vacancy offline."
+  },
+  {
+   "id": "75177962",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75177962/technische-klantendienstmedewerker-telenet",
+   "title": "Technische Klantendienstmedewerker Telenet",
+   "company": "Start People (WEngage / Telenet)",
+   "location": "Hasselt",
+   "found_at": "2026-12-03 16:18",
+   "match_score": 42,
+   "reason": "Accessible telecom customer-service role with no experience or degree requirements, only medium Dutch needed.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 12:04",
+   "closed_why": "Closed — VDAB has taken this vacancy offline."
+  },
+  {
+   "id": "75178092",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75178092/digital-advisor-telenet",
+   "title": "Digital Advisor Telenet",
+   "company": "Start People / WEngage (Telenet)",
+   "location": "Hasselt",
+   "found_at": "2026-12-06 04:35",
+   "match_score": 42,
+   "reason": "Accessible customer-support role with no experience or degree requirements, only medium Dutch needed.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:58",
+   "closed_why": "Closed — VDAB has taken this vacancy offline."
+  },
+  {
+   "id": "147742614",
+   "url": "https://be.talent.com/view?id=649676090102516813",
+   "title": "Paid Media Marketeer",
+   "company": "Unknown",
+   "location": "Antwerpen",
+   "found_at": "2026-12-10 04:29",
+   "match_score": 42,
+   "reason": "Paid media role open to recent graduates or up to ~5 years experience, in the candidate's digital marketing field.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": true,
+   "closed_at": "2026-12-17 11:58",
+   "closed_why": "Closed — this Talent.com posting is 7+ days old; they close within about two weeks."
+  },
+  {
+   "id": "4498677633",
+   "url": "https://www.linkedin.com/jobs/view/4498677633",
+   "title": "Communication and Change Specialist",
+   "company": "Unknown",
+   "location": "Unknown",
+   "found_at": "2026-12-10 04:39",
+   "match_score": 42,
+   "reason": "Internal communication/change role in English using Canva, SharePoint and content writing — accessible to the candidate's web/content background.",
+   "lang": "en",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:58",
+   "closed_why": "Closed — LinkedIn says it is no longer accepting applications."
+  },
+  {
+   "id": "474125748",
+   "url": "https://be.talent.com/view?id=549189838701532956",
+   "title": "Administratieve alleskunner / Customer servicemedewerker",
+   "company": "Unknown",
+   "location": "Antwerp",
+   "found_at": "2026-12-12 07:23",
+   "match_score": 42,
+   "reason": "Accessible administrative/customer-service role with no degree, French, or seniority wall.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:58",
+   "closed_why": "Closed — this Talent.com posting is 7+ days old; they close within about two weeks."
+  },
+  {
+   "id": "75080506",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75080506/commercieel-marketing-specialist",
+   "title": "Commercieel Marketing Specialist",
+   "company": "Unique Waregem (client in Oostrozebeke)",
+   "location": "Oostrozebeke",
+   "found_at": "2026-11-19 22:02",
+   "match_score": 52,
+   "reason": "Commercial marketing/content role with Canva, AI tools and product content, only limited experience and secondary education required, Dutch medium.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:58",
+   "closed_why": "Closed — VDAB has taken this vacancy offline."
+  },
+  {
+   "id": "780855631",
+   "url": "https://be.talent.com/view?id=649672014118464385",
+   "title": "Digital Commerce Specialist",
+   "company": "Unknown (via StepStone / international retail client)",
+   "location": "Antwerp",
+   "found_at": "2026-12-12 07:19",
+   "match_score": 55,
+   "reason": "E-commerce/digital commerce role focused on webshop optimization and KPI analysis, matching the candidate's Shopify/WooCommerce and analytics background.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:43",
+   "closed_why": "Closed — this Talent.com posting is 7+ days old; they close within about two weeks."
+  },
+  {
+   "id": "4498299908",
+   "url": "https://www.linkedin.com/jobs/view/4498299908",
+   "title": "Digital Marketeer met focus op Content & Performance",
+   "company": "Climapulse",
+   "location": "Unknown",
+   "found_at": "2026-12-04 22:00",
+   "match_score": 62,
+   "reason": "Content/performance digital marketing role in the candidate's goal field; French is only a plus, not required.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "jobs@climapulse.com",
+   "dutch_stretch": true,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:43",
+   "closed_why": "Closed — LinkedIn says it is no longer accepting applications."
+  },
+  {
+   "id": "4488378895",
+   "url": "https://www.linkedin.com/jobs/view/4488378895",
+   "title": "Account Manager",
+   "company": "Aikido Security",
+   "location": "Unknown",
+   "found_at": "2026-11-11 12:55",
+   "match_score": 30,
+   "reason": "Account management role in English at a tech company; accessible sales/customer-success work, though it's a medior/senior ask and outside his core field.",
+   "lang": "en",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": true,
+   "closed_at": "2026-12-17 11:32",
+   "closed_why": "Closed — LinkedIn says it is no longer accepting applications."
+  },
+  {
+   "id": "75087802",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75087802/baliemedewerker",
+   "title": "Baliemedewerker",
+   "company": "Synergie (voor een winkel in regio Aarschot)",
+   "location": "Geel",
+   "found_at": "2026-11-20 22:22",
+   "match_score": 30,
+   "reason": "Accessible counter/customer-service retail role with limited experience and only medium Dutch required, no French.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "aarschot@synergiejobs.be",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:32",
+   "closed_why": "Closed — VDAB has taken this vacancy offline."
+  },
+  {
+   "id": "75084595",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75084595/klantendienstmedewerker-kbc-berchem",
+   "title": "Klantendienstmedewerker KBC - Berchem",
+   "company": "Konvert Interim (voor KBC)",
+   "location": "Berchem / Lier",
+   "found_at": "2026-11-21 21:15",
+   "match_score": 30,
+   "reason": "Accessible customer-service role with no study or experience requirements, but it demands perfect Dutch, which is above the candidate's level.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "antwerpen.contactcenter@konvert.be",
+   "dutch_stretch": true,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:32",
+   "closed_why": "Closed — VDAB has taken this vacancy offline."
+  },
+  {
+   "id": "75084594",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75084594/klantendienstmedewerker-kbc-berchem",
+   "title": "Klantendienstmedewerker KBC - Berchem",
+   "company": "Konvert Interim (voor KBC)",
+   "location": "Mechelen",
+   "found_at": "2026-11-21 21:15",
+   "match_score": 30,
+   "reason": "Accessible customer-service role with no study or experience requirements, but it demands perfect Dutch, which is above the candidate's level.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "antwerpen.contactcenter@konvert.be",
+   "dutch_stretch": true,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:32",
+   "closed_why": "Closed — VDAB has taken this vacancy offline."
+  },
+  {
+   "id": "75084593",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75084593/klantendienstmedewerker-kbc-berchem",
+   "title": "Klantendienstmedewerker KBC - Berchem",
+   "company": "Konvert Interim (for KBC)",
+   "location": "Ekeren / Berchem, Antwerp",
+   "found_at": "2026-11-21 21:15",
+   "match_score": 30,
+   "reason": "Accessible customer-service role with no study or experience requirements, but it demands perfect Dutch, which is above the candidate's level.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "antwerpen.contactcenter@konvert.be",
+   "dutch_stretch": true,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:32",
+   "closed_why": "Closed — VDAB has taken this vacancy offline."
+  },
+  {
+   "id": "75084592",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75084592/klantendienstmedewerker-kbc-berchem",
+   "title": "Klantendienstmedewerker KBC - Berchem",
+   "company": "Konvert Interim (voor KBC)",
+   "location": "Berchem",
+   "found_at": "2026-11-21 21:15",
+   "match_score": 30,
+   "reason": "Accessible customer-service role with no study or experience requirements, but it demands perfect Dutch, which is above the candidate's level.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "antwerpen.contactcenter@konvert.be",
+   "dutch_stretch": true,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:32",
+   "closed_why": "Closed — VDAB has taken this vacancy offline."
+  },
+  {
+   "id": "4494643604",
+   "url": "https://www.linkedin.com/jobs/view/4494643604",
+   "title": "Junior Performance Marketeer – Meta & Google Ads",
+   "company": "Redstone Advertising",
+   "location": "Remote (Belgium)",
+   "found_at": "2026-12-10 04:22",
+   "match_score": 32,
+   "reason": "Junior performance-marketing role with degree explicitly substitutable by other experience, but it requires native-level Dutch.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "jobs@redstoneadvertising.be",
+   "dutch_stretch": true,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:25",
+   "closed_why": "Closed — LinkedIn says it is no longer accepting applications."
+  },
+  {
+   "id": "75277946",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75277946/rental-representative-machinesverhuur",
+   "title": "Rental Representative - Machinesverhuur",
+   "company": "Rentalift (via Actief Interim Izegem)",
+   "location": "Izegem",
+   "found_at": "2026-12-17 00:51",
+   "match_score": 32,
+   "reason": "Accessible commercial rental-sales role with no French, degree only 'preferred or equivalent by experience', and Dutch at 'goed' level — a stretch on the 2-year experience ask but worth applying.",
+   "lang": "nl",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": true,
+   "closed_at": "2026-12-17 11:19",
+   "closed_why": "Closed — VDAB has taken this vacancy offline."
+  },
+  {
+   "id": "4490428467",
+   "url": "https://www.linkedin.com/jobs/view/4490428467",
+   "title": "Junior PMO / Coordination Support Assistant",
+   "company": "ACENSI",
+   "location": "Brussels",
+   "found_at": "2026-12-17 00:29",
+   "match_score": 52,
+   "reason": "Junior PMO/coordination support role asking 1-3 years, English required, Dutch and/or French (Dutch suffices), with SharePoint and AI/automation interest matching his background.",
+   "lang": "en",
+   "internship": false,
+   "apply_email": "",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "closed_at": "2026-12-17 11:19",
+   "closed_why": "Closed — LinkedIn says it is no longer accepting applications."
+  },
   {
    "id": "4495985819",
    "url": "https://www.linkedin.com/jobs/view/4495985819",
