@@ -3690,9 +3690,13 @@ def main():
                 priority = url in PRIORITY_SEARCH_URLS
                 # Page marketing searches deeper (they're the target field — we
                 # want the FULL result set), fillers stay light.
+                # 79 priority searches since Dec 2026, several with huge result
+                # sets ("operator", "junior"): 75 s each could eat 100 minutes of
+                # the 6-hour run before anything is screened. The listing builds
+                # up across daily runs, so the newest pages are what matter.
                 links = collect_links(browser, url,
-                                      budget_s=75 if priority else 25,
-                                      max_pages=40 if priority else 12)
+                                      budget_s=45 if priority else 25,
+                                      max_pages=25 if priority else 12)
                 print(f"  {len(links)} links from {url}")
                 all_links |= links
 
