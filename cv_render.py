@@ -4,7 +4,7 @@
 The CV lives in cv_master.en.json / cv_master.nl.json (same ids in both). From
 that one source this file produces
 
-  * an HTML page in the new design (photo, teal headings, two A4 pages at most),
+  * an HTML page in the two-column design (teal sidebar with photo), one A4 page,
     printed to PDF with Chromium,
   * the plain-markdown copy the letter writer and the app read,
   * a *tailored* copy for one job: the bot's DeepSeek call picks and orders the
@@ -25,8 +25,9 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 PHOTO = os.path.join(HERE, "cv_photo.jpg")
 TEAL = "#0f6e6e"
-CV_VERSION = 3          # bump when the CV content/design changes: tailored CVs are remade
-                        # (3: tailored CVs keep ALL the work and only reorder it)
+CV_VERSION = 4          # bump when the CV content/design changes: tailored CVs are remade
+                        # (3: tailored CVs keep ALL the work and only reorder it;
+                        #  4: two-column design, Episto ended 12/2026)
 MASTER = {"en": os.path.join(HERE, "cv_master.en.json"),
           "nl": os.path.join(HERE, "cv_master.nl.json")}
 
@@ -61,12 +62,18 @@ def plain(s):
 # ---- markdown (what the letter writer and the app read) -------------------
 def to_markdown(d):
     h = d["headings"]
-    L = ["# " + d["name"], d["headline"]] + list(d["contact"][:1])
-    L += d["contact"][1:]
+    c = d["contact"]
+    L = ["# " + d["name"], d["headline"], " | ".join(c[:3])]
+    if c[3:]:
+        L.append(" | ".join(c[3:]))
+    if d.get("languages"):
+        L.append(" · ".join(d["languages"]))
     L += ["", "## " + h["summary"], d["summary"], "", "## " + h["experience"]]
     for e in d["experience"]:
         L += ["", "### " + e["title"]] + ["- " + b["t"] for b in e["bullets"]]
     L += ["", "## " + h["projects"]]
+    if d.get("projects_intro"):
+        L.append(d["projects_intro"])
     if d.get("projects_flat"):                      # one line per project
         L += ["- " + b["t"] for p in d["projects"] for b in p["bullets"]]
     else:
@@ -81,31 +88,54 @@ def to_markdown(d):
 
 
 # ---- HTML / PDF -----------------------------------------------------------
+# Two columns, as in Baver's own CV: a teal sidebar (photo, contact, languages,
+# skills, education, certifications) and the main column (name, summary,
+# experience with the dates on the right, projects).
+SIDE_W = "64mm"
 CSS = """
-@page { size: A4; margin: 12mm 16mm 9mm 19mm; }
+@page { size: A4; margin: 0; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
-       font-size: 9.3pt; line-height: 1.27; color: #1b1b1b; }
+html, body { margin: 0; }
+body { font-family: "Liberation Sans", Arial, Helvetica, sans-serif; font-size: 9.2pt;
+       line-height: 1.3; color: #1b1b1b; -webkit-print-color-adjust: exact;
+       print-color-adjust: exact; }
 a { color: %(teal)s; text-decoration: none; }
-header { display: flex; align-items: center; gap: 7mm; padding-bottom: 2.6mm;
-         border-bottom: 0.5mm solid %(teal)s; }
-header img { width: 24mm; height: 24mm; border-radius: 50%%; border: 0.5mm solid %(teal)s;
-             object-fit: cover; flex: none; }
-h1 { margin: 0; font-size: 24pt; line-height: 1.05; font-weight: 700; }
-.headline { margin: 1mm 0 1.4mm; color: %(teal)s; font-weight: 700; font-size: 11pt; }
-.contact { color: #555; font-size: 9.5pt; line-height: 1.4; }
-.contact a { color: #555; }
-.contact .sep { color: #9bb; }
-h2 { margin: 3.2mm 0 1.1mm; padding-bottom: 0.4mm; color: %(teal)s; font-size: 11.5pt;
-     font-weight: 700; border-bottom: 0.25mm solid #c9dcdc; break-after: avoid; }
+.page { display: flex; min-height: 297mm; }
+.side { width: %(side)s; flex: none; background: %(teal)s; color: #fff;
+        padding: 13mm 5.5mm 8mm 6.5mm; font-size: 8.4pt; line-height: 1.32; }
+.side a { color: #fff; }
+.side img { display: block; width: 34mm; height: 34mm; margin: 0 auto 6mm; border-radius: 50%%;
+            border: 0.9mm solid #fff; object-fit: cover; }
+.side h2 { margin: 4.2mm 0 1.6mm; padding-bottom: 0.6mm; color: #fff; font-size: 10pt;
+           font-weight: 700; border-bottom: 0.3mm solid rgba(255,255,255,.7); letter-spacing: .2pt; }
+.side h4 { margin: 1.8mm 0 0.3mm; font-size: 8.4pt; font-weight: 700; }
+.side .ln { margin: 0 0 0.3mm; }
+.side .edu { margin: 0 0 1.6mm; }
+.main { flex: 1; padding: 10mm 10mm 8mm 8mm; }
+h1 { margin: 0; font-size: 25pt; line-height: 1.05; font-weight: 700; }
+.headline { margin: 1mm 0 0; color: %(teal)s; font-weight: 700; font-size: 10.6pt; }
+.main h2 { margin: 4.2mm 0 1.4mm; padding-bottom: 0.5mm; color: %(teal)s; font-size: 11pt;
+           font-weight: 700; border-bottom: 0.3mm solid %(teal)s; break-after: avoid; }
 p { margin: 0; }
-h3 { margin: 1.7mm 0 0.4mm; font-size: 10pt; font-weight: 700; break-after: avoid; }
+h3 { display: flex; justify-content: space-between; gap: 3mm; margin: 1.6mm 0 0.3mm;
+     font-size: 9.4pt; font-weight: 700; break-after: avoid; }
+h3 .dates { flex: none; color: #666; font-weight: 400; font-size: 8.4pt; }
 ul { margin: 0; padding: 0; list-style: none; }
-li { position: relative; padding-left: 4.2mm; margin: 0.2mm 0; break-inside: avoid; }
-li::before { content: "\\2022"; position: absolute; left: 0.6mm; }
-.edu { margin: 0.5mm 0; }
+li { position: relative; padding-left: 4mm; margin: 0.25mm 0; break-inside: avoid; }
+li::before { content: "\\2022"; position: absolute; left: 0.8mm; }
+.intro { color: #666; font-size: 8.4pt; margin-bottom: 1.2mm; }
+.proj { margin: 0 0 1.5mm; break-inside: avoid; }
 .block { break-inside: avoid; }
-""" % {"teal": TEAL}
+""" % {"teal": TEAL, "side": SIDE_W}
+
+_DATES = re.compile(r"^(.*?),\s*((?:\d{2}/)?\d{4}\s*[–-]\s*(?:(?:\d{2}/)?\d{4}|now|present|heden|nu))\s*$",
+                    re.I)
+
+
+def split_title(title):
+    """'Packaging Operator – Katoen Natie, 04/2025 – 11/2025' -> (role/company, dates)."""
+    m = _DATES.match(title or "")
+    return (m.group(1), m.group(2)) if m else (title, "")
 
 
 def _photo_tag():
@@ -117,44 +147,51 @@ def _photo_tag():
         return ""
 
 
-def _contact_html(lines):
-    return "<br>".join(inline_html(x).replace(" | ", ' <span class="sep">|</span> ')
-                       for x in lines)
-
-
 def to_html(d, zoom=1.0):
     h = d["headings"]
     parts = ['<!doctype html><html lang="%s"><head><meta charset="utf-8">'
-             "<title>%s - CV</title><style>%s body{zoom:%s}</style></head><body>"
+             "<title>%s - CV</title><style>%s .page{zoom:%s}</style></head><body><div class=\"page\">"
              % (d.get("lang", "en"), html.escape(d["name"]), CSS, zoom)]
-    parts.append("<header>%s<div><h1>%s</h1><div class=\"headline\">%s</div>"
-                 '<div class="contact">%s</div></div></header>'
-                 % (_photo_tag(), html.escape(d["name"]), inline_html(d["headline"]),
-                    _contact_html(d["contact"])))
-    parts.append("<h2>%s</h2><p>%s</p>" % (h["summary"], inline_html(d["summary"])))
+    # sidebar
+    side = [_photo_tag()]
+    side.append("<h2>%s</h2>%s" % (h.get("contact", "CONTACT"), "".join(
+        '<div class="ln">%s</div>' % inline_html(x) for x in d["contact"])))
+    if d.get("languages"):
+        side.append("<h2>%s</h2>%s" % (h.get("languages", "LANGUAGES"), "".join(
+            '<div class="ln">%s</div>' % inline_html(x) for x in d["languages"])))
+    side.append("<h2>%s</h2>%s" % (h["skills"], "".join(
+        "<h4>%s</h4><div>%s</div>" % (html.escape(s["label"]), html.escape(", ".join(s["items"])))
+        for s in d["skills"] if not s.get("optional"))))
+    side.append("<h2>%s</h2>%s" % (h["education"], "".join(
+        '<div class="edu">%s</div>' % inline_html(x) for x in d["education"])))
+    side.append("<h2>%s</h2>%s" % (h["certifications"], "".join(
+        '<div class="edu">%s</div>' % inline_html(x) for x in d["certifications"])))
+    parts.append('<aside class="side">%s</aside>' % "".join(side))
+    # main column
+    main = ["<h1>%s</h1><div class=\"headline\">%s</div>"
+            % (html.escape(d["name"]), inline_html(d["headline"]))]
+    main.append("<h2>%s</h2><p>%s</p>" % (h["summary"], inline_html(d["summary"])))
 
     def blocks(items):
         for e in items:
-            yield ('<div class="block"><h3>%s</h3><ul>%s</ul></div>'
-                   % (inline_html(e["title"]),
+            t, dates = split_title(e["title"])
+            yield ('<div class="block"><h3><span>%s</span><span class="dates">%s</span></h3>'
+                   '<ul>%s</ul></div>'
+                   % (inline_html(t), html.escape(dates),
                       "".join("<li>%s</li>" % inline_html(b["t"]) for b in e["bullets"])))
 
-    parts.append("<h2>%s</h2>" % h["experience"] + "".join(blocks(d["experience"])))
+    main.append("<h2>%s</h2>" % h["experience"] + "".join(blocks(d["experience"])))
     if d["projects"]:
+        main.append("<h2>%s</h2>" % h["projects"])
+        if d.get("projects_intro"):
+            main.append('<div class="intro">%s</div>' % inline_html(d["projects_intro"]))
         if d.get("projects_flat"):
-            parts.append("<h2>%s</h2><ul>%s</ul>" % (h["projects"], "".join(
-                "<li>%s</li>" % inline_html(b["t"]) for p in d["projects"] for b in p["bullets"])))
+            main.append("".join('<div class="proj">%s</div>' % inline_html(b["t"])
+                                for p in d["projects"] for b in p["bullets"]))
         else:
-            parts.append("<h2>%s</h2>" % h["projects"] + "".join(blocks(d["projects"])))
-    parts.append("<h2>%s</h2><ul>%s</ul>" % (h["skills"], "".join(
-        "<li><b>%s:</b> %s</li>" % (html.escape(s["label"]),
-                                     html.escape(", ".join(s["items"])))
-        for s in d["skills"] if not s.get("optional"))))
-    parts.append("<h2>%s</h2>%s" % (h["education"], "".join(
-        '<div class="edu">%s</div>' % inline_html(x) for x in d["education"])))
-    parts.append("<h2>%s</h2>%s" % (h["certifications"], "".join(
-        '<div class="edu">%s</div>' % inline_html(x) for x in d["certifications"])))
-    parts.append("</body></html>")
+            main.append("".join(blocks(d["projects"])))
+    parts.append('<main class="main">%s</main>' % "".join(main))
+    parts.append("</div></body></html>")
     return "".join(parts)
 
 
@@ -210,7 +247,8 @@ _TOOL_DENY = ("webflow", "hubspot", "photoshop", "illustrator", "indesign", "mai
               "power bi", "looker", "hotjar", "klaviyo", "activecampaign", "jira", "asana",
               "python", "javascript", "typescript", "angular", "php", "sql", "html", "css",
               "html/css", "gsap", "react", "wpml", "gtm", "tag manager", "wordpress.com",
-              "linkedin ads", "meta ads", "tiktok ads", "pinterest ads", "bing ads")
+              "linkedin ads", "meta ads", "tiktok ads", "pinterest ads", "bing ads",
+              "figma", "canva")      # gone from the Dec 2026 CV, so no longer claimed
 
 
 def summary_too_close(master_summary, new_summary):
@@ -254,8 +292,7 @@ def merge_tailored(master, t, lang="en"):
     the answer is not a JSON object."""
     if not isinstance(t, dict):
         return None
-    allowed_nums = _numbers(_all_text(master)) | _numbers(master["contact"][1]) \
-        | _numbers(" ".join(master["contact"]))
+    allowed_nums = _numbers(_all_text(master)) | _numbers(" ".join(master["contact"]))
     master_text = _all_text(master).lower()
     master_links = set(re.findall(r"\(([^)]+)\)", json.dumps(master, ensure_ascii=False)))
 

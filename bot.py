@@ -27,6 +27,7 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 import cv_render
+import geo_be
 
 # ---------------------------------------------------------------- settings
 
@@ -39,56 +40,41 @@ import cv_render
 def _search(term):
     return f"https://www.vdab.be/vindeenjob/vacatures?trefwoord={term.replace(' ', '%20')}"
 
-# The kind of work the candidate actually wants — searched FIRST on every run so
-# marketing/SEO/web jobs are found and screened before anything else.
-PRIORITY_SEARCH_URLS = [
-    _search(t) for t in
-    ("digital marketing", "marketing", "seo", "seo specialist", "seo manager",
-     "seo analyst", "seo copywriter", "technical seo", "search engine optimization",
-     "zoekmachine optimalisatie", "zoekmachine marketing", "content manager",
-     "sea", "sea specialist", "ppc", "google ads", "wordpress", "wordpress developer",
-     "wordpress specialist", "webmaster", "website manager", "web editor",
-     "webredacteur", "online redacteur", "woocommerce", "shopify", "elementor",
-     "web design", "web designer", "webdesigner", "ux designer", "ui designer",
-     "front-end", "frontend developer", "webflow", "web developer",
-     "junior web developer", "webshop", "webshop manager", "web content",
-     "e-commerce", "e-commerce manager", "e-commerce specialist",
-     "e-commerce medewerker", "content marketing", "content specialist",
-     "content creator", "online marketing", "online marketeer", "growth marketing",
-     "e-mail marketing", "email marketing", "crm specialist", "copywriter",
-     "marketing assistant", "marketing specialist", "marketing executive",
-     "marketing medewerker", "marketing en communicatie", "communicatiemedewerker",
-     "communication officer", "stage marketing", "internship marketing",
-     "web design stage", "digital", "digital specialist",
-     # Belgian spelling ("marketeer") + digital-marketing subfields, plus
-     # English-intersection terms — most Flemish marketing roles need Dutch, so
-     # we cast a wider net to grow the English-friendly subset.
-     "marketeer", "digital marketeer", "digitale marketeer", "content marketeer",
-     "performance marketing", "marketing automation", "paid media",
-     "google analytics", "marketing officer", "marketing coordinator",
-     "digital marketing specialist", "junior marketing", "junior seo",
-     "junior content", "employer branding", "crm marketing", "conversion",
-     "conversion optimization", "marketing english", "international marketing",
-     "growth hacker", "digital strategist", "digital consultant",
-     "influencer marketing", "ai strategist", "ai specialist", "ai marketing",
-     "artificial intelligence", "ai consultant", "ai automation", "ai content",
-     "generative ai", "prompt engineer", "geo specialist", "ai coordinator",
-     "llm", "no-code", "automation specialist", "chatbot")
-]
-# Everything else, walked a rotating slice at a time (collection is slow).
-ROTATING_SEARCH_URLS = (
-    [_search(t) for t in
-     ("english", "english speaking", "fluent english", "international",
-      "customer service", "content", "communication", "social media",
-      "stage communicatie", "campaign", "advertising", "brand", "media",
-      "creative", "logistics", "warehouse", "sales support", "administrative",
-      "junior", "data entry")]
-    + ["https://www.vdab.be/vindeenjob/jobs/english-jobs"]
+# What the candidate wants NOW (Dec 2026): any job in Belgium that needs no
+# specialist qualification and works in English, with little or no Dutch,
+# nearest to Zwijndrecht first. These are searched FIRST on every run.
+PRIORITY_SEARCH_URLS = (
+    ["https://www.vdab.be/vindeenjob/jobs/english-jobs"]
+    + [_search(t) for t in
+       ("english", "engels", "english speaking", "engelstalig", "fluent english",
+        "english only", "no dutch", "geen nederlands", "international", "turkish", "turks",
+        "customer service english", "klantendienst engels", "customer support",
+        "warehouse", "magazijn", "magazijnier", "magazijnmedewerker", "orderpicker",
+        "logistiek medewerker", "logistics", "inpakker", "verpakker", "packer",
+        "productiemedewerker", "production operator", "operator", "productie",
+        "assembly", "montage", "picker", "haven antwerpen", "port of antwerp",
+        "chauffeur b", "koerier", "bezorger", "delivery driver", "leveringen",
+        "receptionist", "onthaal", "front desk", "hotel", "hospitality", "horeca",
+        "keukenhulp", "afwasser", "kitchen", "barista", "bar", "restaurant",
+        "winkelmedewerker", "verkoper", "retail", "store", "kassa",
+        "call center", "contact center", "helpdesk", "service desk",
+        "administratief medewerker", "office assistant", "data entry", "back office",
+        "airport", "luchthaven", "zaventem", "event", "host", "steward",
+        "allround medewerker", "polyvalent medewerker", "zonder ervaring",
+        "no experience", "starter", "junior", "interim", "flexi")]
 )
+# His old field (marketing / SEO / web / content / AI) is still fine, just no
+# longer the focus: a shorter list, walked after the above on every run.
+ROTATING_SEARCH_URLS = [
+    _search(t) for t in
+    ("digital marketing", "marketing", "seo", "content", "wordpress", "webmaster",
+     "e-commerce", "webshop", "social media", "online marketing", "marketing assistant",
+     "communicatie", "copywriter", "google ads", "ai", "web design",
+     "sales support", "customer success", "administrative", "communication")
+]
 SEARCHES_PER_RUN = int(os.environ.get("SEARCHES_PER_RUN", "100"))   # one run a day: walk every rotating search each run
 
-# Titles that look like the candidate's target field — screened first so they
-# reach the Ready tab ahead of the filler jobs.
+# Titles in his OLD field (marketing / SEO / web). Still welcome, no longer first.
 # NOTE: no bare "sea\b" here — see the _PRIORITY_TIERS comment below. It matched
 # the English word in "Sea Logistics" / "Sea Freight", which pulled shipping
 # roles into the target field and, downstream, onto the Ready tab.
@@ -112,6 +98,37 @@ def is_marketing(title):
     return bool(MARKETING_RX.search(title or ""))
 
 
+# Jobs anyone can learn on the job — the new target (Dec 2026). Dutch and English
+# wording, because VDAB titles are Dutch even when the work is not.
+GENERAL_RX = re.compile(
+    r"warehouse|magazijn|logisti|order\s*pick|picker|packer|packing|inpak|verpak|packag|"
+    r"production|productie|\boperator|assembl|montage|\bline\s*worker|lijnwerker|"
+    r"customer\s*(?:service|support|care|success|experience|contact)|klanten(?:dienst|service)|"
+    r"call\s*cent|contact\s*cent|helpdesk|help\s*desk|service\s*desk|\bsupport\b|"
+    r"reception|onthaal|front\s*desk|concierge|\bhotel|hospitality|horeca|restaurant|"
+    r"kitchen|keuken|afwas|dishwash|barista|bartender|\bbar\b|waiter|waitress|serveerster|"
+    r"zaalmedewerker|kelner|catering|retail|\bstore|\bshop\b|winkel|verkoper|verkoopster|"
+    r"verkoopmedewerker|sales\s*(?:assistant|associate|advisor|adviseur)|cashier|kassa|"
+    r"deliver|bezorg|koerier|courier|chauffeur\s*b\b|driver|levering|"
+    r"administrat|\badmin\b|office|kantoor|data\s*entry|back\s*office|secretar|"
+    r"\bhost(?:ess)?\b|steward|airport|luchthaven|ground\s*handl|"
+    r"baggage|bagage|check-?in|event|promot|crew|allround|polyvalent|helper|\bhulp|"
+    r"stock|voorraad|inventory|fulfil|sorter|sorteer|scanner|quality\s*control|"
+    r"tour\s*guide|tutor|instructor|\btrainer|nanny|au\s*pair|"
+    r"medewerker|employee|assistant|assistent|operative|associate|\bagent\b", re.I)
+# The word "English" (or Turkish, his mother tongue) in the title itself: the
+# surest sign the job can be done without Dutch.
+ENGLISH_TITLE_RX = re.compile(r"\benglish\b|\bengels\w*|engelstalig|\bturkish\b|\bturks\b|"
+                              r"\bturkse\b|international|\bexpat|no dutch|geen nederlands", re.I)
+
+
+def is_target(title):
+    """Worth keeping in the listing: a general no-specialty job, an English job, or
+    his old field."""
+    t = title or ""
+    return bool(GENERAL_RX.search(t) or ENGLISH_TITLE_RX.search(t) or MARKETING_RX.search(t))
+
+
 def _idnum(j):
     """Ids are strings. Sorted as text, a 10-digit LinkedIn id ("4482144737")
     ranks BELOW every 8-digit VDAB id ("74417360"), because "4" < "7"."""
@@ -122,61 +139,58 @@ def _idnum(j):
 
 
 def trim_listing(allv, other_cap=8000, linkedin_cap=4000):
-    """Keep every marketing/SEO/web/AI listing ever collected, plus the newest
+    """Keep every target listing (general / English / old field, see is_target)
+    ever collected, plus the newest
     non-marketing ones. The cap used to be one pool of 8000 sorted by the id AS
     TEXT, so all 8000 slots went to VDAB and EURES and every LinkedIn job whose
     title did not read as marketing was dropped before screening — "Jr AI
     Strategist" (BOI), found by the search on its first page, among them. LinkedIn
     ids are >= 1e9 (EURES ids are kept under that on purpose), so they get a pool
     of their own, and the sort is numeric."""
-    mkt = [j for j in allv if is_marketing(j.get("title", ""))]
-    rest = [j for j in allv if not is_marketing(j.get("title", ""))]
+    mkt = [j for j in allv if is_target(j.get("title", ""))]
+    rest = [j for j in allv if not is_target(j.get("title", ""))]
     li = sorted((j for j in rest if _idnum(j) >= 10**9), key=_idnum, reverse=True)[:linkedin_cap]
     other = sorted((j for j in rest if _idnum(j) < 10**9), key=_idnum, reverse=True)[:other_cap]
     return sorted(mkt + li + other, key=_idnum, reverse=True)
 
 
-# is_marketing is a yes/no flag, and it lumps an SEO internship together with a
-# brand-campaign job. The AI budget only stretches to a handful of full reads per
-# run, so the ORDER inside that yes group decides what actually gets looked at.
-# These tiers spend the budget nearest the candidate's core first.
-_PRIORITY_TIERS = (
-    # "sea" is not usable as a bare word here: Belgian listings are full of "Sea
-    # Logistics" / "Sea Freight" shipping roles, and one of them ("Stage Sea
-    # Logistics") took the single full read a run could afford. Only match SEA
-    # where the surrounding word makes it the marketing discipline.
-    re.compile(r"\bseo\b|search\s*engine\s*(?:optimi|advertis|market)|\bsem\b|"
-               r"\bsea[-\s/&]*(?:seo|specialist|manager|expert|marketeer|consultant|"
-               r"campaign|advertis|social|ads)|(?:seo|sem)[-\s/&]+sea\b|google\s*ads|"
-               r"zoekmachine",
-               re.I),
-    re.compile(r"digital\s*market|digitale\s*market|online\s*market|marketeer|"
-               r"content|copywrit|social\s*media|e-?commerce|webshop|"
-               # Site-building is the candidate's other strong hand — WordPress,
-               # Elementor, webmaster/webdesign work — so name it explicitly
-               # rather than hoping "web design" alone catches it.
-               r"wordpress|elementor|webflow|woo ?commerce|webmaster|website|"
-               r"web\s*design|webdesign|web ?develop|front[-\s]?end|\bux\b|\bui\b|growth|"
-               # AI strategy / marketing / automation roles. The CV is built on
-               # LLM use, prompt engineering, MCP integrations and Python
-               # automation, and "Jr AI Strategist" never surfaced: nothing here
-               # or in the searches knew the word.
-               r"\bai\b|a\.i\.|artificial\s*intell|generative|prompt\s*engineer|\bgeo\b|"
-               r"automati[sz]ation|no-?code", re.I),
-    re.compile(r"marketing|communicat|\bbrand(?:ing|s)?\b|campaign|campagne|"
-               r"advertis|\bpr\b", re.I),
-)
+# The order inside the screening queue. The AI budget only stretches to so many
+# full reads per run, so spend it where the candidate is most likely to be hired:
+#   0: the title itself says English / Turkish / international
+#   1: a general job anyone can learn (warehouse, hospitality, customer service...)
+#   2: his old field (marketing / SEO / web / content / AI)
+#   3: everything else
+_PRIORITY_TIERS = (ENGLISH_TITLE_RX, GENERAL_RX, MARKETING_RX)
 _ENTRY_RX = re.compile(r"\bintern\b|internship|\bstage\b|stagiair|junior|\bjr\.?\b|"
-                       r"trainee|starter|entry[-\s]level", re.I)
+                       r"trainee|starter|entry[-\s]level|zonder ervaring|no experience", re.I)
+# Titles that ask for a specialist or a senior go one tier back.
+SPECIALIST_RX = re.compile(
+    r"\bsenior\b|\bsr\.?\b|\blead\b|\bhead\b|director|directeur|\bchief\b|\bvp\b|"
+    r"principal|manager|engineer|ingenieur|developer|ontwikkelaar|architect|"
+    r"accountant|boekhoud|controller|jurist|lawyer|advocaat|nurse|verpleeg|\barts\b|doctor|"
+    r"pharmac|apothe|psycholo|therapeut|teacher|leerkracht|leraar|docent|"
+    r"technician|technieker|technicus|elektricien|electrician|mechanic|mecanicien|"
+    r"monteur|lasser|welder|loodgieter|plumber|schrijnwerker|carpenter|metser|"
+    r"analyst|analist|consultant|scientist|researcher", re.I)
 
 
 def title_priority(title):
-    """Lower sorts first. Tier by how close the title is to the target field,
-    then pull entry-level wording half a tier forward — a junior/intern posting
-    is a better use of a scarce full read than a senior one in the same field."""
+    """Lower sorts first: the tier (see _PRIORITY_TIERS), entry-level wording half
+    a tier forward, a specialist or senior title one tier back."""
     t = title or ""
     tier = next((n for n, rx in enumerate(_PRIORITY_TIERS) if rx.search(t)), len(_PRIORITY_TIERS))
-    return tier - 0.5 if _ENTRY_RX.search(t) else tier
+    if _ENTRY_RX.search(t):
+        tier -= 0.5
+    if SPECIALIST_RX.search(t):
+        tier += 1
+    return tier
+
+
+def job_km(job):
+    """Straight-line km from Zwijndrecht, or 999 when the place is unknown (the
+    unknowns then queue after every job with a known place)."""
+    k = geo_be.km_from_home(job.get("location") or "", job.get("title") or "")
+    return 999 if k is None else k
 
 # Title pre-screen: the AI reads plain job titles in cheap batches (no page
 # render) to shortlist the ones worth a full look, so rendering + full screening
@@ -185,20 +199,20 @@ TITLE_SCREEN_CAP = int(os.environ.get("TITLE_SCREEN_CAP", "2200"))  # titles/run
 TITLE_BATCH = 40                                                   # titles per AI call
 
 CANDIDATE_ONELINE = (
-    "~2 years of web & SEO experience plus a digital-marketing role now, and an "
-    "earlier year of front-end development. GOAL FIELD (keep eagerly): digital "
-    "marketing, SEO/SEA/GEO, content, copywriting, social media, WordPress/web/"
-    "web design, front-end, e-commerce and webshops (Shopify, WooCommerce), "
-    "online marketing, communication, "
-    "CMS / content management / webredactie, and basic CRM / "
-    "marketing-automation / e-mail-marketing work, plus AI-focused junior roles "
-    "(AI strategy, AI marketing, AI automation / no-code AI tools, prompt "
-    "engineering, GEO) — he uses LLMs daily and builds with them. Also fits: "
-    "office/admin, customer service, reception, data entry, sales/commercial "
-    "support, warehouse/logistics. NOT skilled trades/production/machine "
-    "operators, NOT senior/lead/director, NOT licensed professions, NOT "
-    "specialist-degree roles, NOT 5+ years required. English + Turkish, Dutch "
-    "writing B1 / speaking A2+ (conversational Dutch OK), no French."
+    "Looking for ANY job in Belgium that needs no specialist qualification and works "
+    "in English, with little or no Dutch. Lives in Zwijndrecht (Antwerp), B driving "
+    "licence and own car. Has worked as a packaging operator in logistics (Katoen "
+    "Natie), ran a tango studio and taught classes, and did web / SEO / digital "
+    "marketing for ~3 years. English fluent, Turkish native, Dutch B1 writing / "
+    "A2+ speaking, NO French. KEEP eagerly: warehouse, order picking, packing, "
+    "unskilled production / line work, delivery (B licence), customer service or "
+    "support in English or Turkish, call centre, reception, hotel / hospitality / "
+    "restaurant / kitchen help / barista, retail / shop / cashier, admin / office / "
+    "data entry, airport and event jobs, any 'English speaking' job, and his old "
+    "field (marketing, SEO, content, web, e-commerce, AI). NOT: skilled trades "
+    "(electrician, welder, mechanic, CNC), licensed or degree professions (nurse, "
+    "doctor, accountant, engineer, lawyer, teacher), senior / lead / director, "
+    "C/CE truck or forklift-certificate jobs, jobs that need French."
 )
 
 JOBS_FILE = "docs/jobs.json"      # matched jobs (dashboard reads this)
@@ -306,12 +320,11 @@ CHECKPOINT_MIN_SECONDS = 15 * 60   # ...but never commit more often than this
 # Bump this whenever the fit criteria in evaluate_job change. Saved matches that
 # were judged under an older version get re-vetted (a one-time migration) so the
 # pool reflects the newest rules instead of leaving stale bad matches around.
-CRITERIA_VERSION = 19
+CRITERIA_VERSION = 20      # v20 (Dec 2026): any no-specialty job in English; fluent Dutch fails
 # Bump when the cheap title-screen rules change, to force a one-time re-screen of
 # every previously title-dropped job under the new rules.
-TITLE_SCREEN_VERSION = 3   # v3: web* compounds count as the target field, so the
-                           # ~4.5k titles dropped under the old rules get re-read
-                           # (a Webmaster role was dropped and never surfaced)
+TITLE_SCREEN_VERSION = 4   # v4: general jobs (warehouse, hospitality, production line...)
+                           # are the target now, so every dropped title is re-read
 # Bump when the closed-posting check itself gets smarter, so every job checked by
 # the older, weaker version is queued for a fresh look instead of coasting on a
 # verdict that method could not actually reach. Version 1 read LinkedIn over
@@ -373,8 +386,9 @@ def is_excluded(title):
 # — and so they can't sneak back into the pool. Nuanced cases (senior / finance /
 # analyst / engineer titles) are left to evaluate_job, which actually reads the CV.
 INELIGIBLE_RX = re.compile(
-    r"machine\s*operator|machineoperator|production\s*(operator|worker)|"
-    r"productiemedewerker|productie[-\s]?operator|meat\s*sector|slacht|"
+    # Unskilled production / line work is fine now (he packed at Katoen Natie);
+    # machine operators usually need a technical background, so they stay out.
+    r"machine\s*operator|machineoperator|meat\s*sector|slacht|"
     r"\bgrinder\b|\bwelder\b|\blasser\b|\bcnc\b|heftruck|reachtruck|forklift|"
     r"maintenance\s*technician|onderhoudstechnicus|onderhoudstechnieker|"
     r"medical\s*technologist|laborant|\bnurse\b|verpleeg|"
@@ -779,10 +793,30 @@ def collect_links(browser, search_url, cap=5000, budget_s=40, max_pages=25):
 # earned an HTTP 429 and cost us the tail of the list anyway — half the volume
 # per run covers the same ground over two runs without the block.
 LI_PRIORITY_KEYWORDS = [
-    # Everything the candidate actually does, most important first (a rate-limit
-    # block can end the LinkedIn pass early, so the order is also the priority).
-    # One run a day and run time does not matter, so every term here AND every
-    # rotating one below is searched on every run.
+    # Dec 2026: any job without a specialty that works in English, most likely
+    # hires first (a rate-limit block can end the LinkedIn pass early, so the
+    # order is also the priority).
+    "english speaking", "english", "fluent english", "english customer service",
+    "customer service english", "customer support english", "turkish speaking",
+    "turkish", "no dutch required", "international",
+    "warehouse", "warehouse operative", "warehouse associate", "warehouse worker",
+    "order picker", "picker packer", "packer", "logistics operator", "logistics assistant",
+    "production operator", "production worker", "operator", "assembly",
+    "delivery driver", "courier", "driver",
+    "customer service", "customer support", "customer care", "call center",
+    "contact center", "helpdesk", "service desk", "it support",
+    "receptionist", "front desk", "front office", "guest relations", "concierge",
+    "hotel", "hospitality", "restaurant", "kitchen assistant", "barista", "waiter",
+    "bartender", "catering",
+    "retail", "sales associate", "store associate", "shop assistant", "cashier",
+    "administrative assistant", "office assistant", "data entry", "back office",
+    "admin", "secretary",
+    "airport", "ground handling", "check-in agent", "event staff", "host",
+    "entry level", "no experience", "junior", "graduate", "starter", "trainee",
+    "remote customer support",
+]
+# His old field, still searched every run, after the above.
+LI_OLD_FIELD_KEYWORDS = [
     # SEO / SEA
     "seo", "seo specialist", "seo manager", "seo consultant", "seo analyst",
     "seo copywriter", "seo content", "seo executive", "search engine optimization",
@@ -842,8 +876,10 @@ LI_ROTATING_KEYWORDS = [
     "community manager", "cms", "web analyst", "analytics", "aeo", "llm",
     "digital project coordinator", "marketing technologist", "product marketing",
     "marketing operations", "ux writer", "digital consultant", "digital strategist",
-    "customer success", "junior", "graduate", "entry level",
+    "customer success",
 ]
+# The old field goes first among the rotating terms; all of them run every run.
+LI_ROTATING_KEYWORDS = LI_OLD_FIELD_KEYWORDS + LI_ROTATING_KEYWORDS
 LI_ROTATE_PER_RUN = len(LI_ROTATING_KEYWORDS)   # one run a day: search them all, every run
 LI_GUEST_SEARCH = ("https://www.linkedin.com/jobs-guest/jobs/api/"
                    "seeMoreJobPostings/search")
@@ -1028,39 +1064,49 @@ JOB_BOARDS = [
      # redirect to the employer's own page, which is where applying happens
      # anyway. Rendering the redirect lands on the real posting.
      "job_rx": r"^/clickout(?:_alt)?/[0-9a-f]{6,}",
-     "pages": ["https://englishjobs.be/jobs/marketing",
-               "https://englishjobs.be/jobs/intern_internship",
-               "https://englishjobs.be/in/brussels/marketing"]},
+     "pages": ["https://englishjobs.be/in/antwerp",
+               "https://englishjobs.be/in/mechelen",
+               "https://englishjobs.be/in/ghent",
+               "https://englishjobs.be/in/brussels",
+               "https://englishjobs.be/jobs/customer_service",
+               "https://englishjobs.be/jobs/logistics",
+               "https://englishjobs.be/jobs/warehouse",
+               "https://englishjobs.be/jobs/hospitality",
+               "https://englishjobs.be/jobs/administration",
+               "https://englishjobs.be/jobs/sales",
+               "https://englishjobs.be/jobs/marketing",
+               "https://englishjobs.be/jobs/intern_internship"]},
     {"name": "jobinbelgium.com",
      # Postings live under /vacancies/<slug> — 141 of them on the search page.
      "job_rx": r"^/vacancies/[^/]{3,}",
      "pages": ["https://www.jobinbelgium.com/",
                "https://www.jobinbelgium.com/jobs/",
-               "https://www.jobinbelgium.com/?s=marketing",
-               "https://www.jobinbelgium.com/?s=seo",
-               "https://www.jobinbelgium.com/?s=digital",
-               "https://www.jobinbelgium.com/?s=wordpress",
-               "https://www.jobinbelgium.com/?s=content",
-               "https://www.jobinbelgium.com/?s=web",
-               "https://www.jobinbelgium.com/?s=ai"]},
+               "https://www.jobinbelgium.com/?s=english",
+               "https://www.jobinbelgium.com/?s=antwerp",
+               "https://www.jobinbelgium.com/?s=customer",
+               "https://www.jobinbelgium.com/?s=warehouse",
+               "https://www.jobinbelgium.com/?s=hotel",
+               "https://www.jobinbelgium.com/?s=assistant",
+               "https://www.jobinbelgium.com/?s=marketing"]},
     {"name": "stepstone.be",
      # Confirmed working: /jobs--<Title>-<City>-<Company>--<id>-inline.html.
-     "pages": ["https://www.stepstone.be/jobs/marketing",
+     "pages": ["https://www.stepstone.be/jobs/english",
+               "https://www.stepstone.be/jobs/customer-service",
+               "https://www.stepstone.be/jobs/warehouse",
+               "https://www.stepstone.be/jobs/logistics",
+               "https://www.stepstone.be/jobs/receptionist",
+               "https://www.stepstone.be/jobs/administrative-assistant",
+               "https://www.stepstone.be/jobs/call-center",
+               "https://www.stepstone.be/jobs/operator",
+               "https://www.stepstone.be/jobs/driver",
+               "https://www.stepstone.be/jobs/retail",
+               "https://www.stepstone.be/jobs/hospitality",
+               "https://www.stepstone.be/jobs/marketing",
                "https://www.stepstone.be/jobs/digital-marketing",
                "https://www.stepstone.be/jobs/seo",
                "https://www.stepstone.be/jobs/content",
                "https://www.stepstone.be/jobs/wordpress",
-               "https://www.stepstone.be/jobs/web-design",
-               "https://www.stepstone.be/jobs/e-commerce",
-               "https://www.stepstone.be/jobs/social-media",
-               "https://www.stepstone.be/jobs/copywriter",
-               "https://www.stepstone.be/jobs/content-marketing",
-               "https://www.stepstone.be/jobs/front-end",
-               "https://www.stepstone.be/jobs/shopify",
-               "https://www.stepstone.be/jobs/ai",
-               "https://www.stepstone.be/jobs/junior-marketing",
-               "https://www.stepstone.be/jobs/google-ads",
-               "https://www.stepstone.be/jobs/online-marketing"]},
+               "https://www.stepstone.be/jobs/e-commerce"]},
     # Two attempts each, both evidence-based, both dead. jobsinbrussels.com went
     # from 181 links to serving the runner a page with zero anchors — it is
     # blocking us or rendering entirely in JS. findajobinbelgium.com links only
@@ -1264,6 +1310,12 @@ def save_jobs_split(jobs):
     verdict index and the dropped log are only needed for All jobs and search,
     so they load afterwards in the background.
     """
+    # Distance from home on every Ready / Not-a-fit / Closed job, so the app can
+    # list the nearest first. None when the posting names no Belgian place.
+    for pool in ("jobs", "rejected", "closed"):
+        for j in jobs.get(pool) or []:
+            if isinstance(j, dict):
+                j["km"] = geo_be.km_from_home(j.get("location") or "", j.get("title") or "")
     heavy = {k: jobs.get(k) for k in ("listing", "verdicts", "dropped") if k in jobs}
     light = {k: v for k, v in jobs.items() if k not in heavy}
     save_json(JOBS_FILE, light)
@@ -1493,6 +1545,10 @@ EURES_DETAIL_API = "https://europa.eu/eures/api/jv-searchengine/public/jv/id/"
 # the detail call fails, and free because the search already returned them.
 EURES_TEXT = {}
 EURES_KEYWORDS = [
+    "english", "warehouse", "logistics", "order picker", "production operator",
+    "customer service", "call center", "receptionist", "hotel", "restaurant",
+    "kitchen", "retail", "sales assistant", "cashier", "driver", "courier",
+    "administrative assistant", "office assistant", "data entry", "packer",
     "seo", "digital marketing", "webmaster", "content marketing",
     "e-commerce", "online marketing", "communications", "marketing intern",
     "ai specialist", "ai strategist", "artificial intelligence",
@@ -1675,7 +1731,7 @@ def _add_remote(found, src, key, url, title, company, location, descr, tags=None
     if not title or not url or is_excluded(title) or is_ineligible(title):
         return 0
     tag_text = " ".join(str(t) for t in (tags or []))
-    if not (is_marketing(title) or REMOTE_FIELD_TAG_RX.search(tag_text)):
+    if not (is_target(title) or REMOTE_FIELD_TAG_RX.search(tag_text)):
         return 0
     if not _remote_location_ok(location):
         return 0
@@ -1709,7 +1765,7 @@ def collect_remote_apis():
             print(f"  remote api {url.split('/')[2]}: {type(e).__name__}")
             return None
 
-    for cat in ("marketing", "design", "writing"):                # Remotive
+    for cat in ("customer-support", "marketing", "writing"):      # Remotive
         d = get("https://remotive.com/api/remote-jobs", category=cat, limit=100)
         for x in (d or {}).get("jobs", []):
             jobs_by_src["remotive.com"] += _add_remote(
@@ -1856,7 +1912,7 @@ def collect_eures(budget_s=EURES_BUDGET_S):
                 # Belt and braces: whatever the API decides a keyword means, only
                 # keep what is actually this field. Same test the rest of the
                 # pipeline uses, so EURES cannot flood the listing with trades.
-                if not is_marketing(title):
+                if not is_target(title):
                     skipped += 1
                     continue
                 url = _first(rec, "url", "applyUrl", "applicationUrl", "sourceUrl",
@@ -2327,10 +2383,27 @@ VOICE — personal and confident, like a real person writing to a real person:
   hiring manager over coffee. Name the company and say something specific about
   what THEY do or ask for (from the posting) and why it appeals to him. No
   generic praise ("exciting opportunity", "dynamic team", "I am excited to apply").
-- Open with a concrete strength of his that this job needs (a real result from
-  the CV, e.g. the 4.57% CTR and 53 clicks Google Ads test, the #3 / #4 Google
-  rankings, the ~600-page site build), not with enthusiasm.
-- Sound like someone who already does this work and wants to do more of it.
+- Open with the real experience from the CV that THIS job needs, not with
+  enthusiasm. Pick by the kind of job:
+  * warehouse, logistics, packing, production line: Packaging Operator at Katoen
+    Natie (2025), hitting daily targets in a team;
+  * hospitality, hotel, restaurant, reception, retail, events, any people-facing
+    job: three years teaching tango classes and running the studio from opening to
+    closing, every task big or small;
+  * customer service, call centre, helpdesk, support: fluent English and native
+    Turkish, client communication from his web and marketing work, calm with
+    people (the studio), and quick with computers and new software;
+  * admin, office, data entry, back office: fast and careful on a computer, years
+    of web work, reporting in Search Console / GA4, AI tools;
+  * delivery or driving: B licence and his own car, lives in Zwijndrecht;
+  * marketing / SEO / web jobs: a real result (the 4.57% CTR and 53 clicks Google
+    Ads test, the #3 / #4 Google rankings, the ~600-page site build).
+  For a job outside marketing do NOT fill the letter with SEO results: at most
+  one short line that he is good with computers, if the job uses them.
+- Sound like someone reliable who can start the work and do it well. For a
+  general job keep it plain and practical (letter 180-260 words), no jargon.
+- Episto ended in December 2026: write about it in the PAST tense, never "I work
+  at Episto". His freelance work (baverok.com) is ongoing.
 - NEVER undersell him. Do not write "still developing", "eager to learn X",
   "limited experience", "I have not yet", "I know the basics", "although I
   lack", or any apology, hedge or admission of a gap. If the posting asks for
@@ -2350,8 +2423,12 @@ commuting, hours, start date, mobility). Never invent others:
   for on-site / hybrid work or travel, say so in one natural sentence in the
   letter and in the email (e.g. "I have my own car, so the daily trip to your
   Brussels office is no problem").
-- Do not mention the car or his home town when the job is fully remote or the
-  posting says nothing about location.
+- For any on-site job (warehouse, shop, hotel, office...), say in one natural
+  sentence that he lives in Zwijndrecht near Antwerp and has his own car, so
+  getting there, including early or late shifts, is no problem.
+- Do not mention the car or his home town when the job is fully remote.
+- Never claim things the CV does not say: no forklift certificate, no French,
+  no security badge, no start date, no availability for shifts unless asked.
 
 END the letter with a confident, specific closing: what he would do in the first
 weeks, and a request to talk. No "I hope", no "I would be grateful".
@@ -2479,24 +2556,28 @@ def tailor_cv(job_text, info, lang):
         "skills": master["skills"],
     }
     language = "ENGLISH" if lang == "en" else "DUTCH (natural, correct Nederlands)"
-    prompt = f"""You tailor a real CV to one job posting. The candidate is a junior
-digital marketer (SEO, GEO/AI search, Google Ads, WordPress/WooCommerce, AI tools,
-Python automation). Write in {language}. NEVER invent anything: every fact, number,
-tool, employer and result must already be in the CV below.
+    prompt = f"""You tailor a real CV to one job posting. The candidate now applies to ANY job
+in Belgium that needs no specialist qualification (warehouse, production line, hospitality,
+retail, reception, customer service, admin, delivery...) as well as his old field, digital
+marketing (SEO, GEO/AI search, Google Ads, WordPress/WooCommerce, AI tools). His other real
+experience: Packaging Operator at Katoen Natie (logistics, 2025), three years as a tango
+instructor who ran the studio, fluent English, native Turkish, a B licence and his own car.
+Write in {language}. NEVER invent anything: every fact, number, tool, employer and result
+must already be in the CV below.
 
 Reply ONLY with JSON:
 {{
   "headline": "one line, max 85 characters, 3-4 key phrases separated by ' · ', the candidate's real strengths that this job asks for first",
   "summary": "the CV summary rewritten for THIS job, 70-100 words, first person, opening with what the job needs most; only facts from the CV; keep **bold** on the key words (customer, the job's main field, employer names)",
-  "focus": ["4-6 short phrases (max 3 words each): the posting's own key requirements this CV was tuned for, e.g. B2B software, AI search, Canva/Figma"],
+  "focus": ["4-6 short phrases (max 3 words each): the posting's own key requirements this CV was tuned for, e.g. order picking, English customer service, B2B software"],
   "experience": [ {{"id": "episto", "bullets": [{{"id": "epi-1"}}, {{"id": "epi-3", "text": "optional light rewording"}}]}} ],
   "projects": [ {{"id": "pupsmart", "bullets": [{{"id": "pup-1"}}]}} ],
-  "skills": [ {{"label": "SEO & marketing", "items": ["items from the CV", "most relevant first"]}} ]
+  "skills": [ {{"label": "People", "items": ["items from the CV", "most relevant first"]}} ]
 }}
 
 FIRST read the posting and note its 6-10 key requirements and keywords: the field and audience
 (e.g. B2B SaaS, e-commerce, local businesses), the tasks (e.g. SEO/GEO articles, LinkedIn posts,
-carousels, ad campaigns), the tools (Canva, Figma, Semrush ...) and the traits it wants. The CV
+carousels, ad campaigns, picking orders, serving guests), the tools and the traits it wants. The CV
 must VISIBLY answer every one of them the candidate truly covers, in the posting's own words:
 - the headline names the role's field and the 3 strongest matching skills;
 - the summary starts with what this employer needs and says how the candidate delivers it, naming
@@ -2520,9 +2601,10 @@ delete the rest, it just puts them after the ones you listed.
 Truthful bridges you MAY use: the "PDKS" ranking is SEO for a B2B software product (access-control
 software), so call it B2B software, never "SaaS"; the freelance construction client, the agency client
 sites and the ŞOK Market / Aras Kargo platforms are B2B client work; the Google Ads test is paid
-search; the free site check is lead generation; kxp.be was written in English, Dutch and French;
-Canva is a tool he uses. NEVER claim a tool or skill that is not in the CV (e.g. Webflow, Figma
-unless the Design line is shown, HubSpot, Photoshop): leave it out instead of pretending.
+search; kxp.be was written in English, Dutch and French; the Katoen Natie job was logistics and
+packaging work in a team with daily targets; the tango studio was teaching and running a small
+business with customers every day. NEVER claim a tool or skill that is not in the CV (e.g.
+Webflow, Figma, Canva, HubSpot, Photoshop, a forklift certificate, French): leave it out instead.
 
 Rules:
 - experience: for each job (episto, freelance, katoen, kxp, vividoctor, tango) list its bullet ids
@@ -2530,26 +2612,35 @@ Rules:
   in a field that matches a past job (healthcare or web: vividoctor; logistics: katoen; people or
   customer-facing: tango) give that job's bullet a rewording that states the link to the posting.
 - Make the CV speak to the job's FIELD, the way a human would rewrite it for that employer:
+  * GENERAL jobs (warehouse, logistics, packing, production line, delivery, hospitality, hotel,
+    restaurant, retail, reception, customer service, call centre, admin, data entry, events):
+    the headline names what this job needs that he really has (e.g. "Logistics Experience ·
+    Fluent English & Turkish · Team Player · Own Car"); the summary is plain and practical:
+    the closest real experience first (Katoen Natie for logistics / production / packing; the
+    tango studio for people-facing, hospitality, retail and reception jobs; languages and client
+    communication for customer service; computer skills for admin), then reliability, teamwork,
+    languages, and that he lives in Zwijndrecht with his own car. Do NOT make the summary about
+    SEO or marketing for these jobs (one short clause that he is good with computers is enough).
+    Reword the katoen or tango bullet to the posting's words (same facts). Put the "People" skills
+    line first in skills.
   * SEO / content / organic growth: lead with the SEO results (the #3 and #4 Google rankings,
     keyword research, technical SEO, schema, GEO), the SEO tools, and the SEO projects.
   * Google Ads / SEA / paid: lead with the 4.57% CTR test and the Google Ads Search skill.
-  * Graphic / visual / brand / logo / design / creative: show the optional "Design" skills line
-    first in skills, add ONE short clause to the summary that he also designs logos and brand
-    and social graphics in Figma and Canva (only this; invent no clients or projects), and pick the
-    bullets that show visual building (landing pages, site builds, the ~600-page layout).
+  * Graphic / visual / brand / creative: pick the bullets that show visual building (landing
+    pages, site builds, the ~600-page layout) and the AI image and video tools; claim no design
+    software that is not in the CV.
   * AI / automation: lead with the AI agent panel and AI video pipeline projects, Claude Code,
     the AI skills; for web / WordPress / e-commerce: the site builds, WooCommerce and landing pages.
   * Sales / account / lead generation: lead with the freelance wins, discovery meetings and proposals.
-  Skills the job does not ask for simply come later in their line (never removed); the Design line
-  stays hidden unless the job asks for graphic or visual work.
+  Skills the job does not ask for simply come later in their line (never removed).
 - A bullet may be reworded ("text") ONLY to use the posting's own vocabulary for something the
   candidate really did (e.g. Google Ads <-> SEA, webshop <-> e-commerce). Keep every number,
   name, tool and markdown link ([text](url)) and the **bold** marks exactly. When unsure, give only the id.
 - projects: list ALL the projects ordered by relevance to the job, the ones that prove what this
   job asks for first (each project has one line; give its id and bullet id).
-- skills: the three normal labels (plus "Design" when the job asks for graphic work), items
-  reordered with the job's keywords first; never add an item that is not in the CV, never drop one.
-  A label marked "optional": true is hidden by default.
+- skills: all six labels (Marketing & SEO, Content, Technical, AI, Analytics, People), the
+  labels most relevant to the job first and items reordered with the job's keywords first;
+  never add an item that is not in the CV, never drop one.
 - The candidate speaks Dutch at B1/A2+; never claim more.
 
 THE JOB ({info.get('title', '')} at {info.get('company', '')}):
@@ -2775,7 +2866,7 @@ def write_letter(job_id, url, job_text, apply_email, cv_text, info=None, browser
         "email_body": docs.get("email_body", ""),
         "cover_letter": docs.get("cover_letter", ""),
         "cv_highlights": docs.get("cv_highlights", ""),
-        "fmt": 7,   # 7 = human-voice letter (no AI tells, relevant past role named) + tailored CV when made
+        "fmt": 8,   # 8 = general-job letters, Episto in the past tense (7: human voice, past role named)
     })
     if browser is not None and not has_tailored_cv(job_id):
         add_tailored_cv(job_id, job_text, info, lang, browser)
@@ -2797,7 +2888,8 @@ def has_letter(job_id):
     try:
         d = json.load(open(p, encoding="utf-8"))
         # hand_written: a letter written by hand for one job; never regenerated
-        return bool(d.get("cover_letter")) and (d.get("fmt", 0) >= 7 or bool(d.get("hand_written")))
+        # fmt 8: letters before it say "I work at Episto"; he left in December 2026
+        return bool(d.get("cover_letter")) and (d.get("fmt", 0) >= 8 or bool(d.get("hand_written")))
     except (FileNotFoundError, json.JSONDecodeError):
         return False
 
@@ -2826,27 +2918,34 @@ def _sync_letter_email(job_id, apply_email):
 # apply to, so the model stops stretching ("web dev → can operate machines").
 # Grounded strictly in cv.md.
 CANDIDATE_PROFILE = """WHO THE CANDIDATE IS:
-- GOAL FIELD: digital marketing / SEO & GEO / content / WordPress & web / web
-  design, and junior AI-strategy / AI-marketing / AI-automation roles (daily LLM
-  use, prompt engineering, MCP integrations in WordPress and SEO tools, Python
-  automation, no-code AI tools). Real experience: Junior Digital Marketer at Episto now (on-page SEO,
-  keyword research, SEO content, day-to-day CMS content management,
-  WordPress/Elementor client sites and Shopify webshops (store design, product
-  catalogue upkeep, blog content), Semrush, Ahrefs, Google Analytics,
-  Search Console); ~2 years before that as Web & SEO
-  Specialist at Knowledge Experts (client websites in WordPress, SharePoint
-  digital-workplace projects, SEO analysis and reporting, JSON-LD schema and
-  technical SEO/GEO audits on mirook.com); and an earlier year as a front-end
-  developer (AngularJS/JavaScript). Also writes Python automation and has an
-  Android app published on Google Play.
+- WHAT HE WANTS NOW: ANY job in Belgium that needs NO specialist qualification
+  and can be done in ENGLISH, with little or no Dutch. Lives in Zwijndrecht
+  (Antwerp), has a B driving licence and his own car.
+- GOAL FIELD (all equally welcome): warehouse / logistics / order picking /
+  packing / unskilled production or line work; delivery or courier work with a
+  B licence; customer service or support in English (or Turkish), call or
+  contact centre, helpdesk; reception / front desk; hotel, hospitality,
+  restaurant, kitchen help, barista, catering; retail, shop, sales assistant,
+  cashier; admin, office support, data entry, back office; airport, event and
+  hosting jobs; any "English speaking" job; and his old field: digital
+  marketing, SEO, content, web / WordPress, e-commerce, AI tools.
+- Real experience: Packaging Operator at Katoen Natie (logistics, 04-11/2025:
+  daily targets in a fast-paced team); Tango Instructor in
+  Türkiye 2015-2018 (taught classes and ran the studio from opening to closing,
+  dealing with customers every day); Junior Digital Marketer at Episto (remote,
+  03-12/2026, ended: SEO, content, WordPress); freelance digital marketing
+  (baverok.com, since 09/2026); ~2 years as Web & SEO Specialist at Knowledge
+  Experts (client websites, reporting); a year as a front-end developer. Very
+  comfortable with computers, office software and AI tools.
 - Coursework in Applied Computer Science (no completed degree).
 - Languages: English (fluent), Turkish (native), Dutch writing B1 / speaking A2+
-  (taking classes, improving), no French.
+  (taking classes, improving), NO French.
 
-EXPERIENCE RULE (important): count roughly 2-3 years of relevant web/SEO/
-marketing experience. Jobs asking for UP TO ~3 years are fine. Jobs asking 4-5
-years are a reach (pass, score lower). Jobs that clearly require 5+ years, or a
-proven track record of leading a team, → FAIL.
+EXPERIENCE RULE (important): for general jobs, "no experience needed" or "some
+experience is a plus" is a normal PASS. A job asking 1-3 years of the SAME kind
+of work (e.g. 2 years in hospitality) is a stretch: PASS with "exp_stretch":
+true. Jobs that clearly require 5+ years, or a proven track record of leading a
+team, → FAIL. In his old field he counts ~3 years.
 
 "APPLY ANYWAY" RULE: some postings say outright that you should apply even if
 you do not meet every requirement ("you don't need to tick every box", "even if
@@ -2856,19 +2955,30 @@ years-of-experience lines as PREFERENCES, not walls: PASS it as a stretch and
 score it lower, rather than failing it. A hard licence, a required second
 language, or genuine team leadership still fail.
 
-LANGUAGE RULE: the candidate works in English; Dutch is B1 in writing and A2+ in
-speaking. PASS jobs that are in English, accept English, or need Dutch up to B1 /
-conversational / "goede kennis" or Dutch "as a plus". Jobs needing FLUENT/native
-Dutch are a stretch, not a fail. FAIL only jobs that require any French.
+LANGUAGE RULE (he wants jobs with NO or LITTLE Dutch): the candidate works in
+English; Dutch is B1 in writing and A2+ in speaking. PASS normally: the job is
+in English, asks for English, accepts English, or wants only basic Dutch /
+Dutch "as a plus" / "willing to learn". A job that wants Dutch at a WORKING
+level ("goede kennis", "je spreekt Nederlands", B1-B2) is a stretch: PASS with
+"dutch_stretch": true. FLUENT or native Dutch ("vlot", "vloeiend", "uitstekend",
+"perfect", "moedertaal", C1+) → FAIL. FRENCH at any level → FAIL. Another
+required language he lacks (German, Spanish...) → FAIL; Turkish is a plus.
 
 WHAT THE CANDIDATE CANNOT DO (must FAIL):
-- Skilled trades / production / machine operation / metalwork / construction.
-- Roles needing a licence/certificate (forklift, C/CE, nursing, medical/lab,
-  pilot, professional finance/engineering cert).
+- Skilled trades: electrician, welder, mechanic, CNC / machine setter,
+  metalwork, construction trades, maintenance technician. (UNSKILLED production,
+  packing, assembly-line, picking and warehouse work with on-the-job training
+  is FINE — he did packaging at Katoen Natie.)
+- Roles needing a licence/certificate he lacks: forklift / reachtruck
+  certificate REQUIRED, C/CE, nursing, medical/lab, pilot, security (badge),
+  professional finance/engineering cert. A B licence and own car he HAS.
 - Roles that require a completed bachelor or master degree (ANY field — the
   candidate has NO degree) unless the posting explicitly accepts "or equivalent
   by experience" or lists the degree only as a plus. A stated required diploma
   (e.g. "STUDIEVEREISTEN: Master: Marketing") disqualifies.
+- Specialist professions: a job that needs a specific qualification or trained
+  specialty (accountant, engineer, developer beyond junior, lawyer, teacher,
+  nurse, chef / cook with culinary training required, hairdresser, etc.).
 - Specialised senior backgrounds (finance/tax/KYC, R&D, medical, aviation).
 - Senior / Lead / Director / Head leadership roles (a plain "<function> Manager"
   in marketing/SEO/content is NOT auto-excluded), or anything needing 5+ years."""
@@ -2985,20 +3095,24 @@ def title_prescreen(titles, undecided=None):
         prompt = f"""Belgian job titles. Decide which are worth a full check for this candidate.
 CANDIDATE: {CANDIDATE_ONELINE}
 
-KEEP a title if it could plausibly be an accessible junior/entry/office/admin/
-customer-service/marketing/SEO/content/web/sales-support/warehouse/logistics role,
-or a junior AI strategy / AI marketing / AI automation / prompt-engineering role
-(e.g. "Jr AI Strategist"). Do NOT drop those for sounding technical — only true
-ML/data-science/software ENGINEER titles are out.
-DROP only titles that are clearly: a skilled trade or production/machine operator;
-a TRUE leadership role (Senior, Sr., Lead, Team Lead, Head of, Director, VP, Chief,
-Principal); or a licensed/degree profession (engineer, doctor, nurse, lawyer,
-licensed accountant). IMPORTANT: do NOT drop a "<function> Manager / Specialist /
-Coordinator" title in marketing / SEO / content / social / digital / web /
-e-commerce / campaign / brand / community / account — e.g. "SEO Manager",
-"Marketing Manager", "Content Manager", "Social Media Manager" are usually
-individual-contributor or first-line roles and MUST be kept for a full check.
-Do NOT drop a title just because it might want a bachelor. When unsure, KEEP.
+KEEP a title if it could plausibly be a job anyone can learn without a specialist
+qualification: warehouse, logistics, order picker, packer, unskilled production /
+line / assembly work, delivery or courier (B licence), customer service or support,
+call / contact centre, helpdesk, reception, hotel, hospitality, restaurant, kitchen
+help, barista, bar, catering, retail, shop, cashier, sales assistant, admin, office,
+data entry, back office, airport, event, host / hostess, "allround" or
+"polyvalent" helper, any title that says English / international / Turkish — and
+his old field: marketing, SEO, content, web, e-commerce, junior AI roles (a
+"<function> Manager" in marketing / SEO / content is usually a first-line role:
+keep it).
+DROP titles that are clearly: a skilled trade (electrician, welder, mechanic, CNC,
+plumber, carpenter, mason, maintenance technician, machine setter); a licensed or
+degree profession (engineer, developer beyond junior, doctor, nurse, pharmacist,
+lawyer, accountant, teacher, psychologist, physiotherapist); a TRUE leadership role
+(Senior, Sr., Lead, Team Lead, Head of, Director, VP, Chief, Principal); a C/CE
+truck or forklift-certificate job; or a title written in FRENCH or asking for
+French / bilingual NL-FR (he has no French). Do NOT drop a title for being in
+Dutch: many Dutch-titled jobs need little Dutch. When unsure, KEEP.
 
 Reply ONLY as JSON: {{"keep": [the numbers to keep]}}.
 TITLES:
@@ -3055,16 +3169,19 @@ Dutch/French, so recognise the wording):
 - FRENCH required at ANY level → FAIL. Trigger words: "Frans", "français",
   "goede/basis kennis Frans", "bonne connaissance du français", "tweetalig
   NL/FR", "NL/FR", "FR/NL", "Nederlands én Frans". (Candidate has NO French.)
-- English / accepts English / Dutch up to B1: "basis Nederlands", "goede kennis
-  Nederlands", conversational Dutch, or Dutch "een pluspunt" → language is fine,
-  NOT a stretch (the candidate has B1 Dutch).
-- FLUENT Dutch required but NO French and the job otherwise fits → do NOT fail;
-  PASS as a STRETCH with "dutch_stretch": true and match_score ≤ 35. Trigger
-  words for fluent Dutch: "vlot Nederlands", "vloeiend Nederlands", "zeer goed
-  Nederlands", "uitstekend Nederlands", "moedertaal Nederlands",
-  "Nederlandstalig", "perfect Nederlands".
-- IMPORTANT: a job that needs BOTH fluent Dutch AND French (e.g. "Vlot Nederlands,
-  goede kennis Frans en Engels") requires French → FAIL, not a stretch.
+- The candidate wants jobs with NO or LITTLE Dutch. English job / "English
+  required" / accepts English / Dutch not asked / "basis Nederlands" / Dutch
+  "een pluspunt" or "bereid om te leren" → language is fine, NOT a stretch.
+- Dutch at a WORKING level ("goede kennis Nederlands", "je spreekt Nederlands",
+  "Nederlands B1/B2", "communicatief in het Nederlands") and NO French → PASS as
+  a STRETCH with "dutch_stretch": true and match_score ≤ 35.
+- A posting written only in Dutch with no language section: Dutch is the
+  working language there → treat it as a working-level ask (dutch_stretch,
+  score ≤ 35) unless the posting says otherwise.
+- FLUENT or native Dutch required → FAIL. Trigger words: "vlot Nederlands",
+  "vloeiend Nederlands", "zeer goed Nederlands", "uitstekend Nederlands",
+  "moedertaal Nederlands", "Nederlandstalig", "perfect Nederlands", "C1", "C2".
+- IMPORTANT: a job that needs French at any level → FAIL, even next to English.
 
 INTERNSHIP: if this posting is an internship / stage / stagiair(e) / traineeship,
 set "internship": true and be LENIENT — an intern learns on the job, so do NOT
@@ -3087,11 +3204,11 @@ internship convention — see next.) A professional internship is NOT the same a
 FAIL the job if ANY of these is true (hard walls — no exceptions, but the
 INTERNSHIP leniency above overrides the experience/degree/skill walls):
 - FRENCH required at any level (see LANGUAGE above).
-- EXPERIENCE: only a clear 5+ years requirement is a hard FAIL. Up to ~2 years →
-  normal PASS (score lower). A MID ask of ~2-4 years that is NOT senior → do NOT
-  fail; PASS as a STRETCH with "exp_stretch": true and match_score ≤ 40 (the
-  candidate has ~4 months but may still apply). (Seniority titles are handled by
-  the SENIORITY wall below — those still FAIL.)
+- EXPERIENCE: only a clear 5+ years requirement is a hard FAIL. "No experience
+  needed" / "experience is a plus" → normal PASS. An ask of ~1-4 years of the SAME
+  kind of work he has not done (e.g. 2 years as a receptionist) that is NOT senior →
+  do NOT fail; PASS as a STRETCH with "exp_stretch": true and match_score ≤ 40.
+  (Seniority titles are handled by the SENIORITY wall below — those still FAIL.)
 - DESIGN SOFTWARE / GRAPHIC DESIGN the CV lacks: FAIL only when the posting
   EXPLICITLY REQUIRES graphic-design competency or professional design software the
   candidate does not have — it names Adobe Illustrator / InDesign / Photoshop /
@@ -3113,11 +3230,18 @@ INTERNSHIP leniency above overrides the experience/degree/skill walls):
   a hard fail (the candidate has real web/WordPress work at mirook.com). Basic
   HTML/CSS "familiarity or interest" is fine too — it is NOT a developer wall.
   Treat such a web-design role as a PASS (exp_stretch if it asks for ~2+ years).
-- SKILLED TRADE / PRODUCTION / MANUAL role: machine/production/CNC operator,
-  metalwork, welding, grinding, assembly, manufacturing, chocolatier, print/line
-  operator, construction, electrical, mechanical, maintenance technician.
-- LICENCE / CERTIFICATE the CV lacks: forklift/reachtruck, C/CE, nursing,
-  medical/lab, pilot, professional finance/engineering certification.
+- SKILLED TRADE: CNC / machine setter, metalwork, welding, grinding, chocolatier,
+  construction trades, electrical, mechanical, maintenance technician, or a
+  production job that demands technical training or trade experience. (UNSKILLED
+  production, packing, line or assembly work, order picking and warehouse work
+  that train you on the job are FINE: PASS them.)
+- LICENCE / CERTIFICATE the CV lacks: a REQUIRED forklift/reachtruck certificate,
+  C/CE, nursing, medical/lab, pilot, security badge, professional finance/
+  engineering certification. (He has a B licence and his own car: van/courier
+  delivery on B is fine.)
+- SPECIALIST profession: the job needs a trained specialty the CV does not show
+  (accountant, engineer, developer beyond junior, lawyer, teacher, nurse, trained
+  chef / cook, hairdresser, beautician, butcher, etc.).
 - REQUIRED DEGREE the candidate lacks: the candidate has NO completed degree
   (only some coursework). So FAIL if the posting HARD-REQUIRES a completed
   bachelor OR master (ANY field, including marketing/communication/business) and
@@ -3148,18 +3272,21 @@ or the degree is "a plus" / "preferred", or no specific completed diploma is
 actually required. A firm "Master/Bachelor in X required" with no experience
 alternative must FAIL, even for a marketing role.
 
-Otherwise PASS — the candidate may apply even if it's a stretch. Especially KEEP
-anything in or near the GOAL FIELD: digital marketing, SEO/SEA, content,
-copywriting, social media, WordPress / web / web design, front-end, e-commerce,
-online marketing, communication, and junior AI strategy / AI marketing / AI
-automation roles that do not demand an engineering or data-science degree. For GOAL-FIELD jobs be inclusive — pass unless a
-hard wall above truly applies (fluent Dutch/French, 2+ years, a skilled
-trade/licence, seniority, or a mandatory bachelor/master with no experience
-alternative). Also PASS accessible roles: customer service, administration /
-office support, reception, data entry, sales / commercial support, general
-warehouse & logistics, and "no experience needed" roles. When unsure about an
-accessible role, PASS with a low score; when a required degree is clearly stated
-with no experience route, FAIL.
+Otherwise PASS — the candidate may apply even if it's a stretch. He needs a job
+NOW, so be inclusive for anything in the GOAL FIELD: warehouse, logistics,
+picking, packing, unskilled production, delivery (B licence), customer service
+and support, call centre, helpdesk, reception, hotel, hospitality, restaurant,
+kitchen help, retail, cashier, admin, office, data entry, airport, events, any
+"no experience needed" role, and his old field (marketing, SEO, content, web,
+e-commerce, junior AI roles). Pass unless a hard wall above truly applies (fluent
+Dutch, French, a skilled trade / licence / specialist profession, seniority,
+5+ years, or a mandatory degree with no experience route). When unsure about
+an accessible role, PASS with a low score.
+
+SCORE (match_score) for a PASS: 75-100 = English works, no specialty, he meets
+every requirement; 50-74 = can apply, small gaps; 30-49 = a reach. A
+dutch_stretch job is capped at 35, an exp_stretch job at 40. Do NOT lower a
+score for the job being outside his old marketing field.
 
 STEP 2 — For a PASS, summarise honestly (why_good answers "why would THIS job suit
 him", so it is driven by the posting's duties and requirements, not by a tour of
@@ -3175,12 +3302,12 @@ Reply ONLY with JSON:
   "title": "the job title",
   "company": "the company name or 'Unknown'",
   "location": "city or 'Unknown'",
-  "match_score": 0-100 — 75-100 = clearly qualified; 50-74 = can apply, minor gaps; 30-49 = a reach; a dutch_stretch or exp_stretch job is capped at 40,
-  "dutch_stretch": true or false — true ONLY when the job would fit but requires Dutch above A2 (and no French); false otherwise,
+  "match_score": 0-100 — see SCORE above; a dutch_stretch job is capped at 35, an exp_stretch job at 40,
+  "dutch_stretch": true or false — true ONLY when the job would fit but wants Dutch at a working level (not fluent, and no French); false otherwise,
   "exp_stretch": true or false — true when the main gap is a ~2-4 year experience ask (not senior, not 5+) the junior candidate could still apply to; false otherwise,
   "internship": true or false — true if this is an internship / stage / traineeship,
   "details": "if pass: 4-6 short bullets (one newline-separated string): role, main tasks, contract type, schedule, language, pay if stated (or ''). If fail: '' — do not summarise a job you are rejecting",
-  "why_good": "if pass: 3-5 short bullets (one newline-separated string) on why it fits. Each bullet starts from something THIS posting actually asks for or does, then names the matching real CV evidence (e.g. 'Asks for CMS/community content -> runs WordPress and Shopify content at Episto'). NEVER list a CV strength the posting does not use: if the job has no SEO, analytics, web or tools in it, do not mention them, and say plainly when the role is a different kind of work than the candidate's background (and what the real overlap is, even if thin). Grounded ONLY in the real CV; for a dutch_stretch job also state plainly that it needs stronger Dutch than A2; for an exp_stretch job state plainly it asks for more years than the candidate has but is still worth a shot. If fail: ''",
+  "why_good": "if pass: 3-5 short bullets (one newline-separated string) on why it fits. Each bullet starts from something THIS posting actually asks for or does, then names the matching real CV evidence (e.g. 'Packing to daily targets in a team -> packaging operator at Katoen Natie', 'English-speaking guests -> fluent English, taught tango classes and ran a studio'). NEVER list a CV strength the posting does not use: if the job has no SEO, analytics, web or tools in it, do not mention them, and say plainly when the role is a different kind of work than the candidate's background (and what the real overlap is, even if thin). Grounded ONLY in the real CV; for a dutch_stretch job also state plainly that it needs stronger Dutch than A2; for an exp_stretch job state plainly it asks for more years than the candidate has but is still worth a shot. If fail: ''",
   "why_bad": "if fail: ONE or TWO short bullets (one newline-separated string, at most 15 words each) naming the main requirement the candidate is MISSING for this job. If pass: ''"
 }}
 
@@ -3399,13 +3526,44 @@ def main():
         if again:
             print(f"  linkedin: putting {len(again)} unread posting(s) back through the read")
         jobs["li_unread_requeue_v1"] = sorted(again)
+    # Dec 2026: the target changed from marketing to ANY job without a specialty
+    # that works in English. Recent jobs turned down for being "outside his
+    # field" (warehouse, production, hospitality, customer service...) get read
+    # again under the new rules. French / degree / senior / licence rejections
+    # stay rejected: those walls did not move.
+    if not jobs.get("general_requeue_v1"):
+        _verd = jobs.get("verdicts") or {}
+        off_rx = re.compile(r"outside|field|not a digital|not .{0,20}marketing|unrelated|"
+                            r"manual|production|warehouse|operator|trade|physical|"
+                            r"logistic|hospitality|retail|packag|assembl", re.I)
+        hard_rx = re.compile(r"french|frans|fran[cç]ais|degree|bachelor|master|senior|"
+                             r"5\+|five|lead|director|licen|certif|not a vacancy|"
+                             r"student|convention", re.I)
+        listed = {x["id"] for x in jobs.get("listing", [])}
+        again = {i for i, v in _verd.items()
+                 if v[0] == "n" and len(v) > 3 and str(v[3]) >= "2026-11-05"
+                 and i in listed and off_rx.search(str(v[2]))
+                 and not hard_rx.search(str(v[2]))}
+        again |= {x["id"] for x in jobs.get("rejected", [])
+                  if x["id"] in listed and str(x.get("found_at", "")) >= "2026-11-05"
+                  and off_rx.search(f"{x.get('reason', '')} {x.get('why_bad', '')}")
+                  and not hard_rx.search(f"{x.get('reason', '')} {x.get('why_bad', '')}")}
+        if again:
+            jobs["rejected"] = [x for x in jobs.get("rejected", []) if x["id"] not in again]
+            for _i in again:
+                _verd.pop(_i, None)
+            seen -= again
+            print(f"  new focus: re-reading {len(again)} recent job(s) turned down as "
+                  f"'outside his field' (warehouse, hospitality, production...)")
+        jobs["general_requeue_v1"] = sorted(again)
     screen = load_json(SCREEN_FILE, {"title_no": [], "shortlist": []})
     title_no = set(screen.get("title_no", []))     # dropped at the cheap title stage
     shortlist = set(screen.get("shortlist", []))   # passed title stage, await full eval
     # The CRM re-queue above cleared these from `seen`; they also have to go back
     # into the shortlist, because that is what the full-read queue is drawn from.
     for _flag in ("crm_requeue_v1", "ready_cap_recover_v1",
-                  "new_cv_exp_requeue_v1", "ai_requeue_v1", "li_unread_requeue_v1"):
+                  "new_cv_exp_requeue_v1", "ai_requeue_v1", "li_unread_requeue_v1",
+                  "general_requeue_v1"):
         _again = jobs.get(_flag)
         if isinstance(_again, list) and _again:
             shortlist |= set(_again)
@@ -3664,8 +3822,8 @@ def main():
             cand = [j for j in jobs["listing"]
                     if j["id"] not in seen and j["id"] not in title_no
                     and j["id"] not in shortlist]
-            # Screen target-field titles first, then newest.
-            cand.sort(key=lambda j: (title_priority(j["title"]), -int(j["id"])))
+            # Screen target titles first, nearest to Zwijndrecht first, then newest.
+            cand.sort(key=lambda j: (title_priority(j["title"]), job_km(j), -int(j["id"])))
             cand = cand[:TITLE_SCREEN_CAP]
             if cand:
                 print(f"Title pre-screening {len(cand)} titles...")
@@ -3711,7 +3869,8 @@ def main():
                 shortlist -= set(away)
                 print(f"  skipped {len(away)} posting(s) outside Belgium "
                       f"with no remote option")
-            ready_ids.sort(key=lambda i: (title_priority(by_id[i]["title"]), -int(i)))
+            ready_ids.sort(key=lambda i: (title_priority(by_id[i]["title"]), job_km(by_id[i]),
+                                          -int(i)))
             new_links = [(by_id[i]["url"], i) for i in ready_ids][:MAX_NEW_PER_RUN]
             print(f"{len(all_links)} collected, {len(jobs['listing'])} in listing, "
                   f"{len(shortlist)} shortlisted, {len(title_no)} title-dropped, "
