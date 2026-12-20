@@ -284,6 +284,9 @@ HEADERS = {
 READY_CAP = 1500                  # every match fits; 600 was silently deleting 229
 REVET_MAX_PRIORITY = float(os.environ.get("REVET_MAX_PRIORITY", "2.5"))  # 0 = SEO/SEA ... 3 = unrelated
 MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_PER_RUN", "700"))  # progress is checkpointed, so a long run is safe
+# Of those, how many to read in the early pass over the already-collected
+# listing, before the closed-sweep and the multi-hour collection phase.
+EARLY_SCREEN_READS = int(os.environ.get("EARLY_SCREEN_READS", "300"))
 # Shortest posting text worth asking the AI about. Below this there is no
 # description to read, only a heading, and the model invents the rest.
 MIN_JOB_TEXT = 300
@@ -3594,10 +3597,10 @@ def main():
 
     ckpt_last = [0.0]
 
-    def checkpoint():
+    def checkpoint(force=False):
         """Persist current progress and push it, so a long run that dies partway
         (or is stopped) keeps everything screened so far. Best-effort: never let a
-        git hiccup crash the scan."""
+        git hiccup crash the scan. force=True pushes even inside the throttle."""
         # Refresh the timestamp on every checkpoint so the app shows the scan is
         # live and working, not frozen at the last full-run's time.
         jobs["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -3607,7 +3610,7 @@ def main():
         # Files are saved every time, but a git commit only every few minutes:
         # a run made ~100 commits of a 4 MB file, which is most of why .git is
         # over half a GB. A crash now loses at most CHECKPOINT_MIN_SECONDS of work.
-        if time.time() - ckpt_last[0] < CHECKPOINT_MIN_SECONDS:
+        if not force and time.time() - ckpt_last[0] < CHECKPOINT_MIN_SECONDS:
             return
         ckpt_last[0] = time.time()
         try:
@@ -3646,6 +3649,72 @@ def main():
         except Exception as e:
             print(f"  (checkpoint push skipped: {e})")
 
+    def screen_pass(browser, limit):
+        """Title pre-screen the unscreened listing, then fully read up to `limit`
+        shortlisted jobs, English/general titles nearest home first. Returns
+        the number of new matches."""
+        nonlocal title_no, shortlist
+        by_id = {j["id"]: j for j in jobs.get("listing", [])}
+        # Cheap title pre-screen: shortlist plausible titles, drop clear
+        # non-fits — WITHOUT rendering — so the expensive render+full-eval is
+        # spent only on jobs worth it. This is what makes wide coverage cheap.
+        cand = [j for j in by_id.values()
+                if j["id"] not in seen and j["id"] not in title_no
+                and j["id"] not in shortlist]
+        # Screen target titles first, nearest to Zwijndrecht first, then newest.
+        cand.sort(key=lambda j: (title_priority(j["title"]), job_km(j), -int(j["id"])))
+        cand = cand[:TITLE_SCREEN_CAP]
+        if cand:
+            print(f"Title pre-screening {len(cand)} titles...")
+            undecided = set()
+            kept = title_prescreen([c["title"] for c in cand], undecided)
+            for i, c in enumerate(cand):
+                if i in undecided:
+                    continue          # not judged: leave it for the next run
+                (shortlist if i in kept else title_no).add(c["id"])
+                if i not in kept:
+                    record_verdict(jobs, c["id"], VERDICT_TITLE, 0,
+                                   "the title alone rules it out for this profile "
+                                   "(senior/leadership, or a different trade)")
+            print(f"  shortlisted {len(kept)}, dropped "
+                  f"{len(cand) - len(kept) - len(undecided)} at title stage"
+                  + (f", {len(undecided)} left unscreened" if undecided else ""))
+        if limit <= 0:
+            return 0
+
+        # Full render + AI evaluation, drawn from the shortlist only.
+        ready_ids = [i for i in shortlist if i in by_id and i not in seen]
+        # A posting too old to still be open is not worth a read, and must
+        # never reach Ready — the feed is for jobs you can apply to today.
+        newest_li = newest_linkedin_id(jobs)
+        stale = {i for i in ready_ids if li_age_days(i, newest_li) > LI_MAX_AGE_DAYS}
+        if stale:
+            ready_ids = [i for i in ready_ids if i not in stale]
+            title_no |= stale          # don't re-queue them next run
+            shortlist -= stale
+            print(f"  skipped {len(stale)} LinkedIn posting(s) older than "
+                  f"{LI_MAX_AGE_DAYS} days (almost certainly closed)")
+        # Abroad and not advertised as remote: don't spend a read on it. The
+        # listing already carries the location, so this costs nothing.
+        away = {i for i in ready_ids
+                if is_far_away(by_id[i].get("title"), by_id[i].get("company"),
+                               by_id[i].get("location"))
+                and not REMOTE_RX.search(by_id[i].get("location") or "")}
+        if away:
+            ready_ids = [i for i in ready_ids if i not in away]
+            title_no |= away
+            shortlist -= away
+            print(f"  skipped {len(away)} posting(s) outside Belgium "
+                  f"with no remote option")
+        ready_ids.sort(key=lambda i: (title_priority(by_id[i]["title"]), job_km(by_id[i]),
+                                      -int(i)))
+        new_links = [(by_id[i]["url"], i) for i in ready_ids][:limit]
+        print(f"{len(by_id)} in listing, {len(shortlist)} shortlisted, "
+              f"{len(title_no)} title-dropped, {len(new_links)} queued for full screening")
+        n = _process_jobs(browser, new_links, seen, jobs, cv_text, checkpoint=checkpoint)
+        shortlist -= seen   # drop the ones we just fully evaluated
+        return n or 0
+
     matched = 0
     with sync_playwright() as pw:
         browser = pw.chromium.launch(args=["--no-sandbox"])
@@ -3658,6 +3727,14 @@ def main():
             # single new job was screened. The rest of the backfill runs at the
             # end, on whatever quota screening leaves.
             backfill_letters(browser, jobs, cv_text, budget=6, checkpoint=checkpoint)
+
+            # EARLY screening pass over the listing we already have (~28k
+            # collected jobs), English/general titles nearest home first, so new
+            # jobs reach the app within the first hour instead of after the
+            # multi-hour closed-sweep and collection phases.
+            early_reads = EARLY_SCREEN_READS
+            matched += screen_pass(browser, early_reads)
+            checkpoint(force=True)
 
             # Then re-check every job in Ready and move the ones that have closed
             # since we saved them into Closed, so Ready only ever offers jobs you
@@ -3817,72 +3894,10 @@ def main():
             # everything else, so the browse list covers all digital-marketing
             # jobs on VDAB, not just a recent window that fillers push them out of.
             jobs["listing"] = trim_listing(list(listing.values()))
-            by_id = {j["id"]: j for j in jobs["listing"]}
             checkpoint()   # save the freshly-collected listing before screening
+            print(f"{len(all_links)} collected, {len(jobs['listing'])} in listing")
 
-            # Cheap title pre-screen: shortlist plausible titles, drop clear
-            # non-fits — WITHOUT rendering — so the expensive render+full-eval is
-            # spent only on jobs worth it. This is what makes wide coverage cheap.
-            cand = [j for j in jobs["listing"]
-                    if j["id"] not in seen and j["id"] not in title_no
-                    and j["id"] not in shortlist]
-            # Screen target titles first, nearest to Zwijndrecht first, then newest.
-            cand.sort(key=lambda j: (title_priority(j["title"]), job_km(j), -int(j["id"])))
-            cand = cand[:TITLE_SCREEN_CAP]
-            if cand:
-                print(f"Title pre-screening {len(cand)} titles...")
-                undecided = set()
-                kept = title_prescreen([c["title"] for c in cand], undecided)
-                for i, c in enumerate(cand):
-                    if i in undecided:
-                        continue          # not judged: leave it for the next run
-                    (shortlist if i in kept else title_no).add(c["id"])
-                    if i not in kept:
-                        record_verdict(jobs, c["id"], VERDICT_TITLE, 0,
-                                       "the title alone rules it out for this profile "
-                                       "(senior/leadership, or a different trade)")
-                print(f"  shortlisted {len(kept)}, dropped "
-                      f"{len(cand) - len(kept) - len(undecided)} at title stage"
-                      + (f", {len(undecided)} left unscreened" if undecided else ""))
-
-            # Full render + AI evaluation, drawn from the shortlist only —
-            # closest to the target field first, then newest. Sorting by "is it
-            # marketing at all" left ~2000 shortlisted jobs in id order, so an SEO
-            # posting from last month sat behind every newer generic marketing one
-            # and, at a couple of reads per run, was never reached.
-            ready_ids = [i for i in shortlist if i in by_id and i not in seen]
-            # A posting too old to still be open is not worth a read, and must
-            # never reach Ready — the feed is for jobs you can apply to today.
-            newest_li = newest_linkedin_id(jobs)
-            stale = [i for i in ready_ids if li_age_days(i, newest_li) > LI_MAX_AGE_DAYS]
-            if stale:
-                ready_ids = [i for i in ready_ids if i not in set(stale)]
-                title_no |= set(stale)          # don't re-queue them next run
-                shortlist -= set(stale)
-                print(f"  skipped {len(stale)} LinkedIn posting(s) older than "
-                      f"{LI_MAX_AGE_DAYS} days (almost certainly closed)")
-            # Abroad and not advertised as remote: don't spend a read on it. The
-            # listing already carries the location, so this costs nothing.
-            away = [i for i in ready_ids
-                    if is_far_away(by_id[i].get("title"), by_id[i].get("company"),
-                                   by_id[i].get("location"))
-                    and not REMOTE_RX.search(by_id[i].get("location") or "")]
-            if away:
-                ready_ids = [i for i in ready_ids if i not in set(away)]
-                title_no |= set(away)
-                shortlist -= set(away)
-                print(f"  skipped {len(away)} posting(s) outside Belgium "
-                      f"with no remote option")
-            ready_ids.sort(key=lambda i: (title_priority(by_id[i]["title"]), job_km(by_id[i]),
-                                          -int(i)))
-            new_links = [(by_id[i]["url"], i) for i in ready_ids][:MAX_NEW_PER_RUN]
-            print(f"{len(all_links)} collected, {len(jobs['listing'])} in listing, "
-                  f"{len(shortlist)} shortlisted, {len(title_no)} title-dropped, "
-                  f"{len(new_links)} queued for full screening")
-
-            matched = _process_jobs(browser, new_links, seen, jobs, cv_text,
-                                    checkpoint=checkpoint)
-            shortlist -= seen   # drop the ones we just fully evaluated
+            matched += screen_pass(browser, max(0, MAX_NEW_PER_RUN - early_reads))
 
             # Now the rest of the letter backfill, on the quota screening left
             # over. Finding a job the candidate can apply to comes before having
