@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 00:30 UTC",
+ "updated": "2026-12-22 00:56 UTC",
  "jobs": [
   {
    "id": "4495058351",
@@ -1513,6 +1513,27 @@
    "closed_check": "2026-12-21 19:41",
    "closed_check_v": 2,
    "km": null
+  },
+  {
+   "id": "75263950",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75263950/sales-support-order-management-international-projects",
+   "title": "Sales Support & Order Management - International Projects",
+   "company": "MICHAEL PAGE INTERNATIONAL (BELGIUM)",
+   "location": "OUDENAARDE",
+   "match_score": 55,
+   "reason": "The job aligns with the candidate's goal field for administrative and customer support roles, with no specific study requirements and English as a working language.",
+   "apply_email": "",
+   "found_at": "2026-12-15 11:50",
+   "status": "new",
+   "details": "Role: Administrative professional to support the Business Development team.\nMain Tasks: Processing customer orders, monitoring deadlines, customer communication, supporting sales with quotes, preparing documents, invoicing, coordinating internal departments.\nContract Type: Permanent, Full-time, Day work.\nSchedule: As soon as possible start.\nLanguage: Good knowledge of Dutch and English required.\nPay: Competitive salary package with attractive benefits.",
+   "why_good": "Role involves order processing and customer communication, fitting the candidate's interest in admin/office support and customer service.\nTasks include administrative follow-up of customer orders and preparing documents, which aligns with the candidate's ability to handle office support tasks.\nUses Microsoft Office and ERP systems, which the candidate is comfortable with.\nJob requires English and Dutch (working level), fitting the candidate's language profile.\nNo specific study requirements mentioned, aligning with the candidate's educational background.",
+   "why_bad": "",
+   "dutch_stretch": true,
+   "exp_stretch": false,
+   "internship": false,
+   "lang": "nl",
+   "cv_fit_v": 20,
+   "km": 66
   },
   {
    "id": "4502650489",
@@ -7496,6 +7517,27 @@
    "km": 79
   },
   {
+   "id": "74974728",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/74974728/international-desk-customer-service-agent",
+   "title": "International Desk - Customer Service Agent",
+   "company": "JETPAK BELGIUM",
+   "location": "MA sedangkanELEN",
+   "match_score": 35,
+   "reason": "This role is a good fit for the candidate's customer service aspirations and English language skills, despite the Dutch language requirement.",
+   "apply_email": "dorien.everaerts@jetpak.com",
+   "found_at": "2026-11-03 21:30",
+   "status": "new",
+   "details": "Vaste job\nVoltijds\nVolcontinu systeem\nWeekend\nContract van onbepaalde duur\nMain tasks include coordinating international transport, preparing documents (CMR, AWB, customs), invoicing, and handling complaints.\nRole requires daily communication in English and building client relationships via phone/email.\nFlexibility to work shifts, including weekends and nights, is needed.",
+   "why_good": "Fits the candidate's desire for an English-speaking customer service role with no specialist qualification needed.\n- Daily communication in English fits fluent English skills.\n- Coordinating international transport and preparing documents are transferable skills from logistics/packaging experience at Katoen Natie.\n- Handling customer issues aligns with customer-facing experience as a Tango Instructor and in customer support roles.\n- The role explicitly mentions using English daily, suiting the candidate's language preference.",
+   "why_bad": "",
+   "dutch_stretch": true,
+   "exp_stretch": false,
+   "internship": false,
+   "lang": "nl",
+   "cv_fit_v": 20,
+   "km": null
+  },
+  {
    "id": "4498737804",
    "url": "https://www.linkedin.com/jobs/view/4498737804",
    "title": "Customer Care Intermodal Executive",
@@ -8901,29 +8943,6 @@
    "closed_check": "2026-12-21 19:41",
    "closed_check_v": 2,
    "km": 14
-  },
-  {
-   "id": "75263950",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75263950/sales-support-order-management-international-projects",
-   "title": "Sales Support & Order Management - International Projects",
-   "company": "Michael Page International (Belgium) for a client in Oudenaarde",
-   "location": "Oudenaarde",
-   "match_score": 32,
-   "reason": "Accessible administrative sales-support role with no degree or experience requirement and only good Dutch/English (French is a plus, not required).",
-   "apply_email": "",
-   "found_at": "2026-12-15 11:50",
-   "status": "new",
-   "details": "Administrative sales support / order management for an international high-tech company in the Oudenaarde region.\nTasks: processing customer orders end-to-end, tracking delivery deadlines, customer contact, supporting quotes, export paperwork, invoicing and payment follow-up, coordinating with internal departments, data upkeep in ERP.\nPermanent full-time contract, day shift, immediate start.\nLanguages: good Dutch and English; French/German/Spanish a strong plus (not required).\nNo specific degree requirement; experience not required; bachelor or equivalent experience is only preferred.\nPay not stated (competitive salary plus benefits).",
-   "why_good": "No degree or experience wall: posting states no specific study requirements and experience 'niet van belang', so the candidate's coursework-only profile is not a blocker.\nAsks for accurate administrative and data processing in systems -> candidate has run CMS/Shopify product catalogues and ~600 profile pages built on one consistent layout.\nNeeds a customer-facing point of contact who communicates professionally -> candidate handled client discovery, proposals and client sites at Episto and as a freelancer.\nRequires Microsoft Office and ERP familiarity -> candidate is a heavy daily tool user (GA4, Semrush, WordPress, Shopify) and picks up new systems quickly.\nHonest gap: this is order administration, not digital marketing; the real overlap is client communication, structured data work and tool comfort, and Dutch is only B1/A2+ while the role wants good Dutch.",
-   "why_bad": "",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-21 19:41",
-   "closed_check_v": 2,
-   "km": 66
   },
   {
    "id": "75264187",
@@ -11401,6 +11420,27 @@
   }
  ],
  "rejected": [
+  {
+   "id": "75277100",
+   "url": "https://www.vdab.be/vindeenjob/vacatures/75277100/inside-sales-b2b",
+   "title": "Inside Sales B2B",
+   "company": "Synergie Careers",
+   "location": "TURNHOUT",
+   "match_score": 0,
+   "reason": "The job requires fluent German and a Bachelor's degree, which the candidate does not have.",
+   "apply_email": "antwerpen-careers@synergiejobs.be",
+   "found_at": "2026-12-17 00:56",
+   "status": "new",
+   "details": "",
+   "why_good": "",
+   "why_bad": "Requires fluent German which the candidate does not possess.\nRequires a Professional Bachelor's degree which the candidate lacks.",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "internship": false,
+   "lang": "nl",
+   "cv_fit_v": 20,
+   "km": 45
+  },
   {
    "id": "74996932",
    "url": "https://www.vdab.be/vindeenjob/vacatures/74996932/medewerker-pr-marketing-communicatie-1-5",
@@ -15512,29 +15552,6 @@
    "lang": "nl",
    "cv_fit_v": 19,
    "km": 27
-  },
-  {
-   "id": "74974728",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/74974728/international-desk-customer-service-agent",
-   "title": "International Desk - Customer Service Agent",
-   "company": "JETPAK BELGIUM",
-   "location": "Machelen",
-   "match_score": 30,
-   "reason": "First seen about 46 days ago — a vacancy open this long has almost always been filled.",
-   "apply_email": "dorien.everaerts@jetpak.com",
-   "found_at": "2026-11-03 21:30",
-   "status": "new",
-   "details": "Customer service agent on the International Desk for a transport/logistics firm\nTasks: quoting tariffs, coordinating international road/air transports, preparing CMR/AWB/customs documents, invoicing, handling complaints, client relations by phone/email\nContract: permanent, full-time, 24/7 shift system incl. weekends/nights\nLanguages: English (good) and Dutch (very good)\nNo experience required; secondary education or equivalent by experience\nPay not stated; base salary + hospitalisation/group insurance, meal vouchers, laptop and phone",
-   "why_good": "No experience or degree required -> candidate meets the bar outright with secondary education and equivalent experience\nDaily English communication -> candidate is fluent in English\nClient contact by phone/email and relationship building -> matches his client-facing CMS/content work at Episto and KXP\nStructured document/dossier handling -> reflects his detail-heavy SEO audits and CMS content upkeep\nNote: this is logistics customer service, not digital marketing; it needs stronger Dutch than his A2+ speaking, so it's a stretch on language and a career pivot",
-   "why_bad": "First seen about 46 days ago — a vacancy open this long has almost always been filled.",
-   "dutch_stretch": true,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "closed_check": "2026-12-19 15:18",
-   "closed_check_v": 2,
-   "km": 36
   },
   {
    "id": "74902366",
@@ -21457,27 +21474,6 @@
    "details": "",
    "why_good": "",
    "why_bad": "Requires very good French; candidate has no French.\nRequires master's diploma and 3-5 years experience.",
-   "dutch_stretch": false,
-   "exp_stretch": false,
-   "internship": false,
-   "lang": "nl",
-   "cv_fit_v": 19,
-   "km": 45
-  },
-  {
-   "id": "75277100",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/75277100/inside-sales-b2b",
-   "title": "Inside Sales B2B / International Sales Representative",
-   "company": "Synergie Careers",
-   "location": "Turnhout",
-   "match_score": 0,
-   "reason": "Requires a professional bachelor's degree in marketing/business and excellent German, neither of which the candidate has.",
-   "apply_email": "antwerpen-careers@synergiejobs.be",
-   "found_at": "2026-12-17 00:56",
-   "status": "new",
-   "details": "",
-   "why_good": "",
-   "why_bad": "Requires a bachelor's degree in marketing/business and excellent German.\nHard-sales hunter role, far from the candidate's web/SEO background.",
    "dutch_stretch": false,
    "exp_stretch": false,
    "internship": false,
@@ -47661,7 +47657,8 @@
   "4493764084": 1,
   "4493696284": 1,
   "4490452188": 1,
-  "4488878557": 1
+  "4488878557": 1,
+  "4492922295": 1
  },
  "read_fails": {
   "987785524": 1,
