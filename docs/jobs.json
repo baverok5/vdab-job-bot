@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 22:37 UTC",
+ "updated": "2026-12-23 17:01 UTC",
  "jobs": [
   {
    "id": "4495058351",
@@ -10086,6 +10086,27 @@
   }
  ],
  "rejected": [
+  {
+   "id": "938947651",
+   "url": "https://be.talent.com/view?id=556734023382935243",
+   "title": "Procesoperator Chemie",
+   "company": "Unknown",
+   "location": "Houthalen-Helchteren",
+   "match_score": 0,
+   "reason": "The job requires experience as a process operator in the chemical sector and knowledge of GMP guidelines.",
+   "apply_email": "",
+   "found_at": "2026-12-23 17:01",
+   "status": "new",
+   "details": "",
+   "why_good": "",
+   "why_bad": "Requires specific experience as a chemical process operator and knowledge of GMP guidelines, which the candidate does not possess.",
+   "dutch_stretch": false,
+   "exp_stretch": false,
+   "internship": false,
+   "lang": "nl",
+   "cv_fit_v": 20,
+   "km": 77
+  },
   {
    "id": "4482496122",
    "url": "https://www.linkedin.com/jobs/view/4482496122",
@@ -46643,12 +46664,11 @@
   "4500236934": 2,
   "4496110361": 2,
   "4492394560": 2,
-  "4502939605": 1,
-  "4500028971": 1,
   "4495793157": 1,
   "4502034505": 1,
   "4495592756": 1,
-  "4499254607": 1
+  "4499254607": 1,
+  "869652990": 1
  },
  "read_fails": {
   "987785524": 1,
